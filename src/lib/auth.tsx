@@ -15,9 +15,9 @@ interface AuthValue {
   syncError: string | null;
   /** bumps whenever the local data was replaced by a sync, so pages re-read storage */
   dataVersion: number;
-  /** Checks the access code, then starts Google sign-in. Returns an error message if the code is wrong. */
-  signIn: (code: string) => Promise<string | null>;
-  /** For a signed-in user who hasn't entered a code yet. Returns an error message if the code is wrong. */
+  /** Starts Google sign-in. */
+  signIn: () => Promise<void>;
+  /** For a signed-in user who hasn't entered a valid code yet. Returns an error message if the code is rejected. */
   submitCode: (code: string) => Promise<string | null>;
   signOut: () => Promise<void>;
   resync: () => void;
@@ -25,18 +25,16 @@ interface AuthValue {
 
 const AuthContext = createContext<AuthValue | null>(null);
 
-/** Code typed before the Google redirect, redeemed once we're back with a session. */
-const PENDING_CODE_KEY = "pendingAccessCode";
 const BAD_CODE = "That access code isn't valid.";
+const FULL_CODE = "That access code has reached its limit of uses.";
 
-/** Redeems a pending code if there is one, otherwise checks existing approval. */
+/** Maps a redeem_access_code result to an error message (null = approved). */
+function redeemError(result: unknown): string | null {
+  return result === "ok" ? null : result === "full" ? FULL_CODE : BAD_CODE;
+}
+
+/** Whether the signed-in user has redeemed a currently active access code. */
 async function checkApproval(): Promise<boolean> {
-  const pending = sessionStorage.getItem(PENDING_CODE_KEY);
-  sessionStorage.removeItem(PENDING_CODE_KEY);
-  if (pending) {
-    const { data, error } = await supabase.rpc("redeem_access_code", { p_code: pending });
-    if (!error && data === true) return true;
-  }
   const { data, error } = await supabase.rpc("is_approved");
   return !error && data === true;
 }
@@ -137,26 +135,19 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     }
   }, [user, approved, runSync]);
 
-  const signIn = useCallback(async (code: string) => {
-    const { data: ok, error: checkError } = await supabase.rpc("check_access_code", { p_code: code });
-    if (checkError) return `Couldn't check the access code: ${checkError.message}`;
-    if (ok !== true) return BAD_CODE;
-    sessionStorage.setItem(PENDING_CODE_KEY, code);
+  const signIn = useCallback(async () => {
     const { error } = await supabase.auth.signInWithOAuth({
       provider: "google",
       options: { redirectTo: redirectUrl() },
     });
-    if (error) {
-      sessionStorage.removeItem(PENDING_CODE_KEY);
-      return `Sign-in failed: ${error.message}`;
-    }
-    return null;
+    if (error) window.alert(`Sign-in failed: ${error.message}`);
   }, []);
 
   const submitCode = useCallback(async (code: string) => {
     const { data, error } = await supabase.rpc("redeem_access_code", { p_code: code });
     if (error) return `Couldn't check the access code: ${error.message}`;
-    if (data !== true) return BAD_CODE;
+    const err = redeemError(data);
+    if (err) return err;
     if (approvalCheck.current) approvalCheck.current.result = Promise.resolve(true);
     setApproved(true);
     return null;
