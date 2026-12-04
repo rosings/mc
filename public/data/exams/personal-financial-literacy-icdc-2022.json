@@ -1,0 +1,2116 @@
+{
+ "id": "personal-financial-literacy-icdc-2022",
+ "cluster": "Personal Financial Literacy",
+ "level": "ICDC",
+ "stage": "ICDC",
+ "year": 2022,
+ "variant": 1,
+ "title": "ICDC 2022",
+ "sourcePdf": "Personal Financial Literacy-20261203T162202Z-1-001/Personal Financial Literacy/ICDC/ICDC_2022.pdf",
+ "testNumber": null,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "A contract can be either binding or nonbinding. A contract is considered nonbinding when",
+   "choices": {
+    "A": "an offer from one party is made and the other party accepts it.",
+    "B": "a promise in the contract can't be enforced by a court of law.",
+    "C": "there is a promise in the contract that all parties agree to fulfill.",
+    "D": "a person signing the contract has the legal ability to do so."
+   },
+   "answer": "B",
+   "rationale": "A promise in the contract can't be enforced by a court of law. A nonbinding contract is an agreement that has failed because it is missing a key element of a valid contract or the law considers it unenforceable. If a promise in a contract cannot be enforced by a court of law, it does not contain the necessary elements of a binding contract, thus making it a nonbinding contract. In some cases, a nonbinding contract includes nonbinding language, such as “this contract is nonbinding.” A binding contract is an agreement that is legally enforceable. If one party of a legally binding contract does not hold up their end of the bargain, the other party can take them to court. A binding contract's key elements are offer and acceptance, consideration, mutuality or intention, legality, and capacity. A contract is considered binding when an offer from one party is made and the other party accepts it, there is a promise in the contract that all parties agree to fulfill, and a person signing the contract has the legal ability to do so.",
+   "pi": {
+    "code": "BL:002",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LawDepot. (2020, April 22). Binding vs. non-binding contracts. Retrieved February 15, 2022, from https://www.lawdepot.com/blog/binding-vs-non-binding-contracts/"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Which of the following statements accurately describes the Securities Investor Protection Corporation (SIPC):",
+   "choices": {
+    "A": "It insures $250,000 per depositor, per bank.",
+    "B": "It guarantees up to $500,000 per brokerage account.",
+    "C": "It covers checking, savings, and money market accounts.",
+    "D": "It will mail you a check if the bank fails."
+   },
+   "answer": "B",
+   "rationale": "It guarantees up to $500,000 per brokerage account. The Securities Investor Protection Corporation (SIPC) protects brokerage accounts, and it covers stocks, bonds, mutual funds, and cash on deposit to purchase securities. The SIPC guarantees up to $500,000 per brokerage account. The Federal Deposit Insurance Corporation (FDIC) covers bank deposits, and it insures $250,000 per depositor, per bank for each account ownership category. The FDIC covers checking, savings, and money market deposit accounts, certificates of deposit, cashier's checks, and money orders. The FDIC will mail you a check if the bank fails, while SIPC requires that the investor files a claim as soon as possible if the brokerage fails.",
+   "pi": {
+    "code": "BL:105",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Patch, E. (2020, October 29). FDIC, SPIC: Who's protecting your assets? Retrieved February 15, 2022, from https://www.kiplinger.com/personal-finance/how-to-save- money/family-savings/601572/protection-for-your-assets"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Jackson wants to know his protections as an investor. Which of the following entities is a government organization that protects investors and safeguards the integrity of the securities market:",
+   "choices": {
+    "A": "Financial Industry Regulatory Authority (FINRA)",
+    "B": "Securities and Exchange Commission (SEC)",
+    "C": "Federal Deposit Insurance Corporation (FDIC)",
+    "D": "Consumer Product Safety Commission (CPSC)"
+   },
+   "answer": "B",
+   "rationale": "Securities and Exchange Commission (SEC). The SEC is a government organization that protects investors and safeguards the integrity of the securities market. The SEC oversees FINRA, which handles licensing and supervision of broker-dealers. The FDIC insures deposits and supervises financial institutions for safety. The CPSC protects people from products that could present safety hazards.",
+   "pi": {
+    "code": "BL:105",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Segal, T. (2020, May 6). FINRA vs. the SEC: What's the difference? Retrieved February 16, 2022, from https://www.investopedia.com/ask/answers/how-does-finra-differ-sec/"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "An employee's net pay is the difference between their __________ and __________.",
+   "choices": {
+    "A": "take-home pay; garnishments",
+    "B": "deductions; take-home pay",
+    "C": "gross pay; deductions",
+    "D": "garnishments; gross pay"
+   },
+   "answer": "C",
+   "rationale": "Gross pay; deductions. To calculate an employee's net (or take-home) pay, you subtract deductions (such as tax or health insurance premiums) from the employee's gross pay (their total amount of earned income before deductions). Therefore, an employee's net pay is the difference between their gross pay and deductions. Garnishments are mandatory deductions withheld to pay off some debt.",
+   "pi": {
+    "code": "FI:068",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Blakely-Gray, R. (2018, May 30). How to calculate net pay. Retrieved February 14, 2022, from https://www.patriotsoftware.com/blog/payroll/how-to-calculate-net-pay-from-gross-pay/"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following best describes the purpose of a governmental consumer financial agency such as the U.S. Consumer Financial Protection Bureau:",
+   "choices": {
+    "A": "It regulates the offering of consumer financial products and maintains a complaint database.",
+    "B": "It protects the public from unfair and deceptive practices in advertising.",
+    "C": "It protects investors and safeguards the integrity of the securities market.",
+    "D": "It ensures national banks provide fair access to financial services."
+   },
+   "answer": "A",
+   "rationale": "It regulates the offering of consumer financial products and maintains a complaint database. The Federal Trade Commission (FTC) protects the public from unfair and deceptive practices in advertising. The Securities and Exchange Commission (SEC) is a government organization that protects investors and safeguards the integrity of the securities market. The Office of the Comptroller of the Currency (OCC) ensures national banks provide fair access to financial services.",
+   "pi": {
+    "code": "BL:105",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Milazzo, C. (2020, January 3). The major regulatory agencies for financial institutions. Retrieved February 16, 2022, from https://blog.performline.com/financial-regulatory- agencies-list"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "Susie, a customer service representative for a retail store, received a call from an aggressive, angry customer who is upset about a defective product they purchased earlier in the day. What is a technique Susie can use to deal with the angry customer?",
+   "choices": {
+    "A": "Offer reasons or justifications for the issue",
+    "B": "Challenge the customer's complaint",
+    "C": "Not apologize for the customer's poor experience",
+    "D": "Ask the customer clarifying questions"
+   },
+   "answer": "D",
+   "rationale": "Ask the customer clarifying questions. A technique that Susie can use to deal with the angry customer is asking clarifying questions. After listening to the customer's complaints, Susie will need to get to the source of the issue to help the customer. By asking clarifying questions such as \"what do you mean by...\" or \"could you expand on that point further,\" she will be able to more easily resolve the issue or determine who can better help the customer. By asking these questions, the customer will feel like they are being heard and that their complaint is taken seriously. Susie should avoid challenging the customer's complaint, as that may make the customer angrier. Susie should apologize for the customer's poor experience, as that may calm the angry customer down. Susie should not offer reasons or justifications for the issue, as that may make the customer feel as though they are being blamed or that their complaints are not being heard.",
+   "pi": {
+    "code": "CR:010",
+    "area": "CR",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-CR-010—Righting Wrongs (Handling Customer Complaints)"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "Jonathan, a fan services employee at a professional football stadium, listened attentively to a fan's complaints regarding the service they received. When following the general steps employees can take to handle customer complaints appropriately, what should Jonathan do next?",
+   "choices": {
+    "A": "Explain the plan of action to the customer and take action",
+    "B": "Restate the complaint in his own words to show an understanding",
+    "C": "Promptly investigate the problem in the stadium's policy",
+    "D": "Thank the fan for bringing the problem to his attention"
+   },
+   "answer": "D",
+   "rationale": "Thank the fan for bringing the problem to his attention. After Jonathan listens attentively to a fan's complaints, he should thank them for bringing the problem to his attention. This can help calm angry customers, as it is difficult for them to remain angry when you're letting them know how much you appreciate their information. Generally, Jonathan's next step would be to restate the complaint in his own words to show an understanding. Then, he would promptly investigate the problem in the stadium's policy. When customers express complaints, employees should be able to follow a procedure that lines up with company policies. After explaining the stadium's policy to the fan, Jonathan's final step will be to explain the plan of action to the customer and take that action.",
+   "pi": {
+    "code": "CR:010",
+    "area": "CR",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-CR-010—Righting Wrongs (Handling Customer Complaints)"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "Which of the following is a likely impact for a company that follows formal consumer complaint procedures:",
+   "choices": {
+    "A": "Higher rate of customer churn",
+    "B": "Decreased sales",
+    "C": "Lowered employee confidence",
+    "D": "Better goodwill from customers"
+   },
+   "answer": "D",
+   "rationale": "Better goodwill from customers. When a customer has a complaint, it creates a perfect opportunity for a business to ensure the customer ends up happy. By following formal consumer complaint procedures, a business can build better goodwill (positive feelings toward a business) from customers. Following formal consumer complaint procedures can help a business increase its sales rather than decrease them, and it can improve employees' confidence rather than lower it. Following formal consumer complaint procedures can help lower, not increase, customer churn—the rate at which customers stop doing business with a company.",
+   "pi": {
+    "code": "CR:010",
+    "area": "CR",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-CR-010—Righting Wrongs (Handling Customer Complaints)"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which of the following options is considered a personal want rather than a need:",
+   "choices": {
+    "A": "Travel",
+    "B": "Food",
+    "C": "Rent",
+    "D": "Medication"
+   },
+   "answer": "A",
+   "rationale": "Travel. Personal wants are things that you choose to buy but could live without. Of the options, travel is an example of a personal want, as you could live your life without traveling for personal enjoyment or a vacation. Other examples of personal wants are dining out, monthly subscriptions or memberships, and new clothing. Food, rent, and medication are personal needs, which are basic living expenses, expenses needed for your health, or things required for your job.",
+   "pi": {
+    "code": "EC:002",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EC-902—Get the Goods on Goods and Services (Economic Goods and Services)"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "Which of the following factors is a disadvantage of owning a home:",
+   "choices": {
+    "A": "Greater flexibility",
+    "B": "No tax incentives",
+    "C": "Lack of equity buildup",
+    "D": "High up-front costs"
+   },
+   "answer": "D",
+   "rationale": "High up-front costs. Disadvantages of homeownership include maintenance and repair costs, lack of flexibility, long-term commitment, and high up-front costs. Disadvantages of renting include no tax incentives and lack of equity buildup. An advantage of renting is greater flexibility.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Morris, G. (2021, December 21). Advantages and disadvantages of owning a home. Retrieved February 15, 2022, from https://www.incharge.org/housing/homebuyer- education/homeownership-guide/advantages-and-disadvantages-of-owning-a-home/"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "Which of the following is an example of a person managing the risk of financial loss by transferring the risk:",
+   "choices": {
+    "A": "Leaving a place before a severe thunderstorm begins",
+    "B": "Deciding not to drive home during snowy weather",
+    "C": "Driving even though their check engine light is on",
+    "D": "Purchasing car insurance for their vehicles"
+   },
+   "answer": "D",
+   "rationale": "Purchasing car insurance for their vehicles. Certain risks may be reduced or eliminated by transferring (or shifting) those risks to another person or business. Insurance is probably the most frequently used option for transferring risk. By purchasing car insurance for their vehicles, a person manages the risk of financial loss by transferring the risk to the car insurance company. If that person gets in a car accident, their car insurance will help them cover the bills of the damages inflicted to the car. Deciding not to drive home during snowy weather is managing risk of financial loss through avoidance. Driving even though their check engine light is on is managing risk through acceptance. This means that they accept the risk of their check engine light and drive home regardless of it. Leaving a place before a severe thunderstorm begins is managing the risk of financial loss through controlling/preventing. This means that they prevent the risk of driving home in a severe thunderstorm by leaving a place before it begins.",
+   "pi": {
+    "code": "EC:011",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "LAP-EC-003—Lose, Win, or Draw (Business Risk)"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "Abel is interested in tax policy and recently read an article about a tax structure that sets rates according to income, where people with higher incomes will pay a higher percentage in taxes. The article Abel read is most likely describing __________ taxation.",
+   "choices": {
+    "A": "equilibrium",
+    "B": "regressive",
+    "C": "proportional",
+    "D": "progressive"
+   },
+   "answer": "D",
+   "rationale": "Progressive. A progressive tax system sets rates according to income and ability to pay. That is, under a progressive tax system, taxpayers with large incomes will pay a higher percentage in taxes because of their income level. In a regressive tax system, individuals with lower incomes pay a higher percentage of their income in taxes compared to higher earners. A proportional tax system requires the same percentage of tax payment from all payers regardless of income, although wealthier individuals will end up paying more than less affluent payers. Equilibrium taxation is a fictitious term.",
+   "pi": {
+    "code": "EC:072",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-EC-072—Pay Your Share (Business Taxes)"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Local taxes, which often support libraries, road maintenance, and fire services, are typically felt by taxpayers at the __________ level.",
+   "choices": {
+    "A": "community",
+    "B": "federal",
+    "C": "national",
+    "D": "macro"
+   },
+   "answer": "A",
+   "rationale": "Community. Taxes are monies that individuals and business must pay to the government. Local taxes are imposed by states, counties, or municipalities to fund services like libraries, road maintenance, and fire services and are often felt by taxpayers at the community level. Federal taxes are often felt at the national level because they impact taxpayers throughout the country, rather than a specific community. Macro level is often synonymous with large-scale and is not often used to describe local taxes.",
+   "pi": {
+    "code": "EC:072",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-EC-072—Pay Your Share (Business Taxes)"
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "If Kyle's salary remains constant and the country's inflation rate increases, then Kyle's purchasing power is",
+   "choices": {
+    "A": "constant.",
+    "B": "increased.",
+    "C": "decreased.",
+    "D": "unaffected."
+   },
+   "answer": "C",
+   "rationale": "Decreased. Inflation is a steady rise in the general price levels of goods and services over time. When inflation occurs, the purchasing power of the dollar is reduced. In other words, your money won't buy as much tomorrow as it will today. Because the general price of goods and services in Kyle's country is increasing, but his salary is remaining constant, Kyle has decreased purchasing power to buy those same goods and services.",
+   "pi": {
+    "code": "EC:083",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-EC-083—Up, Up, and Away (Inflation)"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "Which of the following is something you should do when negotiating salary with a potential employer:",
+   "choices": {
+    "A": "Reopen negotiations after you've accepted an offer.",
+    "B": "Make sure to get all offers in writing.",
+    "C": "Negotiate salary before you have a firm offer.",
+    "D": "Try to get one company to match another company's offer."
+   },
+   "answer": "B",
+   "rationale": "Make sure to get all offers in writing. When negotiating salary with a potential employer, it is important to make sure you get all offers in writing. Getting a job offer in writing is very important, especially when it comes to salary. Knowing exactly what the offer is could help you make a decision, but it could also give you enough information to begin a salary negotiation. An offer in writing is often a starting point for negotiation. Once you've accepted an offer, you should not try to reopen salary negotiations, as that could lead to the job offer being rescinded. All negotiations should take place before you accept an offer. However, negotiations should not take place before an employer puts an offer on the table. Negotiating too soon could prevent an employer from offering you a job in the first place. The best time to negotiate salary is after receiving an offer, but before accepting the offer. Trying to get one company to match another company's offer should not be used to negotiate salary. Just because one company is offering more money doesn't mean another company will match it. In addition, money shouldn't be the only reason you accept a job offer; you should weigh the pros and cons of both jobs and choose the company that offers the best employment situation.",
+   "pi": {
+    "code": "EI:062",
+    "area": "EI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EI-062—Make It a Win-Win (Negotiation in Business)"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "An advantage of using cash as a payment method is the fact that",
+   "choices": {
+    "A": "it is inconvenient.",
+    "B": "there are no hidden fees.",
+    "C": "it helps build credit.",
+    "D": "there are no security benefits."
+   },
+   "answer": "B",
+   "rationale": "There are no hidden fees. An advantage of using cash as a payment method is the fact that there are no hidden fees. Disadvantages of using cash are that it can be inconvenient to carry cash, it does not help build credit, and there are no security benefits if it is stolen or lost. Paying solely with cash means not taking on debt, as you can only spend as much cash as you have.",
+   "pi": {
+    "code": "FI:058",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Money Fit. (2022). Different payment methods. Retrieved February 11, 2022, from https://moneyfit.org/different-payment-methods"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Which of the following payment methods relies on radio frequency identification (RFID) or near field communication (NFC) technology to make secure payments:",
+   "choices": {
+    "A": "Money orders",
+    "B": "Contactless purchasing",
+    "C": "Wire transfers",
+    "D": "Electronic funds transfer (EFT)"
+   },
+   "answer": "B",
+   "rationale": "Contactless purchasing. Contactless purchasing uses credit or debit cards that are stored electronically in someone's digital wallet. It relies on radio frequency identification (RFID) or near field communication (NFC) to make secure payments. Neither money orders, electronic funds transfer (EFT), nor wire transfers use RFID or NFC technology to make payments.",
+   "pi": {
+    "code": "FI:058",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Money Fit. (2022). Different payment methods. Retrieved February 11, 2022, from https://moneyfit.org/different-payment-methods"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Which of the following enables you to make a purchase with money directly from a checking account:",
+   "choices": {
+    "A": "Debit card",
+    "B": "Credit card",
+    "C": "Cash",
+    "D": "Collateral"
+   },
+   "answer": "A",
+   "rationale": "Debit card. A debit card is a plastic card issued by banks that enables the cardholder to make purchases with money directly from a checking account. A credit card is a plastic card issued by banks that enables the cardholder to make purchases using credit. Cash is currency and coins. Collateral is anything of value belonging to the borrower that is pledged to the lender to guarantee that the loan will be repaid. Credit cards, cash, and collateral are not typically connected to checking accounts.",
+   "pi": {
+    "code": "FI:058",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Huntington. (2022). What's the difference between debit & credit cards. Retrieved February 15, 2022, from https://www.huntington.com/learn/checking-basics/difference-between-credit- debit"
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "The term “wage” is usually associated with a(n) __________ workforce.",
+   "choices": {
+    "A": "salaried",
+    "B": "hourly",
+    "C": "aging",
+    "D": "qualified"
+   },
+   "answer": "B",
+   "rationale": "Hourly. The term \"wage\" is typically associated with an hourly workforce, which is workers whose compensation is documented and paid by the number of hours worked. Salaries are money payments for labor that, unlike hourly wages, are typically expressed in annual figures. The term \"wage\" is not necessarily associated with an aging or qualified workforce.",
+   "pi": {
+    "code": "FI:061",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Indeed. (2021, February 22). Wages vs. salary: What's the difference? Retrieved February 11, 2022, from https://www.indeed.com/career-advice/career-development/wages-vs-salary"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Dahlia decides to invest in a rental property so that she can earn money over time alongside her weekly wages. Dahlia's investment in a rental property is an example of __________ income.",
+   "choices": {
+    "A": "portfolio",
+    "B": "active",
+    "C": "passive",
+    "D": "taxable"
+   },
+   "answer": "C",
+   "rationale": "Passive. Passive income is money made from investments with very little effort required, such as owning a rental property. Dahlia passively earns money from her property while earning active income, or wages, from her main job. Portfolio income comes from various types of investments, such as from stocks, dividends, and capital gains. Taxable income is the portion of an individual's earnings that is subject to taxation.",
+   "pi": {
+    "code": "FI:061",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Indeed. (2021, March 26). 3 types of income: Definitions and examples. Retrieved February 14, 2022, from https://www.indeed.com/career-advice/career-development/types-of-income"
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "When expressing her future financial goals to a friend, Dorothy explains that she wants to invest her current savings because the money she has now will be worth more than the exact same amount in the future. What concept is Dorothy explaining to her friend?",
+   "choices": {
+    "A": "The law of diminishing returns",
+    "B": "The time value of money",
+    "C": "The societal marketing belief",
+    "D": "The fund acquisition philosophy"
+   },
+   "answer": "B",
+   "rationale": "The time value of money. The time value of money is the concept that money you have now is always worth more than the exact same amount in the future. This is because money you have now is able to earn interest over time—say, in a savings account or other investment opportunity. The law of diminishing returns is an economic concept that states that if one input increases while others are constant, at some point the increases in output will decline. The societal marketing belief (typically referred to as the societal marketing concept) is a philosophy of conducting business which involves creating and marketing products that benefit individual customers as well as contribute to the good of society as a whole. The fund acquisition philosophy is a fictitious term.",
+   "pi": {
+    "code": "FI:062",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Fernando, J. (2021, September 3). Time value of money (TVM). Retrieved February 11, 2022, from https://www.investopedia.com/terms/t/timevalueofmoney.asp"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Using a credit card is a form of",
+   "choices": {
+    "A": "investing.",
+    "B": "borrowing.",
+    "C": "selling.",
+    "D": "marketing."
+   },
+   "answer": "B",
+   "rationale": "Borrowing. Credit is the arrangement by which businesses or individuals can purchase a good or service now and pay for it later. Essentially, credit is a way for businesses or individuals to borrow money and pay it back after a purchase is made. Using credit is not necessarily a form of investing, selling, or marketing.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "Which of the following items are most likely to impact the cost of using credit:",
+   "choices": {
+    "A": "Paycheck and interest rate",
+    "B": "Loan length and lender",
+    "C": "Lender and paycheck",
+    "D": "Interest rate and loan length"
+   },
+   "answer": "D",
+   "rationale": "Interest rate and loan length. Interest is the fee the lender charges the borrower for the use of the money, and the interest rate is the percentage figure used in calculating interest charges. The amount of interest is calculated by multiplying the amount of money being borrowed (the principal) times the interest rate times the length of time for which the loan is made. The length of time borrowers use to pay off loans plays an important role in determining the costs of credit. The faster a loan is repaid, the less interest is charged. Paychecks and lenders do not typically impact the cost of using credit.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Flora's total mortgage payment each month is the same, even though the amount of principal and interest each month varies from payment to payment. This is because Flora has a __________ mortgage.",
+   "choices": {
+    "A": "reconciliation",
+    "B": "adjustable-rate",
+    "C": "loophole",
+    "D": "fixed-rate"
+   },
+   "answer": "D",
+   "rationale": "Fixed-rate. A fixed-rate mortgage uses the same interest rate throughout a loan's life. This means that while the amount of principal and the interest paid each month might vary from payment to payment, the total mortgage payment each month stays the same. An adjustable-rate mortgage uses variable interest rates throughout a loan's life. Loophole mortgage and reconciliation mortgage are fictitious terms.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Laws that regulate consumer credit typically give consumers the right to inspect the files of their credit history at any credit agency and to",
+   "choices": {
+    "A": "have any mistakes corrected.",
+    "B": "request a new credit card.",
+    "C": "make a payment toward a loan.",
+    "D": "consolidate multiple debts."
+   },
+   "answer": "A",
+   "rationale": "Have any mistakes corrected. Laws that regulate consumer credit, such as the U.S. Fair Credit Reporting Act, typically give consumers the right to inspect the files of their credit history at any credit agency and to have any mistakes corrected. Credit agencies handle a great deal of information, and errors can easily occur. Since credit is often granted or refused on the basis of credit agency information, it is very important to consumers to know what is in these files and to make sure they are kept up to date. Requesting a new credit card, making a payment toward a loan, and consolidating multiple debts are actions that take place outside of credit agencies.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Barrett owns and operates a pet shop. One day, the hot water heater breaks, and water floods the shop floor. Unfortunately, Barrett doesn't have enough cash on hand to pay for a new hot water heater and to repair the damage caused by the flooding. Luckily, Barrett can use credit to pay for these expenses and quickly return to business as usual. What benefit of obtaining credit is demonstrated in this scenario?",
+   "choices": {
+    "A": "Maintaining appropriate inventory levels",
+    "B": "Purchasing emergency items",
+    "C": "Taking advantage of credit's convenience",
+    "D": "Establishing a credit rating"
+   },
+   "answer": "B",
+   "rationale": "Purchasing emergency items. Being able to buy items needed in an emergency situation can be an advantage of credit. The broken hot water heater in Barrett's scenario caused an emergency situation that was resolved with the use of credit. Maintaining appropriate inventory levels, taking advantage of credit's convenience, and establishing a credit rating are all benefits of using credit, but they are not demonstrated in this example.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "Shyla is most likely to use credit when paying for",
+   "choices": {
+    "A": "a delivery van.",
+    "B": "office supplies.",
+    "C": "stamps.",
+    "D": "a curtain rod."
+   },
+   "answer": "A",
+   "rationale": "A delivery van. People often use credit to pay for expensive items in small amounts over time. For most of us, it would be difficult to pay cash for large, expensive items such as cars, homes, delivery vans, and heavy equipment. Office supplies, stamps, and a curtain rod are likely less expensive than a delivery van and therefore less likely to need credit.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "Instead of focusing on expenses, Pepper builds her budget around her debt repayment and savings goals, like retirement. Pepper is using which of the following budgeting methods:",
+   "choices": {
+    "A": "Zero-based budgeting",
+    "B": "Pay-yourself-first budgeting",
+    "C": "Envelope system budgeting",
+    "D": "\"No\" budgeting"
+   },
+   "answer": "B",
+   "rationale": "Pay-yourself-first budgeting. Pepper is using a reverse budgeting strategy in which she builds her budget around debt repayment and savings goals instead of focusing on fixed and variable expenses. With this budget, every time Pepper gets paid, she sets aside a specific amount to pay herself. Zero-based budgeting involves calculating monthly income, then adding monthly spending and savings to equal the income amount. In other words, income minus expenses equals zero. Envelope system budgeting uses the same concept as zero-based budgeting but with cash in envelopes for all categories. \"No\" budgeting centers on not spending money that you don't have, which means telling yourself \"no.\"",
+   "pi": {
+    "code": "FI:066",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Luthi, B. (2020, November 18). Five simple budgeting methods to help you live your best life. Retrieved February 14, 2022, from https://studentloanhero.com/featured/simple-budgeting- methods-for-financial-health/"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "Which of the following factors is an advantage of owning a home:",
+   "choices": {
+    "A": "Equity buildup",
+    "B": "Shorter-term commitment",
+    "C": "Minimal maintenance costs",
+    "D": "High up-front costs"
+   },
+   "answer": "A",
+   "rationale": "Equity buildup. Advantages of homeownership include privacy, pride in ownership, tax incentives, and equity buildup. Advantages of renting include a shorter-term commitment and minimal maintenance costs. A disadvantage of homeownership is high up-front costs.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Morris, G. (2021, December 21). Advantages and disadvantages of owning a home. Retrieved February 15, 2022, from https://www.incharge.org/housing/homebuyer- education/homeownership-guide/advantages-and-disadvantages-of-owning-a-home/"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Andrea wants to save up some money to buy a used car for college. Which of the following is a decision she could make to help her reach her goal of buying a used car:",
+   "choices": {
+    "A": "Buying lottery tickets",
+    "B": "Working a summer job",
+    "C": "Purchasing lunch at school",
+    "D": "Volunteering at a food shelter"
+   },
+   "answer": "B",
+   "rationale": "Working a summer job. To reach her goal of saving up enough money to buy a used car, Andrea can make the decision to pick up a summer job. By picking up a summer job, she can save money from her paychecks to buy a car. Andrea's chances of winning the lottery are slim to none, so she should save the money instead of spending it on lottery tickets. Rather than purchasing lunch at school, she can pack a lunch. Volunteering at a food shelter is a great way for Andrea to give back to the community, but volunteering means she isn't receiving any payments for her time.",
+   "pi": {
+    "code": "FI:270",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Johnston, J. (2021, December 1). How to set financial goals: 6 simple steps. Retrieved February 14, 2022, from https://www.incharge.org/financial-literacy/budgeting-saving/how-to- set-financial-goals/"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "Which of the following statements about the importance of emergency funds is true:",
+   "choices": {
+    "A": "Emergency funds should typically be sufficient to pay one month's worth of expenses.",
+    "B": "Emergency funds increase the need to take out a loan or use credit cards.",
+    "C": "Emergency funds tend to be cash or highly liquid assets.",
+    "D": "Emergency funds should be used for vacations or entertainment."
+   },
+   "answer": "C",
+   "rationale": "Emergency funds tend to be cash or highly liquid assets. An emergency fund refers to money stashed away to be used as a financial safety net in a time of financial distress or to meet unexpected expenses. Emergency funds reduce the need to take out a loan or use credit cards, not increase them. Emergency funds should typically be sufficient to pay three to six months' worth of expenses, and some experts suggest even up to a year's worth of expenses. Money in emergency funds should not be used for vacations or entertainment; rather, it should only be used in the case of financial distress or to meet unexpected expenses. This includes car breakdowns, house repairs, the loss of a job, or a serious injury, to name a few.",
+   "pi": {
+    "code": "FI:270",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Kurt, D. (2022, February 9). Emergency funds. Retrieved February 14, 2022, from https://www.investopedia.com/terms/e/emergency_fund.asp"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Rowan is preparing a personal property inventory. He should",
+   "choices": {
+    "A": "exclude family heirlooms and photographs.",
+    "B": "include receipts for purchases.",
+    "C": "include generic descriptions.",
+    "D": "exclude garages and sheds."
+   },
+   "answer": "B",
+   "rationale": "Include receipts for purchases. As Rowan is preparing his personal property inventory, he should include detailed descriptions, locations, serial numbers, dates purchased, purchase prices, current values, photos and/or videos, and receipts, if possible. Rowan should include family heirlooms and photographs, and he should take inventory of any garage or shed on the property. His descriptions should be as detailed and specific as possible.",
+   "pi": {
+    "code": "FI:562",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Clark, A. (2020, January 18). How to make a personal property inventory list. Retrieved February 14, 2022, from https://brinkshome.com/smartcenter/how-to-make-a-personal- property-inventory-list"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "An employee benefits package might include which of the following:",
+   "choices": {
+    "A": "Income statement and life insurance",
+    "B": "Health insurance and income statement",
+    "C": "401(k) plan and income statement",
+    "D": "401(k) plan and life insurance"
+   },
+   "answer": "D",
+   "rationale": "401(k) plan and life insurance. Benefits are advantages or payments employees receive in addition to their wages (e.g., sick time, holiday pay, life insurance, health insurance, or 401(k) plan, which is an employee-sponsored, tax-deferred retirement plan). Benefits packages do not typically include a company's income statement.",
+   "pi": {
+    "code": "FI:068",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Indeed. (2021, March 25). A definitive guide to employee benefits packages. Retrieved February 11, 2022, from https://www.indeed.com/career-advice/pay-salary/benefits-package"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "Federal income tax and wage garnishments are two examples of",
+   "choices": {
+    "A": "job-related expenses.",
+    "B": "voluntary payroll deductions.",
+    "C": "retirement plans.",
+    "D": "mandatory payroll deductions."
+   },
+   "answer": "D",
+   "rationale": "Mandatory payroll deductions. Payroll deductions are withholdings from an employee's earnings, or income. Some deductions are mandatory, which means they are required by law. Mandatory payroll deductions include FICA tax, federal income tax, state and local taxes, and wage garnishments. Voluntary deductions are those that require employee consent, and they include health insurance premiums and retirement plans. Job-related expenses can include union dues and meals.",
+   "pi": {
+    "code": "FI:068",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Kappel, M. (2016, October 31). What are payroll deductions? Retrieved February 14, 2022, from https://www.patriotsoftware.com/blog/payroll/an-overview-of-payroll-deductions/"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Which of the following statements accurately describes the Financial Industry Regulatory Authority International's role:",
+   "choices": {
+    "A": "It maintains a consumer complaint database with key trends on consumer sentiment toward various industries.",
+    "B": "It was established in response to the 1929 stock market crash that led to the Great Depression.",
+    "C": "It has the power to take disciplinary action against individuals or brokerage firms that violate the industry's rules.",
+    "D": "It protects the public from unfair, deceptive, or fraudulent advertising practices."
+   },
+   "answer": "C",
+   "rationale": "It has the power to take disciplinary action against individuals or brokerage firms that violate the industry's rules. The Financial Industry Regulatory Authority (FINRA) International's main goal is to protect investors from unethical conduct in the financial industry. It oversees securities firms and oversees the exams that securities professionals must pass to qualify. FINRA International has the power to take disciplinary action against individuals or brokerage firms that violate the industry's rules. The Securities and Exchange Commission (SEC) was established in response to the stock market crash. The Consumer Financial Protection Bureau (CFPB) maintains a consumer complaint database. The Federal Trade Commission (FTC) protects the public from unfair and deceptive practices in advertising.",
+   "pi": {
+    "code": "BL:105",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Kagan, J. (2020, November 17). Financial Industry Regulatory Authority (FINRA). Retrieved February 16, 2022, from https://www.investopedia.com/terms/f/finra.asp"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "When Shauna's coworker talked about their take-home pay, she wasn't sure what they were talking about because she had never heard that term before. Then, Shauna realized that \"take-home pay\" is another term for",
+   "choices": {
+    "A": "taxable income.",
+    "B": "gross pay.",
+    "C": "net pay.",
+    "D": "fair play income."
+   },
+   "answer": "C",
+   "rationale": "Net pay. Net pay, or take-home pay, is the amount of money left after deductions have been subtracted from an employee's paycheck. The total amount of income an employee earns before deductions is gross pay. Taxable income is the portion of an individual's earnings that is subject to taxation, which is not always the same as gross pay. Fair play income is a fictitious term.",
+   "pi": {
+    "code": "FI:068",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Kappel, M. (2019, February 25). Your guide to take-home pay. Retrieved February 14, 2022, from https://www.patriotsoftware.com/blog/payroll/understanding-take-home-pay/"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "Why is it important to reconcile your checking account?",
+   "choices": {
+    "A": "It helps you take advantage of discounts.",
+    "B": "It helps you identify any discrepancies.",
+    "C": "It helps you make more money.",
+    "D": "It helps you invest more efficiently."
+   },
+   "answer": "B",
+   "rationale": "It helps you identify any discrepancies. By comparing your personal records with the bank's records, you can identify and resolve any discrepancies, errors, or omissions. Reconciling bank accounts does not help you make more money, take advantage of discounts, or invest more efficiently.",
+   "pi": {
+    "code": "FI:070",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Payne, K., & Strohm, M. (2021, August 2). How to do a bank reconciliation: Step by step. Retrieved February 15, 2022, from https://www.forbes.com/advisor/banking/bank- reconciliation-how-to/"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Which of the following statements about credit card agreements is true:",
+   "choices": {
+    "A": "They include how to handle a lost credit card.",
+    "B": "They do not include information on how to close an account.",
+    "C": "They are often short and simple to read.",
+    "D": "They are considered nonbinding agreements."
+   },
+   "answer": "A",
+   "rationale": "They include how to handle a lost credit card. A credit card agreement is a type of contract between a credit card company and a user of a credit card that outlines the terms, conditions, pricing, and penalties of the credit card. A credit card agreement includes the pricing information for a credit card (such as annual percentage rates, index rates, grace period, fees, etc.). It also includes every detail of your credit card, including how to handle a lost credit card, how to close an account, the types of transactions that can be made on a credit card, the credit limit, etc. Credit card agreements are often lengthy and complex, rather than short and simple to read because the user needs to know what they are agreeing to when applying for a credit card. Credit card agreements are considered legally binding agreements.",
+   "pi": {
+    "code": "FI:071",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Irby, L.T. (2021, June 24). What's in your credit card agreement. Retrieved February 15, 2022, from https://www.thebalance.com/credit-card-agreement-959995"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "Even when Marley can't pay off her entire credit card balance each month, she at least makes the minimum required payment to",
+   "choices": {
+    "A": "increase her credit score.",
+    "B": "avoid late fees.",
+    "C": "declare bankruptcy.",
+    "D": "raise the interest rate."
+   },
+   "answer": "B",
+   "rationale": "Avoid late fees. Many financial institutions charge late fees on top of the money already owed when a borrower is behind on payment. To avoid late fees, borrowers should try to at least make the minimum required payment each month, even if they can't pay off the entire card balance. Making a minimum payment is not related to increasing a credit score, declaring bankruptcy, or raising interest rates.",
+   "pi": {
+    "code": "FI:071",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Irby, L. (2021, October 25). How to manage debt of any size. Retrieved February 15, 2022, https://www.thebalance.com/how-to-manage-your-debt-960856"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Kari noticed a couple of withdrawals from her bank account that she did not make. Two days later, she received mail from a medical provider about a treatment she didn't get. Which of the following types of consumer fraud did Kari most likely suffer from:",
+   "choices": {
+    "A": "Phishing",
+    "B": "Credit card fraud",
+    "C": "Identity theft",
+    "D": "Debt collection fraud"
+   },
+   "answer": "C",
+   "rationale": "Identity theft. Identity theft is the fraudulent acquisition and use of a person's private identifying information (e.g., name, bank account number), usually for financial gain. Because someone used Kari's bank information in an unauthorized manner to withdraw money from her account and undergo medical treatment in her name, she suffered from identity theft. Credit card fraud occurs when someone steals or finds your credit card and obtains information from it to make purchases or use your card in a fraudulent manner. Phishing is an online identity theft scam that fools its victims into believing they are submitting sensitive, personal information (such as credit card numbers or bank passwords) to a legitimate website. Debt collection fraud is when scammers call or contact consumers demanding payment of fake outstanding debts.",
+   "pi": {
+    "code": "FI:073",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Fontinelle, A. (2021, June 14). The most common types of consumer fraud. Retrieved February 11, 2022, from https://www.investopedia.com/financial-edge/0512/the-most- common-types-of-consumer-fraud.aspx#toc-debt-collection-fraud"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "Parker decided to create an Instagram account to share pictures of nature he takes with his new camera. To create a strong and secure online password for his account, Parker should",
+   "choices": {
+    "A": "use his personal information.",
+    "B": "keep it short in length.",
+    "C": "make his password a nonsense phrase.",
+    "D": "reuse a password from another website."
+   },
+   "answer": "C",
+   "rationale": "Make his password a nonsense phrase. To create a strong and secure online password for his account, Parker should make his password a nonsense phrase. A secure password is one that cannot be easily guessed by others. If Parker's letter combinations in his password are not in the dictionary, in published literature, or grammatically correct, it will be harder for others to guess. Using numbers, symbols, uppercase letters, and lowercase letters can also make it more secure. A secure password is one that is long, one that does not contain personal information (such as a birthday, anniversary, pet name, etc.), and one that is not reused from another website.",
+   "pi": {
+    "code": "FI:073",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Mental Floss. (n.d.). 8 tips to make your passwords as strong as possible. Retrieved February 15, 2022, from https://www.mentalfloss.com/article/504786/8-tips-make-your- passwords-strong-possible"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Titus evaluates his goals, risk tolerance, and timeline, then spreads his assets across 50% stocks, 35% bonds, and 15% cash. In other words, Titus has properly __________ funds in his portfolio.",
+   "choices": {
+    "A": "protected",
+    "B": "diversified",
+    "C": "liquidated",
+    "D": "allocated"
+   },
+   "answer": "D",
+   "rationale": "Allocated. Asset allocation refers to the percentage of stocks, bonds, and cash in one's portfolio. By spreading his assets across stocks, bonds, and cash, Titus has allocated funds in his portfolio. If the situation described how Titus split the investments within each category (stocks, bonds, cash), that would be diversification. Liquidation means turning stocks, bonds, and real estate into cash, and it is generally used when a business goes bankrupt or when an investor sells their entire portfolio. There is always a degree of risk when investing, so it is unclear whether Titus protected funds in his portfolio.",
+   "pi": {
+    "code": "FI:283",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "New York Life. (2021, May 13). Asset allocation & diversification: The pillars of your financial plan. Retrieved February 15, 2022, from https://www.newyorklife.com/articles/asset- allocation-and-diversification"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "Which of the following expenses is tax deductible:",
+   "choices": {
+    "A": "Food",
+    "B": "Rent",
+    "C": "Charitable giving",
+    "D": "Entertainment"
+   },
+   "answer": "C",
+   "rationale": "Charitable giving. Charitable contributions are tax-deductible expenses, meaning they lower one's taxable gross income. Payments for rent, food, and entertainment are non-tax-deductible expenses.",
+   "pi": {
+    "code": "FI:074",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Ozyasar, H. (2019, March 12). What is the difference between deductible and non-deductible for the IRS? Retrieved February 14, 2022, from https://smallbusiness.chron.com/difference- between-deductible-nondeductible-irs-21818.html"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "Which of the following expenses are non-tax-deductible:",
+   "choices": {
+    "A": "Political contributions",
+    "B": "Student loan interest",
+    "C": "Health Savings Account (HSA) contributions",
+    "D": "401(k) and IRA contributions"
+   },
+   "answer": "A",
+   "rationale": "Political contributions. Political contributions are not tax-deductible expenses. Personal tax deductions include student loan interest, HSA contributions, 401(k) and IRA contributions, mortgage interest, charitable donations, and state and local taxes.",
+   "pi": {
+    "code": "FI:074",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Fishman, S. (2022, January 14). Top personal tax deductions. Retrieved February 14, 2022, from https://www.nolo.com/legal-encyclopedia/top-tax-deductions-29455.html"
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "A common reason one would consult with a tax advisor is to",
+   "choices": {
+    "A": "gain advice about their filing options.",
+    "B": "analyze the costs of risk and uncertainty.",
+    "C": "pass down assets to their heirs.",
+    "D": "help raise capital by issuing stock."
+   },
+   "answer": "A",
+   "rationale": "Gain advice about their filing options. A common reason one would consult with a tax advisor is to gain advice about their filing options. Tax advisors, also known as tax consultants, can also help with organizing and preparing tax documents and returns, evaluate one's tax liabilities, and complete complex tax forms. An actuary is a person who assesses risk and uncertainty using statistical analysis and helps design policies to minimize the cost of that risk. An estate planning attorney creates a financial plan for their clients by helping with drafting wills, naming guardians, selecting powers of attorney, passing down assets to heirs, and minimizing unnecessary taxes, among other things. An investment banker is a person who assists clients with the details and strategy that complicated financial matters (such as mergers, acquisitions, and issuing securities) require. Investment bankers often help others raise capital by issuing stock or borrowing money.",
+   "pi": {
+    "code": "FI:074",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "In Need Solutions. (2018, November 8). What's a tax consultant, and why do you need them? Retrieved February 14, 2022, from https://inneedsolutions.com/whats-a-tax- consultant-and-why-do-you-need-them/"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "It takes Theodore five years to pay off a loan of $1,000 with a 3% interest rate per year. What was the total cost of Theodore's loan?",
+   "choices": {
+    "A": "$1,150",
+    "B": "$150",
+    "C": "$1,500",
+    "D": "$11,500"
+   },
+   "answer": "A",
+   "rationale": "$1,150. The total cost of a loan is the principal (amount of money being borrowed) plus the amount of interest accrued during the time it takes to pay back the loan. The amount of interest a loan accrues is calculated by multiplying the principal times the interest rate ($1,000 X 3% [or 0.03] = $30) times the length of time for which the loan is made ($30 X 5 years = $150). So, Theodore paid $150 on top of his principal. The interest plus the principal is $1,150 ($150 + $1,000 = $1,150), the total cost of the loan.",
+   "pi": {
+    "code": "FI:782",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Kasasa. (2021, December 22). How to calculate loan payments in 3 easy steps. Retrieved February 15, 2022, from https://www.kasasa.com/blog/how-to-calculate-loan-payments-in-3- easy-steps"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "Roxanne wants to build charitable giving into her spending plan, but she needs to make sure the charity she donates to is a legitimate organization. Which of the following statements is true of legitimate charities:",
+   "choices": {
+    "A": "They sound very similar to another charity's name.",
+    "B": "They only accept cash, gift cards, or wire transfer.",
+    "C": "They will tell you what donations will be used for.",
+    "D": "They use most of the money as overhead."
+   },
+   "answer": "C",
+   "rationale": "They will tell you what donations will be used for. A charity that is real and legitimate tells its donors (and the public) what donations will be used for. Roxanne should be wary of an organization that uses most of its money for overhead (instead of supporting its cause) and one that sounds very similar to another charity's name (fraudulent charities try to take advantage of name recognition). A legitimate charity should accept forms of payment that are easily trackable. They should have options to donate other than cash, gift cards, or wire transfer, like with a check or credit card.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Asongwe, F. (2021, April 28). Five ways to tell if a charity is legitimate. Retrieved February 15, 2022, from https://labyrinthinc.com/five-ways-to-tell-if-a-charity-is-legitimate/"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "Quinn is responsible for maintenance and repair costs for her residence, and she has less mobility. These factors are",
+   "choices": {
+    "A": "advantages of homeownership.",
+    "B": "disadvantages of homeownership.",
+    "C": "advantages of renting.",
+    "D": "disadvantages of renting."
+   },
+   "answer": "B",
+   "rationale": "Disadvantages of homeownership. Quinn owns her home, which means she is responsible for maintenance and repair costs, and she has less mobility. These factors are disadvantages of homeownership. Advantages of homeownership include privacy, pride in ownership, tax incentives, and equity building. Advantages of renting include lower housing costs, shorter-term commitment, and minimal maintenance and repair costs. Disadvantages of renting include no tax incentives, no fixed housing costs, and no building of equity.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Morris, G. (2021, December 21). Advantages and disadvantages of owning a home. Retrieved February 15, 2022, from https://www.incharge.org/housing/homebuyer- education/homeownership-guide/advantages-and-disadvantages-of-owning-a-home/"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "Most financial professionals recommend setting aside six months' worth of expenses in an emergency fund. In which of the following situations would it make sense to access these funds:",
+   "choices": {
+    "A": "Down payment on a car",
+    "B": "Property taxes",
+    "C": "Unexpected medical bill",
+    "D": "Business startup costs"
+   },
+   "answer": "C",
+   "rationale": "Unexpected medical bill. An emergency fund should only be used when it's absolutely necessary. Situations like emergency medical expenses, emergency home repairs, car repairs after an accident, and/or living expenses after job loss are examples of when it would make sense to access these funds. An emergency fund should not be used for periodic, anticipated expenses, like paying property taxes, or for large financial goals, like making a down payment on a car or contributing to business startup costs.",
+   "pi": {
+    "code": "FI:270",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Irby, L. (2022, January 17). When to use your emergency fund. Retrieved February 11, 2022, from https://www.thebalance.com/when-should-you-use-your-emergency-fund-453900"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Fatima learns that one of the machines at her new business is broken and cannot fill a big order that came in last week. This is an example of a(n) __________ risk.",
+   "choices": {
+    "A": "strategic",
+    "B": "hazard",
+    "C": "operational",
+    "D": "financial"
+   },
+   "answer": "C",
+   "rationale": "Operational. Operational risks are the possible events and situations that can result from employee actions, core processes, and daily business activities. A production problem, such as a broken machine that cannot fill an order, is an example of an operational risk. Hazard risks are potential events or situations that can cause injury or harm to people, property, or the environment. Strategic risks can have a significant impact on the company's long-term plans and often concern the overall business environment, economic or political issues, or the company's objectives. Financial risks are possible events or situations that directly influence a company's cash flow.",
+   "pi": {
+    "code": "EC:011",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-EC-003—Lose, Win, or Draw (Business Risk)"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Which of the following is a common money-management mistake young adults make:",
+   "choices": {
+    "A": "Succumbing to peer pressure when spending",
+    "B": "Focusing on needs rather than wants",
+    "C": "Using student loan refunds to purchase needs",
+    "D": "Investing in the stock market"
+   },
+   "answer": "A",
+   "rationale": "Succumbing to peer pressure when spending. A common money-management mistake young adults make is succumbing to peer pressure. Peer pressure is something that almost every young adult will face, but they need to understand that it is OK to say \"no.\" If your friends want to go out to eat, go on a trip, or see a movie but you don't have enough money to responsibly participate, you don't need to give in to peer pressure. Young adults need to set financial goals and concentrate on what they really want out of their life to help them avoid overspending. Focusing on needs rather than wants, using student loan refunds to purchase needs, and investing in the stock market are not common mistakes young adults make. In fact, focusing on needs rather than wants is something young adults should do, as is spending any student loan refunds on needs. By focusing on needs such as groceries, rent, utilities, etc., you won't be overspending on wants. Investing in the stock market isn't a common mistake, as investing early and often can help you build wealth through your investments.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Fontinelle, A. (2021, November 15). The biggest financial hurdles young people face. Retrieved February 11, 2022, from https://www.investopedia.com/financial-edge/0712/the- biggest-financial-hurdles-young-people-face.aspx"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "Which of the following are two qualities of a person who is considered to be financially responsible:",
+   "choices": {
+    "A": "They live within their means and are prepared for the unexpected.",
+    "B": "They invest 10% of each paycheck into savings and spend more than they make.",
+    "C": "They use credit cards to help make ends meet and buy things they can afford.",
+    "D": "They welcome paying interest and pay some of their credit card balance each month."
+   },
+   "answer": "A",
+   "rationale": "They live within their means and are prepared for the unexpected. There are many qualities of a person who is considered to be financially responsible, and having these qualities can lead to several benefits. Two qualities of a financially responsible person are that they live within their means and are prepared for the unexpected. Living within your means and not overspending on wants can help you save more money for the long term and be prepared for the unexpected, such as the loss of a job, car issues, an injury, etc. Other qualities of a financially responsible person are that they invest 10% of each paycheck into savings and they buy things they can afford. Spending more than they make, using credit cards to help make ends meet, welcoming paying interest, and paying some of their credit card balance each month are all qualities of a financially irresponsible person. These actions can lead to consequences such as increased debt, a poor credit score, and a more difficult lifestyle. Financially responsible people spend less than they make, use credit cards for convenience, and pay most if not all of their credit card balance each month. In addition, they minimize the amount they spend in interest when possible.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Smith, L. (2021, August 15). The basics of financial responsibility. Retrieved February 11, 2022, from https://www.investopedia.com/articles/pf/09/financial-responsibility.asp"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "Which of the following is a characteristic of a financially responsible, single individual without dependents:",
+   "choices": {
+    "A": "They regularly finance a college fund.",
+    "B": "Their grocery store bills are larger.",
+    "C": "They have more capability to save.",
+    "D": "Their insurance plans are more expensive."
+   },
+   "answer": "C",
+   "rationale": "They have more capability to save. A characteristic of a financially responsible, single individual without dependents is that they have more capability to save. Although it may be harder for a single individual to save because they are relying solely on their own income, they do not have to pay for common expenses that come with having children. This, in turn, gives them a greater capability to save because they are spending money to take care of just themselves. The grocery store bill for a single person will be cheaper because they are buying for themselves rather than a family. An individual with dependents would often start a college fund for their children and would regularly contribute to it. That is not something a single individual without dependents has to worry about. In addition, a single individual without dependents will have smaller (and less expensive) insurance plans than someone who has dependents.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Fontinelle, A. (2021, October 7). Different types of families means different financial needs. Retrieved February 11, 2022, from https://blog.massmutual.com/post/changing- dependents#alone"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "Jerry and Tonya have been married for 15 years and have two young children named Timothy and Alexandra. During the early years of their marriage, though, Jerry and Tonya did not take personal finance seriously. Which of the following is a potential negative outcome of their poor financial planning early on in their marriage:",
+   "choices": {
+    "A": "The family is able to take frequent vacations.",
+    "B": "Jerry and Tonya are denied for a mortgage loan.",
+    "C": "Jerry is able to retire from work at 57.",
+    "D": "Alexandra takes out fewer loans for college."
+   },
+   "answer": "B",
+   "rationale": "Jerry and Tonya are denied for a mortgage loan. A potential negative outcome of Jerry and Tonya not taking personal finance seriously early on in their marriage could be that they are denied for a mortgage loan. To obtain a mortgage loan, one must have a good credit score and a strong debt-to-income ratio and be able to make a sizeable down payment. Because Jerry and Tonya did not take personal finance seriously early on in their marriage, they may not meet these, or other, qualifications for taking out a mortgage loan. If Jerry and Tonya took personal finance more seriously and managed their money responsibly early in their marriage, they would be able to take frequent family vacations, Jerry may be able to retire at a young age, and Alexandra could take out fewer loans for college, perhaps because her parents have a college fund for her.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Motske, J. (2018, August 13). How every financial decision affects all the others. Retrieved February 11, 2022, from https://www.trilogyfs.com/blog/how-every-financial-decision-affects- all-the-others/"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "A grocery store sells green grapes in three different-sized packages. The package of green grapes that weighs the least is the cheapest option, while a slightly heavier package costs more. Meanwhile, the heaviest package is the most expensive option. A customer can use this information to find the best value on grapes, which is an example of __________ pricing.",
+   "choices": {
+    "A": "even",
+    "B": "discount",
+    "C": "unit",
+    "D": "prestige"
+   },
+   "answer": "C",
+   "rationale": "Unit. Unit pricing is a pricing technique in which consumers are given the price per unit (pound, ounce, kilogram, etc.) for products, which allows customers to compare similar products to find the best value. Because the grapes are priced per weight, it is an example of unit pricing. Discount pricing is a pricing strategy where the original price of something is reduced with the goal of driving sales and increasing traffic. Even pricing is the use of an even number at the end of a price to suggest high quality. Prestige pricing is deliberately putting an artificially high price on a good or service to suggest high quality and status.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Merritt, C. (n.d.). How does unit pricing work? Retrieved February 11, 2022, from https://smallbusiness.chron.com/unit-pricing-work-17981.html"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "Julie is conducting online research to determine what type of laptop she wants to purchase. She is looking for a high-quality laptop but is working within a specific budget. How will conducting research before she makes a purchase likely impact her overall satisfaction?",
+   "choices": {
+    "A": "She will be more satisfied because it will help her save money.",
+    "B": "She will be more satisfied because she will only see positive reviews.",
+    "C": "She will be unsatisfied because it will require more effort on her part.",
+    "D": "She will be unsatisfied because information will be often limited."
+   },
+   "answer": "A",
+   "rationale": "She will be more satisfied because it will help her save money. Julie conducting online research to determine what type of laptop she wants to purchase will help her compare prices of different laptops and ultimately help her get the best bang for her buck. Since she is working within a specific budget, conducting prepurchase research will help her save money. Conducting research is important because it will allow Julie to see both positive and negative reviews for products, not just positive reviews. Researching a product before purchasing it will require more effort on Julie's part, but if she takes the research seriously, she will ultimately be satisfied with the purchase she makes. Information for products such as laptops is readily available, not limited, on several different types of websites.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Hansen, P. (2019). Researching products online before making large purchases. Retrieved February 11, 2022, from https://vocal.media/lifehack/researching-products-online-before- making-large-purchases"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "Which of the following is a behavior that can make consumers vulnerable to fraud:",
+   "choices": {
+    "A": "Making purchasing decisions based on emotions",
+    "B": "Talking to a trusted individual about the product or service",
+    "C": "Researching the product, service, or company",
+    "D": "Showing a fair amount of skepticism when engaging a salesperson"
+   },
+   "answer": "A",
+   "rationale": "Making purchasing decisions based on emotions. Making purchasing decisions based on emotions is a behavior that can make consumers vulnerable to fraud. Those who make impulsive decisions or ones based on emotions or feelings may not do their due diligence of checking the legitimacy of a product, service, company, or salesperson. This could lead to the consumer missing signs of a scam and could lead to fraud. Talking to a trusted individual about the product or service; researching the product, service, or company; and showing a fair amount of skepticism when engaging a salesperson are all ways in which consumers can reduce their risk of being a victim of fraud.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Sreenivasan, S., & Weinberger, L.E. (2019, August 26). Are you susceptible to being a victim of consumer fraud? Retrieved February 14, 2022, from https://www.psychologytoday.com/us/blog/emotional-nourishment/201908/are-you- susceptible-being-victim-consumer-fraud"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "Vickey and Sandra decided to be roommates and are looking for an apartment together. What financial conversation should Vickey and Sandra have before they officially sign a lease together?",
+   "choices": {
+    "A": "How monthly expenses are divided",
+    "B": "What the guidelines are for having guests",
+    "C": "What time of night quiet hours start",
+    "D": "How often they should clean the apartment"
+   },
+   "answer": "A",
+   "rationale": "How monthly expenses are divided. Before they officially sign a lease together, Vickey and Sandra should have a financial conversation to determine how monthly expenses are divided. This includes not only rent and utilities, but also other expenses such as cable, Wi-Fi, streaming services, shared groceries, etc. Determining who is responsible for paying these bills is another important conversation they should have. By doing this, it will help them meet their due dates, avoid late fees, and curb any potential conflict. Talking about the guidelines for having guests over, what time of night quiet hours start, and how often they should clean the apartment are also important conversations to have, but they are not necessarily financial in nature.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "SoFi. (2021, May 26). 25 tips for sharing expenses with roommates. Retrieved February 14, 2022, from https://www.sofi.com/learn/content/sharing-expenses-with-roommates/"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Which of the following financial institutions is non-depository:",
+   "choices": {
+    "A": "Savings associations",
+    "B": "Credit unions",
+    "C": "Commercial banks",
+    "D": "Brokerage firms"
+   },
+   "answer": "D",
+   "rationale": "Brokerage firms. Financial institutions are either depository, meaning they collect deposits from customers, or non-depository, meaning they provide financial services but do not collect deposits. Depository financial institutions include credit unions, commercial banks, and savings associations. Non- depository financial institutions include brokerage firms and insurance companies.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Donohoe, A. (2021, November 16). What is a financial institution? Retrieved February 14, 2022, from https://www.thebalance.com/what-is-a-financial-institution-5190896"
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "Sanjay is a member of his local, not-for-profit __________, where he takes advantage of higher interest rates, lower loan rates, and less red tape for borrowers. He also receives excellent customer service.",
+   "choices": {
+    "A": "commercial bank",
+    "B": "credit union",
+    "C": "savings and loan association",
+    "D": "online bank"
+   },
+   "answer": "B",
+   "rationale": "Credit union. Sanjay is a member of his local, not-for-profit credit union, where he takes advantage of higher interest rates, lower loan rates, and less red tape. Credit unions are typically smaller and have fewer employees, which means customers are top priority. This description does not fit a commercial bank, savings and loan association, or online bank.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Fay, B. (2020, May 18). Banks, credit unions & savings institutions. Retrieved February 14, 2022, from https://www.debt.org/credit/unions/banks-unions-savings-institutions/"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "Midnight is interested in working with a financial institution that provides financial advice and helps with buying and selling stocks and bonds. Midnight is looking for a(n)",
+   "choices": {
+    "A": "insurance company.",
+    "B": "savings and loan association.",
+    "C": "brokerage firm.",
+    "D": "credit union."
+   },
+   "answer": "C",
+   "rationale": "Brokerage firm. Brokerages help with financial advice and with buying and selling securities like stocks, bonds, and mutual funds. Neither savings and loan associations, insurance companies, nor credit unions offer assistance with securities transactions.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Donohoe, A. (2021, November 16). What is a financial institution? Retrieved February 15, 2022, from https://www.thebalance.com/what-is-a-financial-institution-5190896"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "Rocco wants to start investing. How should he proceed?",
+   "choices": {
+    "A": "Select an advisor who answers his questions and explains the process",
+    "B": "Work with a seller who promises great wealth and guaranteed returns",
+    "C": "Invest because his friends and family have already done so",
+    "D": "Choose a salesperson who offers inside information"
+   },
+   "answer": "A",
+   "rationale": "Select an advisor who answers his questions and explains the process. Rocco should choose a financial professional who answers his questions and explains the process of investing, instead of dodging questions or responding with jargon. A seller who promises great wealth and guaranteed returns is likely a fraudster. Rocco should carefully research his investments instead of relying on friends and family. Providing insider information is illegal.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Gurneet. (2021, March 16). Identify the investment fraud warning signs. Retrieved February 16, 2022, from https://www.investright.org/blog/empowered-investing/identify-the-investment- fraud-warning-signs/"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "In her career, Suzanne has worked as an accountant, securities trader, and treasurer, which are all examples of jobs in the __________ field.",
+   "choices": {
+    "A": "marketing",
+    "B": "finance",
+    "C": "management",
+    "D": "education"
+   },
+   "answer": "B",
+   "rationale": "Finance. The finance field includes career opportunities that relate to making strategic decisions to report, obtain, save, protect, and grow the financial assets of businesses and individuals. Jobs fall into categories such as accounting, banking services, corporate finance, and more. Jobs like accountant, securities trader, and treasurer are not part of the marketing, management, or education fields.",
+   "pi": {
+    "code": "PD:025",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-PD-025—Go for It! (Careers in Business)"
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "Melina is market-savvy and has a solid understanding of securities. She builds her portfolio strategically to maximize returns. How would you classify Melina's risk tolerance?",
+   "choices": {
+    "A": "Inflated",
+    "B": "Moderate",
+    "C": "Conservative",
+    "D": "Aggressive"
+   },
+   "answer": "D",
+   "rationale": "Aggressive. Melina understands the securities market and builds her portfolio strategically to maximize returns with maximum risk. Her risk tolerance is aggressive, meaning she is willing to risk more money than moderate or conservative investors. Inflated risk tolerance is a fictitious phrase.",
+   "pi": {
+    "code": "FI:279",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Twin, A. (2020, October 29). Risk tolerance. Retrieved February 15, 2022, from https://www.investopedia.com/terms/r/risktolerance.asp"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "Which of the following factors is a disadvantage of preferred stock:",
+   "choices": {
+    "A": "Lower long-term growth potential",
+    "B": "Not guaranteed dividends",
+    "C": "Less volatile share prices",
+    "D": "Being more likely to lose investment if company goes bankrupt"
+   },
+   "answer": "A",
+   "rationale": "Lower long-term growth potential. Disadvantages of preferred stock include lower long-term growth potential and no voting rights. Disadvantages of common stock include not guaranteed dividends, more volatile stock prices, and being more likely to lose your investment if the company goes bankrupt. Advantages of preferred stock include less volatile share prices and being more likely to recover some of your investment if the company goes bankrupt.",
+   "pi": {
+    "code": "PD:309",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "O'Shea, A. (2021, August 18). Different types of stocks you should know. Retrieved February 15, 2022, from https://www.nerdwallet.com/article/investing/types-of-stocks"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "Which of the following is a way in which a consumer can safeguard their information while using mobile and online banking:",
+   "choices": {
+    "A": "Using unique log-in credentials",
+    "B": "Saving their password in their phone notes",
+    "C": "Never changing their password",
+    "D": "Staying logged in at all times"
+   },
+   "answer": "A",
+   "rationale": "Using unique log-in credentials. A consumer can safeguard their information while using online and mobile banking by using unique log-in credentials. Your log-in credentials (username, pin, password, etc.) for your mobile or online banking should not be the same as your log-in credentials for your email, social media accounts, work accounts, etc. By keeping your log-in credentials unique, it will make them more secure from hackers. You should never save a password in your phone notes, as it will give someone easy access to your accounts if they have access to your phone. You should change passwords periodically for online or mobile banking to ensure security. You should always log out completely when finished with a banking session. Although some mobile or online banking services automatically log out once you close the app or web page, you should always take initiative to hit the log out button, just in case.",
+   "pi": {
+    "code": "FI:073",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Monroe Federal. (2022). Online and mobile banking safeguards. Retrieved February 15, 2022, from https://www.monroefederal.com/online-and-mobile-banking-safeguards/"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Financial advisors pay particular attention to __________, or how assets are spread across various classes within each category of stocks, bonds, and cash.",
+   "choices": {
+    "A": "equity",
+    "B": "allocation",
+    "C": "acquisition",
+    "D": "diversification"
+   },
+   "answer": "D",
+   "rationale": "Diversification. Asset diversification describes how assets are spread across various classes within each category of stocks, bonds, and cash. Diversification means selecting different types and forms of assets within stocks (e.g., small cap tech stocks, large cap energy stocks, foreign stocks). Asset allocation refers more broadly to the percentages of cash, stocks, and bonds in a portfolio overall. Acquisition is the process of taking possession of something—generally, one business's purchase of another business. Equity is common stock, or assets minus liabilities, meaning the value that would be returned to shareholders if all of a company's assets were liquidated and debts were paid off. Equity also means fairness and justice, which does not apply in this situation.",
+   "pi": {
+    "code": "FI:350",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "New York Life. (2021, May 13). Asset allocation & diversification: The pillars of your financial plan. Retrieved February 15, 2022, from https://www.newyorklife.com/articles/asset- allocation-and-diversification"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "Describe the relationship between stocks and bonds.",
+   "choices": {
+    "A": "Stock and bond prices are unrelated.",
+    "B": "When stock prices fall, bond prices fall.",
+    "C": "When stock prices rise, bond prices rise.",
+    "D": "When stock prices rise, bond prices fall."
+   },
+   "answer": "D",
+   "rationale": "When stock prices rise, bond prices fall. Stocks and bonds have an inverse relationship in terms of price. As stock prices rise, bond prices fall, and vice versa. When stock prices rise, more people are interested in that growth, so bond prices are less in demand and lower priced. When stock prices fall and investors want lower-risk investments instead, bonds become more popular and increase in price.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "LAP-FI-077—Invest for Success (Types of Investments)"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "Pete puts his money in a professionally managed portfolio, where it is pooled together with money from other investors. Pete is investing in a(n)",
+   "choices": {
+    "A": "mutual fund.",
+    "B": "corporate bond.",
+    "C": "preferred stock.",
+    "D": "exchange-traded fund (ETF)."
+   },
+   "answer": "A",
+   "rationale": "Mutual fund. A mutual fund bundles together many securities in a professionally managed portfolio. Mutual funds are made of pools of money gathered from many investors. Exchange-traded funds (ETFs) are similar to mutual funds, but ETFs are not managed by brokerage firms. A corporate bond is a loan in exchange for repayment after a specific length of time plus interest. Preferred stock provides shareholders with regular dividend payments but doesn't carry voting rights.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "LAP-FI-077—Invest for Success (Types of Investments)"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "Which of the following is a sign of legitimate investment opportunities:",
+   "choices": {
+    "A": "Pressure to invest as soon as possible",
+    "B": "Promises of risk-free investment opportunities",
+    "C": "Realistic assessment of potential returns",
+    "D": "Requesting payment by wiring money to a personal account"
+   },
+   "answer": "C",
+   "rationale": "Realistic assessment of potential returns. A financial professional who is presenting a legitimate investment opportunity will provide a realistic assessment of potential returns. Promises of risk-free investment opportunities, pressure to invest as soon as possible, and requesting payment by wiring money to a personal account are warning signs of investment fraud.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "LAP-FI-077—Invest for Success (Types of Investments)"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "Which of the following are common sources of income during retirement:",
+   "choices": {
+    "A": "IRAs, pensions, and college savings accounts",
+    "B": "Pensions, college savings accounts, and IRAs",
+    "C": "College savings accounts, pensions, and 401(k) plans",
+    "D": "401(k) plans, IRAs, and pensions"
+   },
+   "answer": "D",
+   "rationale": "401(k) plans, IRAs, and pensions. Common sources of income for retirees include 401(k) plans, individual retirement accounts (IRAs), and pensions. A 401(k) plan is an employee-sponsored, tax- deferred retirement plan. An IRA is a tax-deferred retirement plan, usually for people not covered by a 401(k) plan. A pension is a retirement fund that has been paid into by an employee and/or employer. A college savings account, which is an investment vehicle used to save funds for college, is not a source of retirement income.",
+   "pi": {
+    "code": "FI:569",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "FINRA. (2022). Sources of retirement income. Retrieved February 11, 2022, from https://www.finra.org/investors/learn-to-invest/types-investments/retirement/managing- retirement-income/sources-retirement-income"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "A benefit of enrolling in an employer-sponsored plan, such as a(n) __________, is that employees receive discounted services.",
+   "choices": {
+    "A": "501(c)(3)",
+    "B": "W-4",
+    "C": "I-9",
+    "D": "401(k)"
+   },
+   "answer": "D",
+   "rationale": "401(k). Employer-sponsored plans can include retirement savings plans, such as a 401(k), or health care savings plans, such as an HSA. Employees who take advantage of these plans benefit by receiving services at discounted prices. The W-4 is an IRS form about an employee's tax information. The I-9 is a form about an employee's employment eligibility. A 501(c)(3) is a nonprofit organization.",
+   "pi": {
+    "code": "FI:569",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Kagan, J. (2020, November 9). Employer-sponsored plan (ESP). Retrieved February 14, 2022, from https://www.investopedia.com/terms/e/employer_sponsored_plan.asp"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "Filing an insurance claim after which of the following actions could be considered insurance fraud:",
+   "choices": {
+    "A": "Losing a piece of expensive jewelry",
+    "B": "A criminal breaking your window with a rock",
+    "C": "Purposefully setting fire to your home",
+    "D": "Rear-ending another car while texting"
+   },
+   "answer": "C",
+   "rationale": "Purposefully setting fire to your home. Insurance fraud occurs when a person deceives an insurance company to obtain money or benefits to which they are not entitled. If you filed an insurance claim after purposefully setting your home on fire, you will have committed insurance fraud. By causing damage to your home on purpose to gain money or benefits, you will be guilty of property insurance fraud and could be subject to penalties such as fines, jail time, community service, probation, or even incarceration, depending on the severity of the crime. If a criminal breaks your window with a rock or you lose a piece of expensive jewelry, you can legally file a property insurance claim. Even if a car accident is your fault, such as rear-ending another car while you are texting, you should still file an auto insurance claim. Regardless of fault, you should report any car accident that involved damage or injury to your auto insurance company.",
+   "pi": {
+    "code": "FI:081",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Nolo. (n.d.). Insurance fraud laws and penalties. Retrieved February 15, 2022, from https://www.criminaldefenselawyer.com/crime-penalties/federal/Insurance-Fraud.htm"
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "Imagine you just bought a home. Which of the following is a responsibility you have to ensure the safety of other people:",
+   "choices": {
+    "A": "Shoveling snow off the sidewalk on your property",
+    "B": "Watering flowers and bushes in your backyard",
+    "C": "Power washing dirt stains off your driveway",
+    "D": "Painting your house a different color"
+   },
+   "answer": "A",
+   "rationale": "Shoveling snow off the sidewalk on your property. As a homeowner, you have the responsibility of ensuring the safety of others when they are on your property. In addition, you need to make sure that the immediate surroundings of your property are safe for other people. An example of this is shoveling snow off the sidewalk on your property. If someone slips, falls, and is injured as a result of unattended snow or ice on your sidewalk, they have the legal right to sue you. Watering flowers and bushes in your backyard, power washing dirt stains off your driveway, and painting your house a different color are other general responsibilities of homeowners, but they are not necessarily done to ensure the safety of other people.",
+   "pi": {
+    "code": "FI:081",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Sutter, B.O. (n.d.). Safety at home: Your responsibilities as a resident. Retrieved February 15, 2022, from https://www.allinjurieslawfirm.com/blog/safety-at-home-your-responsibilities- as-a-resident"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "When a user receives financial information, they should be able to safely assume that the information is reliable. For this to be true, the information should be",
+   "choices": {
+    "A": "accurate and biased.",
+    "B": "partial and up to date.",
+    "C": "unbiased and incomplete.",
+    "D": "complete and error-free."
+   },
+   "answer": "D",
+   "rationale": "Complete and error-free. A user of financial information should be able to safely assume that the information is reliable, meaning that it is complete and error-free. Other qualities of reliable financial information are that it is neutral (unbiased or impartial), accurate, up to date, and conformed to specific standards or rules. Reliable information is not incomplete, partial, or biased.",
+   "pi": {
+    "code": "FI:579",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-FI-579—By the Numbers (The Need for Financial Information)"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "Derrick and Melina are creating a personal cash flow statement. __________ are an example of a cash inflow for them, while __________ is an example of a cash outflow.",
+   "choices": {
+    "A": "Dividends on investments; the sale of assets",
+    "B": "Their paychecks; the cost of groceries",
+    "C": "Monthly rent payments; a car payment",
+    "D": "Taxes; interest from savings accounts"
+   },
+   "answer": "B",
+   "rationale": "Their paychecks; the cost of groceries. A personal cash flow statement is a financial summary that measures the cash inflows and outflows to determine a net cash flow for a specific period of time. Cash inflows are money that you earn, while cash outflows are money that you spend. Examples of cash inflows include paychecks, dividends on investments, sales of assets, and interest from savings accounts. Examples of cash outflows include the cost of groceries, monthly rent payments, car payments, and taxes.",
+   "pi": {
+    "code": "FI:091",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-FI-091—Count the Cash (Cash Flow Statements)"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "Assets and liabilities are important elements of a balance sheet. Assets are different than liabilities in that liabilities",
+   "choices": {
+    "A": "can be classified as tangible or intangible.",
+    "B": "present a future economic benefit.",
+    "C": "are placed first in a balance sheet.",
+    "D": "present a future obligation."
+   },
+   "answer": "D",
+   "rationale": "Present a future obligation. Liabilities are debts that a person or a business owes. As a result, liabilities present a future obligation. Meanwhile, assets are anything of value that an individual or a business owns and present a future economic benefit. Assets are placed first in a balance sheet, while liabilities are placed after \"total assets\" are calculated. Assets can be classified as tangible or intangible, in addition to current, noncurrent (or fixed), or fictitious. Liabilities can be classified as current or long-term.",
+   "pi": {
+    "code": "FI:093",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-FI-093—The Right Balance (The Nature of Balance Sheets)"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "A possible disadvantage of declaring bankruptcy is that it can",
+   "choices": {
+    "A": "liquidate your assets.",
+    "B": "forgive your debts.",
+    "C": "lower your credit rating.",
+    "D": "raise interest rates."
+   },
+   "answer": "C",
+   "rationale": "Lower your credit rating. Bankruptcy is a state of debt that cannot be resolved. When someone files or declares bankruptcy, they have reached a point where their debts are not able to be repaid. There can be many negative effects of declaring bankruptcy, including that it often lowers your credit rating and makes it more challenging to make big purchases or receive loans in the future. Forgiving debts, liquidating assets, and raising interest rates are not disadvantages of declaring bankruptcy.",
+   "pi": {
+    "code": "FI:568",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Tuovila, A. (2021, November 15). What is bankruptcy? Retrieved February 15, 2022, from https://www.investopedia.com/terms/b/bankruptcy.asp"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "Which of the following is a reason why an individual or household may want to consult with an estate planning attorney:",
+   "choices": {
+    "A": "To prepare and file tax returns and offer business consulting",
+    "B": "To help assess current assets and meet future financial goals",
+    "C": "To conduct audits and to prepare and analyze financial records",
+    "D": "To prepare a will and help select powers of attorney"
+   },
+   "answer": "D",
+   "rationale": "To prepare a will and help select powers of attorney. An estate planning attorney creates a financial plan for their clients by helping with drafting wills, naming guardians, selecting powers of attorney, passing down assets to heirs, and minimizing unnecessary taxes, among other things. A financial planner is a professional who specializes in helping people with personal financial matters, such as helping assess someone's current assets and helping them meet their future financial goals. An accountant is an individual who has had specialized training in accounting procedures and prepares, analyzes, and verifies a variety of financial data. Accountants can conduct audits, prepare and analyze financial records, prepare and file tax returns, and offer business consulting.",
+   "pi": {
+    "code": "FI:572",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "The American College of Financial Services. (2021, November 5). Estate planner vs financial planner. Retrieved February 14, 2022, from https://www.theamericancollege.edu/insights/estate-planner-vs-financial-planner"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "Which of the following information is most likely needed when applying for credit:",
+   "choices": {
+    "A": "PIN and legal name",
+    "B": "Annual income and executive summary",
+    "C": "Executive summary and PIN",
+    "D": "Legal name and annual income"
+   },
+   "answer": "D",
+   "rationale": "Legal name and annual income. When applying for credit, you typically need to provide information like your legal name, annual income, Social Security number, birth date, and address. An executive summary is the most important part of a company's business or marketing plan because it gives an overview of the entire document. A PIN (personal identification number) is a number chosen by an individual to access an account. Neither an executive summary nor a PIN are typically required when applying for credit.",
+   "pi": {
+    "code": "FI:625",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Credit.com. (2015, May 7). What do I need to apply for a credit card? Retrieved February 15, 2022, from https://www.credit.com/blog/what-do-i-need-to-apply-for-a-credit-card-115793/"
+   ],
+   "images": [
+    "data/img/personal-financial-literacy-icdc-2022/q80.png"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "In two years, Leah wants to work in the insurance field, like her parents. This is an example of a __________ goal.",
+   "choices": {
+    "A": "short-term",
+    "B": "long-term",
+    "C": "genealogical",
+    "D": "performance"
+   },
+   "answer": "B",
+   "rationale": "Long-term. A goal is an objective or want that you plan to fulfill—a specific outcome that you intend to work toward. Long-term goals are objectives that take a year or more to reach, while short-term goals are objectives that take less than a year to achieve. A performance goal is a goal that is described by the level of performance reached or by a task completed. Genealogical goal is a fictitious term.",
+   "pi": {
+    "code": "PD:018",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-PD-918—Go for the Goal (Goal Setting)"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "Which of the following is best characterized as a professional “journey” or “path” throughout one's life:",
+   "choices": {
+    "A": "Job",
+    "B": "Career",
+    "C": "Occupation",
+    "D": "Position"
+   },
+   "answer": "B",
+   "rationale": "Career. A career is a lifelong professional journey that is often comprised of many different jobs. For example, someone could have a career in education that includes jobs like teacher, principal, superintendent, etc. Job, occupation, and position all tend to encompass action that is more short-term (or less lifelong) than a career.",
+   "pi": {
+    "code": "PD:023",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Indeed. (2021, February 22). Career vs. job: What's the difference? Retrieved February 14, 2022, from https://www.indeed.com/career-advice/career-development/career-vs-a-job"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "When it comes to choosing the right financial advisor, the first factor you should consider is the advisor's",
+   "choices": {
+    "A": "professional fee.",
+    "B": "tax bracket.",
+    "C": "communication skills.",
+    "D": "experience and qualifications."
+   },
+   "answer": "D",
+   "rationale": "Experience and qualifications. When it comes to choosing the right financial advisor, the first factor you should consider is the advisor's experience and qualifications. A financial advisor with experience in the financial markets and working with clients is very important, as you will be handing over your financial information to them. A well-qualified advisor is one who has worked through several cycles of the economy and has received the formal education required for their position. Although, the financial advisor's communication skills and professional fee are each important factors to consider, they are factors that should be taken into account after considering the advisor's experience and qualifications. Once you know the experience and qualifications of an advisor, then you can consider the other factors. The advisor's tax bracket is not typically a factor considered when choosing a financial advisor.",
+   "pi": {
+    "code": "FI:076",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Mitra, G. (2021, October 1). 5 factors to consider when choosing a financial advisor. Retrieved February 14, 2022, from https://www.forbes.com/advisor/in/personal-finance/5- factors-to-consider-when-choosing-a-financial-advisor/"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "Carly is creative, confident, and determined. She keeps an open mind and is comfortable taking risks. She likes the idea of being independent and not micromanaged. Given these characteristics, which of the following career options would be the best fit for Carly:",
+   "choices": {
+    "A": "Entrepreneur",
+    "B": "Accountant",
+    "C": "Teacher",
+    "D": "Welder"
+   },
+   "answer": "A",
+   "rationale": "Entrepreneur. Entrepreneurs are people who identify an opportunity to create new value, develop and offer a unique product, assume the risks of starting and building a business, focus on the improvement and growth of that business, and receive personal and financial rewards for their efforts. Because Carly is creative, confident, and determined, as well as open-minded and willing to take risks, she would likely thrive as an entrepreneur. The aforementioned skills and qualities are not as directly associated with careers like accountant, teacher, and welder.",
+   "pi": {
+    "code": "PD:066",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-PD-066—Own Your Own (Career Opportunities in Entrepreneurship)"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "Which of the following is most likely to appear on a resume:",
+   "choices": {
+    "A": "Medical history",
+    "B": "Family history",
+    "C": "Employment history",
+    "D": "Financial history"
+   },
+   "answer": "C",
+   "rationale": "Employment history. A resume is a document used by job applicants to provide information about job experience, education, and qualifications to potential employers. Resumes should not include information about an applicant's family, medical, or financial history.",
+   "pi": {
+    "code": "PD:031",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Bloomethal, A. (2021, October 21). Resume. Retrieved February 11, 2022, from https://www.investopedia.com/terms/r/resume.asp"
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "Which of the following is an expense that a typical auto insurance policy will cover:",
+   "choices": {
+    "A": "Injuries you cause to someone else in a car accident",
+    "B": "Water leaking from the roof of your garage",
+    "C": "Personal belongings stolen from your car",
+    "D": "Damage to the stereo system you installed in your car"
+   },
+   "answer": "A",
+   "rationale": "Injuries you cause to someone else in a car accident. Bodily injury liability coverage is included in most typical auto insurance policies, as it applies to injuries that you, the policyholder, or the designated driver cause to someone else. If someone is injured during an accident you are at fault for, bodily injury liability coverage will help protect you in case the injured person tries to sue you. Other typical expenses auto insurance covers are an injury to the driver or passengers of the policyholder's car, damage you or someone else causes to someone else's property, damage to your car from a collision, or damage caused from fires, hail, etc. Water leaking from the roof of your garage, personal belongings stolen from your car, and damage to the stereo system you installed in your car are not covered in a typical auto insurance policy. Water leaking from the roof of your garage is something that renters or homeowners insurance will cover. Although your personal belongings were in your car, they are not typically covered by an auto insurance policy. Personal belongings are considered your personal property, so they would typically be covered in a renters or homeowners insurance policy. To cover a stereo system or another accessory you installed or added to your car, you would most likely need to purchase supplemental coverage.",
+   "pi": {
+    "code": "PD:319",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Hagen, K. (2021, July 15). 5 things your car insurance may not cover. Retrieved February 16, 2022, from https://www.fool.com/the-ascent/insurance/auto/articles/5-things-your-car- insurance-may-not-cover/"
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "While driving to work, another car collided with Tanner while he was making a turn. What is the first thing Tanner should do after the collision?",
+   "choices": {
+    "A": "Gather contact information from witnesses",
+    "B": "Immediately call his insurance company",
+    "C": "Take photos of any damage",
+    "D": "Check himself and others for injuries"
+   },
+   "answer": "D",
+   "rationale": "Check himself and others for injuries. The first thing Tanner should do after the collision is check himself and others for injuries. If someone is hurt or there is significant damage caused as a result of the collision, Tanner should call the police for assistance. Checking for injuries will also give Tanner information needed for filing an insurance claim. Although Tanner should also call his insurance company, take photos of any damage, and gather contact information from witnesses—all of which will be important when filing an insurance claim—these should not take precedence over checking for injuries after the collision.",
+   "pi": {
+    "code": "PD:319",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Ramsey Solutions. (2021, September 27). How to file an insurance claim: Everything you need to know. Retrieved February 16, 2022, from https://www.ramseysolutions.com/insurance/how-to-file-an-insurance-claim"
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "An expense that typical homeowners insurance will cover is damage caused by",
+   "choices": {
+    "A": "a flood or an earthquake.",
+    "B": "a fire or lightning.",
+    "C": "general wear and tear.",
+    "D": "termites or bugs."
+   },
+   "answer": "B",
+   "rationale": "A fire or lightning. Typical homeowners insurance will cover damage caused by a fire or lightning. It will also cover damage or destruction of a home caused by a hurricane, hail, or other disasters listed in a policy. In addition, typical homeowners insurance offers coverage for your personal belongings, liability protection, and coverage for additional living expenses. A standard policy will not pay for damage caused by a flood or an earthquake, as those will often require a supplemental or separate policy. General wear and tear and damage caused by termites or bugs are also not covered, as those are damages that result from neglect or a failure to properly maintain a property.",
+   "pi": {
+    "code": "PD:321",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Insurance Information Institute. (2022). What is covered by standard homeowners insurance? Retrieved February 16, 2022, from https://www.iii.org/article/what-covered- standard-homeowners-policy"
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "Two factors that influence the cost of homeowners insurance are",
+   "choices": {
+    "A": "your credit history and the number of cars you own.",
+    "B": "the location of your home and your marital status.",
+    "C": "where you graduated from college and your claims history.",
+    "D": "the age of your home and the city in which you grew up."
+   },
+   "answer": "B",
+   "rationale": "The location of your home and your marital status. The cost of homeowners insurance can depend on a variety of factors. Two of those factors are the location of your home and your marital status. If your home is in an area that has a history of vandalism, theft, or weather-related events, then it could increase the cost of your policy. Location can work positively too, as living near a fire station could reduce the cost. In addition, insurers will typically charge lower rates to married couples due to lower assumed risk and will often charge more for a single person. Other factors that could influence the cost of homeowners insurance include your credit history, your claims history, and the age of your home. The number of cars you own, where you graduated from college, and what city you grew up in are not factors that could impact the cost of homeowners insurance.",
+   "pi": {
+    "code": "PD:321",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Coleman, S. (2021, October 1). Factors that impact your cost of homeowners insurance. Retrieved February 16, 2022, from https://www.bankrate.com/insurance/homeowners- insurance/factors-that-impact-home-insurance-rates/"
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "Which of the following statements about purchasing life insurance as a young adult is true:",
+   "choices": {
+    "A": "It is best to wait to purchase life insurance until the age of 50.",
+    "B": "The younger you are, the more expensive life insurance will be.",
+    "C": "The sooner you buy life insurance, the larger the cash value will grow.",
+    "D": "It is more difficult to qualify for a life insurance plan if you are healthy."
+   },
+   "answer": "C",
+   "rationale": "The sooner you buy life insurance, the larger the cash value will grow. A benefit to purchasing life insurance as a young adult is that it will allow the cash value to grow larger. In simpler terms, some life insurance policies, such as a permanent life insurance policy, accumulate cash value over time as you pay premiums and by earning interest. As a result, the longer you have a life insurance plan, the more cash value you will have and be able to access if needed. The younger you are, the cheaper life insurance will be. It is best to purchase life insurance in your 20s rather than at the age of 50. Buying life insurance at a young age is cheaper because younger people are generally healthier and have less risk associated with them. In addition, buying at a young age could lock in lower rates as you age or develop any health issues. It is easier, not more difficult, to qualify for a life insurance plan if you are healthy, as there is less risk involved.",
+   "pi": {
+    "code": "PD:323",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Western & Southern Financial Group, Inc. (2021, July 19). The benefits of life insurance for young adults. Retrieved February 16, 2022, from https://www.westernsouthern.com/learn/financial-education/life-insurance-for-young-adults"
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "When applying for life insurance, the application will ask you for several different types of personal information. Which of the following is personal information that you must include on a life insurance application:",
+   "choices": {
+    "A": "Your lifestyle habits and date of birth",
+    "B": "Your PIN number at your bank and your height",
+    "C": "Your weight and your email password",
+    "D": "Your blood pressure and your salary"
+   },
+   "answer": "A",
+   "rationale": "Your lifestyle habits and date of birth. When applying for life insurance, you will need to fill out an application. This application will ask for several different types of personal information, including your date of birth and lifestyle habits. It is important to be truthful about your lifestyle habits (smoking, exercise, diet, etc.), as the company can increase your premium if it discovers you lied about something. Other personal information that a life insurance application will require is your name, address, employer, height, weight, medications you take, and financial information, including your salary and net worth. A life insurance application will not ask for your PIN number at your bank or for your email password. In addition, many life insurance companies and policies require an in-person medical exam, where they will take your blood pressure, get a blood or urine sample, and listen to your heartbeat, among other things. This exam is part of the underwriting process—when an insurance company evaluates the risk of insuring you and determines your rate—which comes after you complete an application. The information from this medical exam will be a separate document from the application you completed. Thus, you will not need to include information such as your blood pressure on your application.",
+   "pi": {
+    "code": "PD:323",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Adams, K. (2020, August 28). What to expect when applying for life insurance. Retrieved February 16, 2022, from https://www.investopedia.com/articles/pf/08/what-to-expect- insurance-application.asp"
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "Which of the following is an example of a large-cap company:",
+   "choices": {
+    "A": "Apple",
+    "B": "Valvoline",
+    "C": "AMC Entertainment",
+    "D": "Rite Aid"
+   },
+   "answer": "A",
+   "rationale": "Apple. Apple is a large-cap company, which means it has a market capitalization value of over $10 billion. Valvoline, the oil change company, is a mid-cap company with a market capitalization between $2 billion and $10 billion. AMC Entertainment and Rite Aid are small-cap companies with less than $2 billion in market capitalization.",
+   "pi": {
+    "code": "PD:236",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Chen, J. (2020, November 30). Large cap (big cap). Retrieved February 15, 2022, from https://www.investopedia.com/terms/l/large-cap.asp"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "Which of the following stocks is considered highly speculative and is valued at less than $5:",
+   "choices": {
+    "A": "Initial public offering (IPO) stocks",
+    "B": "Penny stocks",
+    "C": "Environmental, social, and corporate governance (ESG) stocks",
+    "D": "Blue-chip stocks"
+   },
+   "answer": "B",
+   "rationale": "Penny stocks. Penny stocks are valued at less than $5 and are considered highly speculative. Blue-chip stocks are dependable and have a large market capitalization. IPO stocks are issued when a company goes public. ESG stocks highlight environmental protection, social justice, and ethical corporate governance practices. Neither blue-chip, IPO, nor ESG stocks are valued at less than $5.",
+   "pi": {
+    "code": "PD:309",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Smith, T. (2022, January 15). Types of stocks. Retrieved February 15, 2022, from https://www.investopedia.com/types-of-stocks-5215684"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "Which of the following factors is an advantage of common stock:",
+   "choices": {
+    "A": "Lower long-term growth potential",
+    "B": "Guaranteed dividends",
+    "C": "Less volatile share prices",
+    "D": "Voting rights"
+   },
+   "answer": "D",
+   "rationale": "Voting rights. Advantages of common stock include the potential for higher long-term returns and voting rights. Advantages of preferred stock include guaranteed dividends and less volatile share prices. Disadvantages of preferred stock include lower long-term growth potential and no voting rights.",
+   "pi": {
+    "code": "PD:309",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "O'Shea, A. (2021, August 18). Different types of stocks you should know. Retrieved February 15, 2022, from https://www.nerdwallet.com/article/investing/types-of-stocks"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "Questions like \"What are your investment goals?\" and \"What's your time horizon?\" are useful in determining one's",
+   "choices": {
+    "A": "risk tolerance.",
+    "B": "personal volatility.",
+    "C": "activity quota.",
+    "D": "bond rating."
+   },
+   "answer": "A",
+   "rationale": "Risk tolerance. Questions like \"What are your investment goals?\" and \"What's your time horizon?\" are useful in determining one's risk tolerance. Risk tolerance is a measure of how much risk an investor is willing to accept in exchange for potentially high returns. Evaluating risk tolerance is in regard to market volatility, not personal volatility. Activity quotas are designed to control the ways that salespeople use their time and efforts. Bond rating is the ranking of bond issuers according to their risk of default; it is the letter score assigned to a company based on the financial responsibility it has demonstrated.",
+   "pi": {
+    "code": "FI:279",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "U.S. Bank. (2021, February 9). 5 questions to help you determine your investment risk tolerance. Retrieved February 15, 2022, from https://www.usbank.com/financialiq/invest- your-money/investment-strategies/whats-your-investment-risk-tolerance.html"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "Which of the following is a disadvantage of investing in stocks:",
+   "choices": {
+    "A": "Taxes on profitable stock sales",
+    "B": "Growing with the economy",
+    "C": "Staying ahead of inflation",
+    "D": "Less risk than bonds"
+   },
+   "answer": "A",
+   "rationale": "Taxes on profitable stock sales. Disadvantages of investing in stocks include high risk, time involved in research, and taxes on profitable stock sales. Advantages of investing in stocks include growing with the economy, staying ahead of inflation, and liquidity. Investing in stocks is riskier than investing in bonds.",
+   "pi": {
+    "code": "PD:309",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Amadeo, K. (2022, February 15). Pros and cons of investing in stocks. Retrieved February 16, 2022, from https://www.thebalance.com/stock-investing-for-the-individual-investor- 3306182"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "There are consumer protection laws in place in several countries that prohibit unfair and deceptive business practices. A business practice is considered deceptive, rather than unfair, when it",
+   "choices": {
+    "A": "misleads or is likely to mislead consumers.",
+    "B": "causes or is likely to cause injury to consumers.",
+    "C": "can't be reasonably avoided by consumers.",
+    "D": "isn't outweighed by benefits to consumers or competition."
+   },
+   "answer": "A",
+   "rationale": "Misleads or is likely to mislead consumers. A business practice is considered deceptive, rather than unfair, when it misleads or is likely to mislead consumers. It can also be considered deceptive when a consumer's interpretation of the business practice is considered reasonable under the circumstances or the business practice is material. A business practice is considered unfair when it causes or is likely to cause injury to consumers, it can't be reasonably avoided by consumers, or it isn't outweighed by benefits to consumers or competition.",
+   "pi": {
+    "code": "PI:017",
+    "area": "PI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Federal Reserve. (n.d.). Federal Trade Commission Act: Section 5: Unfair or deceptive acts or practices. Retrieved February 14, 2022, from https://www.federalreserve.gov/boarddocs/supmanual/cch/ftca.pdf"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "The manufacturer's warranty on Oscar's car recently expired, and he is trying to decide if he wants to sign up for an extended warranty. Which of the following is a benefit to Oscar signing up for an extended car warranty:",
+   "choices": {
+    "A": "The price of the warranty is low.",
+    "B": "He may never need to use the warranty.",
+    "C": "It can help him keep his car longer.",
+    "D": "Most, but not all, repairs are covered."
+   },
+   "answer": "C",
+   "rationale": "It can help him keep his car longer. An extended warranty is a lengthened warranty offered to consumers to cover the costs of repairs after a manufacturer's warranty or factory warranty has expired. Extended warranties are common in cars. An extended warranty will not only save Oscar money in repairs, but it will also help him keep his car longer. An extended warranty will keep his repair costs low and can make it more affordable to stay in his current car rather than purchase a new car. Other benefits of Oscar signing up for an extended warranty are peace of mind and extra perks such as roadside assistance. Oscar never needing to use the warranty is a potential con of an extended warranty. In addition, the price of an extended warranty is typically high rather than low. The warranty covering most, but not all, repairs is also considered a con of an extended warranty.",
+   "pi": {
+    "code": "PM:020",
+    "area": "PM",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "LAP-PM-004—Promises, Promises (Warranties and Guarantees)"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "Which of the following is an example of a business practice that is considered to be unfair or deceptive:",
+   "choices": {
+    "A": "Reducing prices so they are lower than your competition",
+    "B": "Basing your new product on a competitor's product",
+    "C": "Falsely representing your goods or services",
+    "D": "Offering an exchange of a product rather than a full refund"
+   },
+   "answer": "C",
+   "rationale": "Falsely representing your goods or services. A business practice that is considered to be unfair or deceptive is falsely representing your goods or services. This practice can mislead the public and can have negative effects on the consumer and the general public. Basing your new product on a competitor's product, reducing prices so they are lower than your competition, and offering an exchange of a product rather than a full refund are all considered legal—not unfair or deceptive—business practices.",
+   "pi": {
+    "code": "PR:101",
+    "area": "PR",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LaMance, K. (2018, April 11). Deceptive trade practices. Retrieved February 14, 2022, from https://www.legalmatch.com/law-library/article/deceptive-trade-practices.html"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "Smythe shared a draft of his business plan with a colleague for feedback. The colleague liked the draft overall, but they recommended that Smythe add an additional segment to the end of the business plan for any relevant supporting information. What component did the colleague recommend?",
+   "choices": {
+    "A": "Executive summary",
+    "B": "Table of contents",
+    "C": "Appendix",
+    "D": "Management plan Personal Financial Literacy Exam PFL – Personal Financial Literacy Event"
+   },
+   "answer": "C",
+   "rationale": "Appendix. An appendix is a segment added to the end of a document that includes supporting information. The purpose is to provide details for further investigation. The table of contents is the portion of a document, normally appearing in the beginning, in which the sections are listed with their page numbers for easy navigation. The executive summary is the most important part of a company's business plan because it gives an overview of the entire document. The management plan usually provides information about a company's leadership or management team.",
+   "pi": {
+    "code": "SM:007",
+    "area": "SM",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-SM-007—Plan Now, Succeed Later (Nature of Business Plans)"
+   ]
+  }
+ ]
+}

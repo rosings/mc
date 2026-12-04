@@ -1,0 +1,2013 @@
+{
+ "id": "finance-provincials-2023",
+ "cluster": "Finance",
+ "level": "Provincials",
+ "stage": "Provincials",
+ "year": 2023,
+ "variant": 1,
+ "title": "Provincials 2023",
+ "sourcePdf": "Finance-20261203T162153Z-1-001/Finance/Provincials/Provincials_2023.pdf",
+ "testNumber": "1274",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Which of the following is an example of a policy that's influenced by environmental law:",
+   "choices": {
+    "A": "Medicine must be approved to be marketed to the public.",
+    "B": "In many places, seatbelts are required by the government.",
+    "C": "Drinking water must meet state, provincial, and federal quality standards.",
+    "D": "Drivers must obey posted speed limits."
+   },
+   "answer": "C",
+   "rationale": "Drinking water must meet state, provincial, and federal quality standards. Water meeting state, provincial, and federal quality standards is required by environmental law. Environmental law includes all government regulations that protect the environment, wildlife, endangered species, water, and land and that prevent pollution and over-cutting of forests. Because of environmental law, businesses must dispose of hazardous chemicals in safe, approved ways to protect the land and water. They also must meet emissions standards to protect the quality of the air. Seatbelts, medicine, and speed limit regulations are all important, but none of them are influenced specifically by environmental law.",
+   "pi": {
+    "code": "BL:073",
+    "area": "BL",
+    "text": "Discuss the nature of environmental law"
+   },
+   "sources": [
+    "Legal Career Path. (2022). What is environmental law? Retrieved October 6, 2022, from https://legalcareerpath.com/what-is-environmental-law/"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "A primary responsibility of administrative law is to",
+   "choices": {
+    "A": "establish congressional/parliamentary committees.",
+    "B": "interpret constitutional laws.",
+    "C": "overturn lower courts' decisions.",
+    "D": "enforce agency regulations."
+   },
+   "answer": "D",
+   "rationale": "Enforce agency regulations. Administrative law deals with the rules and regulations that have been established by governmental agencies. Government and independent agencies have the authority to enact and enforce regulations for various administrative functions, including aviation, taxation, and commerce. The legislative branch of government establishes congressional/parliamentary committees. The judicial branch of government interprets constitutional law and in some instances may overturn a lower court's judicial decision.",
+   "pi": {
+    "code": "BL:074",
+    "area": "BL",
+    "text": "Discuss the role of administrative law"
+   },
+   "sources": [
+    "Legal Information Institute. (2022, June). Administrative law. Retrieved October 6, 2022, from https://www.law.cornell.edu/wex/administrative_law"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "A public corporation's board of directors has the fiduciary responsibility to ensure that the company makes decisions that protect the financial interests of",
+   "choices": {
+    "A": "board members.",
+    "B": "all shareholders.",
+    "C": "the community at large.",
+    "D": "government entities."
+   },
+   "answer": "B",
+   "rationale": "All shareholders. Fiduciary responsibility involves acting in the best interest of a client or benefactor and making wise financial decisions on their behalf. A corporation's board of directors consists of individuals who are appointed or elected to make decisions on behalf of the shareholders—the company's owners. Board members, local community members, and government officials may or may not be shareholders.",
+   "pi": {
+    "code": "BL:133",
+    "area": "BL",
+    "text": "Discuss legal considerations in the finance industry"
+   },
+   "sources": [
+    "DirectorPoint. (2022). Board membership 101: Fiduciary duties. Retrieved October 6, 2022, from https://landing.directorpoint.com/board-members-2/board-member-duties-101"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "Several months ago, Erin convinced Sebastian to invest in her new business that sells health supplements. Erin promised that Sebastian would receive a 10% return on his investment every month. Since investing in Erin's company, though, Sebastian hasn't earned any money on his investment. Instead, Erin seems to have used his investment to financially reward earlier investors. Which type of investment scheme does this example most likely describe?",
+   "choices": {
+    "A": "Ponzi scheme",
+    "B": "Prime bank scheme",
+    "C": "Annuities scam",
+    "D": "Predatory lending"
+   },
+   "answer": "A",
+   "rationale": "Ponzi scheme. A Ponzi scheme is an investment scheme in which higher level investors take money from lower level investors without giving them the returns they were promised. In this situation, Erin obtained an investment from Sebastian that she has not paid back. This example does not depict an annuities scam, a prime bank scheme, or predatory lending.",
+   "pi": {
+    "code": "BL:133",
+    "area": "BL",
+    "text": "Discuss legal considerations in the finance industry"
+   },
+   "sources": [
+    "New York State Attorney General. (n.d.). Common investment scams. Retrieved October 6, 2022, from https://ag.ny.gov/investor-protection/common-investment-scams"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following is a tax-deductible gift:",
+   "choices": {
+    "A": "Inherited items",
+    "B": "Stocks",
+    "C": "Charitable donation",
+    "D": "Vacation home"
+   },
+   "answer": "C",
+   "rationale": "Charitable donation. Gifts are money, financial products, or property given to an individual or organization. Some gifts, such as charitable donations, are tax deductible. This means that the donor pays a reduced amount of tax or is exempt from paying the tax, depending on the type and value of the gift. Vacation homes, stocks, and inherited items are taxable gifts.",
+   "pi": {
+    "code": "BL:134",
+    "area": "BL",
+    "text": "Discuss the effect of tax laws and regulations on financial transactions"
+   },
+   "sources": [
+    "Internal Revenue Service. (2022, May 2). Frequently asked questions on gift taxes. Retrieved October 6, 2022, from https://www.irs.gov/businesses/small-businesses-self-employed/frequently- asked-questions-on-gift-taxes"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "The Frank and Fitzer Corporation pays federal and state income tax on its earnings. Its stockholders also pay taxes on any dividends that they receive from the company. Frank and Fitzer's earnings are subject to __________ taxation.",
+   "choices": {
+    "A": "proportional",
+    "B": "regressive",
+    "C": "double",
+    "D": "progressive"
+   },
+   "answer": "C",
+   "rationale": "Double. Double, or dual, taxation occurs when two different taxes are levied on the same income. Frank and Fitzer's earnings are subject to double taxation because the company pays taxes on its income, and its stockholders must pay taxes on any dividends that they receive from the company. If a government levies a proportional tax, everyone pays the same percentage of income in taxes. A progressive tax requires individuals with higher incomes to pay a higher percentage of income in taxes. A regressive tax requires individuals with lower incomes to pay a higher percentage of income in taxes. There is not enough information provided to determine if a proportional, progressive, or regressive tax system exists.",
+   "pi": {
+    "code": "BL:134",
+    "area": "BL",
+    "text": "Discuss the effect of tax laws and regulations on financial transactions"
+   },
+   "sources": [
+    "Kagan, J. (2022, June 9). Double taxation. Retrieved Ocober 6, 2022, from https://www.investopedia.com/terms/d/double_taxation.asp"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "A financial institution fails to comply with an important government regulation. The financial institution will most likely",
+   "choices": {
+    "A": "get a better reputation.",
+    "B": "pay a fine.",
+    "C": "gain new business.",
+    "D": "avoid an audit."
+   },
+   "answer": "B",
+   "rationale": "Pay a fine. Financial institutions often have to pay fines for noncompliance. Noncompliance does not typically lead to a better reputation or new business. In fact, clients may be reluctant to do business with a financial institution known for breaking the rules. Financial institutions can be audited by government agencies.",
+   "pi": {
+    "code": "BL:148",
+    "area": "BL",
+    "text": "Discuss the nature and scope of compliance in the finance industry"
+   },
+   "sources": [
+    "Scott, C. (2019, August 20). The dangers of non-compliance for your business. Retrieved October 6, 2022, from https://quickbooks.intuit.com/r/manage-employees/the-dangers-of-non-compliance-for- your-business"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "Which of the following is a benefit of using technology in compliance:",
+   "choices": {
+    "A": "Less need for procedures and policies",
+    "B": "Better risk management",
+    "C": "Lower cost of implementing compliance",
+    "D": "Decreased transparency"
+   },
+   "answer": "B",
+   "rationale": "Better risk management. Compliance technology facilitates more communication and transparency in regard to risks. This allows companies to better prepare for the risks that are most likely to affect them. Compliance technology also provides one place to store and organize risks that can be accessed by everyone. Using technology in compliance increases transparency rather than decreasing it. Using technology in compliance does not reduce the need for policies and procedures. Finally, using technology in compliance does not lower compliance implementation costs.",
+   "pi": {
+    "code": "BL:149",
+    "area": "BL",
+    "text": "Describe the use of technology in compliance"
+   },
+   "sources": [
+    "Fadlallah, H. (2018, November 7). How information technologies influenced risk management? Retrieved October 6, 2022, from https://towardsdatascience.com/how-information-technologies- influenced-risk-management-7eb3a38d253"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Megan is working with a group member who's explaining her part of a project. Megan wants to make sure her group member knows she's listening, so she says things like, “I see,” “uh-huh,” and “I understand.” Which active listening skill is Megan demonstrating?",
+   "choices": {
+    "A": "Paraphrasing the message to test her understanding",
+    "B": "Collecting all the information possible",
+    "C": "Repeating critical information",
+    "D": "Using a verbal acknowledgment response"
+   },
+   "answer": "D",
+   "rationale": "Using a verbal acknowledgment response. In one-on-one or small group conversations like Megan's, a short verbal response lets the speaker know you are paying close attention. By saying things like “I see” or “uh-huh,” you let the other person know that you're actively listening. Repeating critical information is another important active listening skill that involves repeating things like phone numbers, names, or websites. When you paraphrase the message, you repeat what the other person said but in your own words. When you collect all the information possible, you observe gestures, interpret body language, and listen to the person's tone of voice. All of these are important active listening skills, but they aren't what Megan is doing in this example.",
+   "pi": {
+    "code": "CO:017",
+    "area": "CO",
+    "text": "Demonstrate active listening skills"
+   },
+   "sources": [
+    "LAP-CO-017—Listen Up! (Demonstrating Active Listening Skills)"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "Which of the following is an example of an informational message geared toward an external audience:",
+   "choices": {
+    "A": "An inventory report",
+    "B": "An office calendar",
+    "C": "An employee handbook",
+    "D": "A print advertisement"
+   },
+   "answer": "D",
+   "rationale": "A print advertisement. Informational messages involve communicating data, facts, or knowledge to a message receiver. Print advertisements communicate information about a business's products to customers or potential customers, which are external audiences. An employee handbook, an inventory report, and an office calendar are types of information provided to the business's employees, who are an internal audience.",
+   "pi": {
+    "code": "CO:039",
+    "area": "CO",
+    "text": "Write informational messages"
+   },
+   "sources": [
+    "Duggan, T. (2019, January 31). Examples of external communications in the workplace. Retrieved October 6, 2022, from https://smallbusiness.chron.com/examples-external-communications- workplace-10949.html"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "To contribute to a discussion in a useful way, you should avoid",
+   "choices": {
+    "A": "blurting out statements without thinking.",
+    "B": "talking about what's on your mind.",
+    "C": "stating opinions and stick to the facts.",
+    "D": "paying attention when others are speaking."
+   },
+   "answer": "A",
+   "rationale": "Blurting out statements without thinking. To contribute to a discussion in a useful way, you should think about what you want to say before speaking. Make sure that you state accurate information and that you don't say something in a way that is offensive to others. You should communicate facts and express opinions when appropriate. You should talk about what's on your mind. And, you should pay attention when others are speaking.",
+   "pi": {
+    "code": "CO:053",
+    "area": "CO",
+    "text": "Participate in group discussions"
+   },
+   "sources": [
+    "Braden, M. (2022, March 31). Focus on conversation rather than debate to improve your communication skills. Retrieved October 6, 2022, from https://www.forbes.com/sites/forbescoachescouncil/2022/03/31/focus-on-conversation-rather-than- debate-to-improve-your-communication-skills/?sh=4cc7dd2da164"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "An employee with a prominent company position regularly uses offensive language criticizing government leaders in his personal social media posts. He is putting his company at risk of",
+   "choices": {
+    "A": "higher corporate taxation rates.",
+    "B": "developing a social media footprint.",
+    "C": "developing a negative public image.",
+    "D": "being prosecuted for defamation."
+   },
+   "answer": "C",
+   "rationale": "Developing a negative public image. Employees who share negative information publicly on social media create risk for themselves and their company by building a negative image that can easily transfer to the company they work for. The company is not likely to be prosecuted for defamation since the remarks were not written by the company and did not occur within official corporate communications. Corporate taxes are enacted by law, not in response to isolated events. Every company that has some type of online presence (e.g., website, social media account) has a social media footprint.",
+   "pi": {
+    "code": "CO:205",
+    "area": "CO",
+    "text": "Describe the impact of a person's social media brand on the achievement of organizational objectives"
+   },
+   "sources": [
+    "Chase, C. (2021, July 13). How your employees' social media behavior could impact your business. Retrieved October 6, 2022, from https://www.directive.com/blog/how-your-employees-social-media- behavior-could-impact-your-business.html"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "What is a guideline for employees to follow in handling customer inquiries?",
+   "choices": {
+    "A": "Try to make a sale while you're answering each inquiry",
+    "B": "Make sure you clearly understand customers' inquiries",
+    "C": "Don't try to handle inquiries when you are busy with a sale",
+    "D": "Spend as little time as possible answering customers' inquiries"
+   },
+   "answer": "B",
+   "rationale": "Make sure you clearly understand customers' inquiries. Customers' inquiries are not always phrased in such a way that employees can easily determine what customers want to know. Employees should find out exactly what the customers are asking in order to give them the most accurate answers. Inquiries should be handled as courteously as sales, which means spending whatever time is needed to answer them. In many cases, it would be inappropriate to try to sell something to a customer who asks a question. Employees who are busy with a sale can often take a moment to answer a single question for another customer without being rude to the first customer. If the second customer has additional questions, they should be asked to wait until you can give those questions your full attention.",
+   "pi": {
+    "code": "CR:006",
+    "area": "CR",
+    "text": "Respond to customer inquiries"
+   },
+   "sources": [
+    "Live Agent. (2022). How to respond to a customer request. Retrieved October 6, 2022, from https://www.liveagent.com/academy/customer-requests-questions-issues/"
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "Handling customer complaints may allow a business to",
+   "choices": {
+    "A": "gather more accurate product and marketing information.",
+    "B": "expand its facilities.",
+    "C": "learn inside information about its competitors.",
+    "D": "afford raises for all of its employees."
+   },
+   "answer": "A",
+   "rationale": "Gather more accurate product and marketing information. Handling customer complaints may allow the business to gather more accurate product and marketing information (e.g., information about frequent product issues or contact information for repeat customers). Handling customer complaints is not likely to allow a business to afford raises for its employees, learn inside information about its competitors, or expand its facilities.",
+   "pi": {
+    "code": "CR:010",
+    "area": "CR",
+    "text": "Handle customer/client complaints"
+   },
+   "sources": [
+    "LAP-CR-010—Righting Wrongs (Handling Customer Complaints)"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "Anna, the Bank Plus customer relationship manager, recently developed and implemented a new customer relationship strategy across the organization. The strategy emphasizes better understanding of customer needs. Anna also developed a recognition program to reward employees for delivering quality customer service. Which of the following is most likely to be Anna's primary goal in implementing the new strategy:",
+   "choices": {
+    "A": "Promoting the bank's new products and services",
+    "B": "Publicly recognizing outstanding bank employees",
+    "C": "Developing stronger long-term customer relationships",
+    "D": "Reducing the number of forms new customers must fill out"
+   },
+   "answer": "C",
+   "rationale": "Developing stronger long-term customer relationships. By learning and better meeting customers' wants and needs, bank employees—and ultimately, the bank as a whole—are able to develop stronger long-term relationships with customers. And, as the bank builds goodwill among its customers, those customers are likely to become loyal bank clientele. Although bank employees will be recognized for delivering quality customer service as a result of the new strategy, it is not likely to be Anna's primary goal. Based on the information provided, the new strategy is unrelated to new products and services or the number of forms that new customers must fill out.",
+   "pi": {
+    "code": "CR:012",
+    "area": "CR",
+    "text": "Explain the responsibilities of finance professionals in providing client services"
+   },
+   "sources": [
+    "MindTools. (2022). Customer service mindset. Retrieved October 6, 2022, from https://www.mindtools.com/pages/article/newCDV_77.htm"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Catherine has been Trevor's financial planner for 10 years. Because Trevor feels that Catherine has his best interests in mind and keeps him updated on his investments, he told several of his friends and colleagues about Catherine's expertise and recommended that they make appointments with her to discuss their financial plans. The benefit to Catherine in this situation is that she",
+   "choices": {
+    "A": "received referrals from an existing client.",
+    "B": "gained a positive reputation through social media applications.",
+    "C": "obtained recognition from her colleagues.",
+    "D": "earned a sizable commission from Trevor's investments."
+   },
+   "answer": "A",
+   "rationale": "Received referrals from an existing client. When clients such as Trevor are happy with a financial planner's services, they are likely to recommend or refer the financial professional to their friends, family, and colleagues. Trevor could also give Catherine the contact information of his friends and colleagues so that she can follow up with them. The benefit to Catherine is that she increases her client base and earning potential. There isn't enough information provided to determine if Trevor used social media applications to communicate with his friends and colleagues about Catherine, if Catherine earned a sizeable commission from Trevor's investments, or if Catherine obtained recognition from her colleagues.",
+   "pi": {
+    "code": "CR:012",
+    "area": "CR",
+    "text": "Explain the responsibilities of finance professionals in providing client services"
+   },
+   "sources": [
+    "BlueShore Financial. (2022). Ten traits of successful financial advisors. Retrieved October 6, 2022, from https://www.blueshorefinancial.com/advice-planning/advice-hub/financial-planning/ten-traits- successful-financial-advisors"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "The Middleton Company uses customer relationship management (CRM) software to categorize customers by their sales-dollar volume over a specific period of time. In this situation, the Middleton Company is using __________ analytics to segment customers.",
+   "choices": {
+    "A": "differed",
+    "B": "profitability",
+    "C": "product",
+    "D": "demographic"
+   },
+   "answer": "B",
+   "rationale": "Profitability. Customer relationship management (CRM) analytics can be used to analyze and evaluate customer data in many different ways. For example, a business can use CRM technology to segment its customers into groups on the basis of the amount of money they spend with the business over a specific period of time (e.g., by quarter or year). This helps the business analyze the profitability of their customers. Companies may use this information to develop promotional programs for each category of customer to build loyalty. Demographic segmentation considers factors such as age, education, gender, etc. There is not enough information to determine if the company is analyzing product usage in relation to sales-dollar volume. Differed analytics is a fictitious term.",
+   "pi": {
+    "code": "CR:024",
+    "area": "CR",
+    "text": "Use Customer Relationship Management (CRM) technology"
+   },
+   "sources": [
+    "Kiwak, K. (2022). CRM analytics. Retrieved October 6, 2022, from https://www.techtarget.com/searchcustomerexperience/definition/CRM-analytics"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Which of the following statements about economic resources is true:",
+   "choices": {
+    "A": "As human resources become limited, natural resources and capital goods become limited.",
+    "B": "As capital goods and natural resources become limited, human resources become limited.",
+    "C": "As capital goods and human resources become limited, natural resources become limited.",
+    "D": "As natural and human resources become limited, capital goods become limited."
+   },
+   "answer": "D",
+   "rationale": "As natural and human resources become limited, capital goods become limited. Capital goods are items manufactured or constructed from natural and human resources. Natural resources are items found in nature that are used in production, and human resources are the people who transform natural resources into capital goods and consumer products.",
+   "pi": {
+    "code": "EC:003",
+    "area": "EC",
+    "text": "Explain the concept of economic resources"
+   },
+   "sources": [
+    "LAP-EC-903—Be Resourceful (Economic Resources)"
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "A business periodically moves its employees from one department to another to perform different tasks, which helps boost employee morale and combat boredom. This is an example of",
+   "choices": {
+    "A": "task specialization.",
+    "B": "task interdependency.",
+    "C": "job rotation.",
+    "D": "job security."
+   },
+   "answer": "C",
+   "rationale": "Job rotation. Job rotation involves periodically moving employees from one job to another. Job rotation is an effective management training method to broaden the employees' perspective of the business. Rotating jobs and responsibilities can benefit employees and increase their morale because they are learning new skills. It also keeps employees from becoming bored because they are doing different tasks. Job rotation benefits businesses because employees are cross-trained and can serve as backup resources. Interdependency occurs when workers must rely on each other to accomplish a task or produce a product. Job security is the likelihood that an employee will be able to keep their job. Task specialization (specialization by task) involves being highly skilled in one, very small portion of a job.",
+   "pi": {
+    "code": "EC:014",
+    "area": "EC",
+    "text": "Analyze impact of specialization/division of labor on productivity"
+   },
+   "sources": [
+    "LAP-EC-914—Divide and Conquer (Specialization and Division of Labor)"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "The connection between the social responsibility of a business and the community in which the business operates is that the business's social responsibility __________ the community.",
+   "choices": {
+    "A": "targets the area outside",
+    "B": "targets only",
+    "C": "has an effect on",
+    "D": "depends upon"
+   },
+   "answer": "C",
+   "rationale": "Has an effect on. The social responsibility of the business affects many aspects of community life by affecting the level of employment, supporting cultural activities and educational programs, and making donations to worthy community causes. The local community is not the only target for the business’s social responsibility, but it is an important one. A business’s social responsibility depends upon the business, not the community.",
+   "pi": {
+    "code": "EC:070",
+    "area": "EC",
+    "text": "Explain the role of business in society"
+   },
+   "sources": [
+    "LAP-EC-070—Business Connections (Business and Society)"
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Which of the following is a reason that a company would decide to offer its products in other countries:",
+   "choices": {
+    "A": "To subsidize developing countries",
+    "B": "To expand to new, untapped markets",
+    "C": "To provide jobs to people in other countries",
+    "D": "To sell obsolete, outdated products"
+   },
+   "answer": "B",
+   "rationale": "To expand to new, untapped markets. By offering their products in other countries, businesses are able to reach new markets to which they have not previously been able to sell their products. Using international markets as a dumping ground for obsolete, outdated products would be a short-term strategy that would eventually create a negative company image. Governments may subsidize developing countries; businesses do not. Although people in other countries may gain employment, that is not a reason for a company to offer its products in other countries.",
+   "pi": {
+    "code": "EC:104",
+    "area": "EC",
+    "text": "Discuss the global environment in which businesses operate"
+   },
+   "sources": [
+    "LAP-EC-104—Stretch Your Boundaries (The Global Business Environment)"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Which of the following factors affects society's basic values and behaviors that influence their buying decisions:",
+   "choices": {
+    "A": "Environmental",
+    "B": "Economic",
+    "C": "Cultural",
+    "D": "Political"
+   },
+   "answer": "C",
+   "rationale": "Cultural. Businesses are affected by the culture of the people who buy from them. They want to meet the needs and wants of their customers. To do this effectively, they must be sensitive to their customers' values, preferences, beliefs, etc., so that they do not offend their customer base. Economic factors relate to how people generate revenue to obtain the desired goods and services. Government stability and laws are political factors that operate in the business environment. Access to raw materials, availability of natural resources, amount of pollution, and a business's location are examples of environmental factors affecting the business environment.",
+   "pi": {
+    "code": "EC:105",
+    "area": "EC",
+    "text": "Describe factors that affect the business environment"
+   },
+   "sources": [
+    "LAP-EC-105—What's Shakin'? (Factors Affecting the Business Environment)"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "When you accept criticism and use it in a constructive manner, it becomes",
+   "choices": {
+    "A": "desirable.",
+    "B": "more frequent.",
+    "C": "anticipated.",
+    "D": "very valuable."
+   },
+   "answer": "D",
+   "rationale": "Very valuable. Criticism is a valuable tool if you use it constructively to improve yourself. Making appropriate changes should result in less frequent criticism rather than more. For most people, criticism does not become desirable or anticipated.",
+   "pi": {
+    "code": "EI:003",
+    "area": "EI",
+    "text": "Explain the use of feedback for personal growth"
+   },
+   "sources": [
+    "LAP-EI-903—Grin and Bear It (Using Feedback for Personal Growth)"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Writing a letter to your grandparent is an example of",
+   "choices": {
+    "A": "verbal communication.",
+    "B": "nonverbal communication.",
+    "C": "body language.",
+    "D": "speech."
+   },
+   "answer": "A",
+   "rationale": "Verbal communication. Writing a letter to your grandparent is an example of verbal communication. Verbal communication is the exchange of information through the use of words, including writing and speech. Writing a letter to your grandparent is different from speaking to them. Nonverbal communication is the exchange of information without the use of words, including body language, eye contact, and gestures. Writing a letter is not nonverbal communication, because it involves the use of words.",
+   "pi": {
+    "code": "EI:007",
+    "area": "EI",
+    "text": "Explain the nature of effective communications"
+   },
+   "sources": [
+    "SkillsYouNeed. (2022). Verbal communication skills. Retrieved October 6, 2022, from https://www.skillsyouneed.com/ips/verbal-communication.html"
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Assertive people believe that they have the right to ask other people to respond to their",
+   "choices": {
+    "A": "whims.",
+    "B": "needs.",
+    "C": "directions.",
+    "D": "orders."
+   },
+   "answer": "B",
+   "rationale": "Needs. Assertive people understand that they have the right to ask other people to respond to their needs, but they also know they should be able to accept legitimate refusals. Aggressive people often have the mistaken belief that they have a basic right to expect people to respond to their directions, orders, and/or whims.",
+   "pi": {
+    "code": "EI:008",
+    "area": "EI",
+    "text": "Use appropriate assertiveness"
+   },
+   "sources": [
+    "LAP-EI-008—Assert Yourself (Assertiveness)"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Rewards and recognition fulfill a very basic human need for",
+   "choices": {
+    "A": "self-esteem.",
+    "B": "understanding.",
+    "C": "friendship.",
+    "D": "safety."
+   },
+   "answer": "A",
+   "rationale": "Self-esteem. Humans have a very basic need to feel important and respected. Self-esteem and self-respect are shaped in part by the messages we receive from those around us, including recognition for our efforts and contributions. Safety, understanding, and friendship also are very basic human needs, but they are not fulfilled by rewards and recognition.",
+   "pi": {
+    "code": "EI:014",
+    "area": "EI",
+    "text": "Recognize/Reward others for their efforts and contributions"
+   },
+   "sources": [
+    "LAP-EI-141—Gimme Five! (Recognizing/Rewarding Others)"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "Which of the following is an example of demonstrating integrity in your personal life:",
+   "choices": {
+    "A": "Being honest with a friend and telling them that you dislike their outfit",
+    "B": "Keeping the money that someone left in the ATM",
+    "C": "Admitting to your parents when you forget to empty the dishwasher",
+    "D": "Using a white lie as an excuse to get out of an obligation"
+   },
+   "answer": "C",
+   "rationale": "Admitting to your parents when you forget to empty the dishwasher. Integrity includes being honest and admitting when you've made a mistake. Using a white lie as an excuse to get out of an obligation is dishonest. Telling your friend that you dislike their outfit might be honest, but it's not a tactful way to express an opinion and does not show respect. Finally, keeping the money that someone left in the ATM is not an example of integrity.",
+   "pi": {
+    "code": "EI:022",
+    "area": "EI",
+    "text": "Demonstrate honesty and integrity"
+   },
+   "sources": [
+    "LAP-EI-138—Sincerely Yours (Demonstrating Honesty and Integrity)"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "For several months, June has felt very tired at work. She has a hard time focusing on her job, is often irritated at her coworkers, and has turned in several late assignments. At home, June feels considerably better. June is experiencing",
+   "choices": {
+    "A": "employee stress.",
+    "B": "employee burnout.",
+    "C": "organizational change.",
+    "D": "employee turnover."
+   },
+   "answer": "B",
+   "rationale": "Employee burnout. Burnout results when employees experience negative stress over a prolonged period of time. Its symptoms include lethargic behavior and irritability among other signs. Employee stress can lead to burnout, but stress, by definition, is not long term. Employee turnover occurs when a person leaves their job and is replaced by someone else. This is a cause, not a result, of stress. Organizational change occurs when a company's management decides to run the company in a different manner than its current state. This change can cause, but isn't a result, of stress.",
+   "pi": {
+    "code": "EI:028",
+    "area": "EI",
+    "text": "Explain the nature of stress management"
+   },
+   "sources": [
+    "LAP-EI-028—Keep Your Cool (Stress Management)"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "If you are considering the possible consequences of each decision you could make, you are",
+   "choices": {
+    "A": "focusing on creativity.",
+    "B": "assessing risk.",
+    "C": "practicing mindfulness.",
+    "D": "staying calm."
+   },
+   "answer": "B",
+   "rationale": "Assessing risk. Assessing risk means focusing on the possible consequences and outcomes associated with your decisions and actions. Staying calm, focusing on creativity, and practicing mindfulness are not specifically related to considering the possible consequences of each decision you could make.",
+   "pi": {
+    "code": "EI:092",
+    "area": "EI",
+    "text": "Develop tolerance for ambiguity"
+   },
+   "sources": [
+    "LAP-EI-092—Embrace the Unknown (Developing a Tolerance for Ambiguity)"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Anna's boss frequently demanded that she work late, even though she would not be paid for her overtime hours. Because of this, Anna lost respect for her boss and decided to look for a new job. This example demonstrates",
+   "choices": {
+    "A": "how fairness has little impact on decision-making.",
+    "B": "how the justice approach to fairness is limited.",
+    "C": "how fairness is important to professional relationships.",
+    "D": "how a lack of empathy undermines equality."
+   },
+   "answer": "C",
+   "rationale": "How fairness is important to professional relationships. Treating others with fairness is essential for forming positive professional relationships. When you treat someone fairly, your relationship with that person is equal and balanced. One person is not taking advantage of the other or getting more out of the relationship than the other. In this case, Anna's boss did not treat her fairly, so they did not develop a relationship of respect and trust. Therefore, Anna looked for a different job. This example does not demonstrate how fairness has little impact on decision-making, how the justice approach to fairness is limited, or how a lack of empathy undermines equality.",
+   "pi": {
+    "code": "EI:127",
+    "area": "EI",
+    "text": "Demonstrate fairness"
+   },
+   "sources": [
+    "LAP-EI-127—Fair or Foul? (Demonstrating Fairness)"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "A credit account in which the purchaser usually makes a down payment and signs a contract to make a series of scheduled payments and finance charges describes which of the following:",
+   "choices": {
+    "A": "Open account",
+    "B": "Revolving credit",
+    "C": "Layaway plan",
+    "D": "Installment credit"
+   },
+   "answer": "D",
+   "rationale": "Installment credit. Installment credit is frequently used in the purchase of big-ticket items such as furniture. An open, or regular, credit account allows credit users to buy at any time during a set period, usually 30 days. A revolving credit account limits the total amount of money that may be owed and charges interest on outstanding balances. Layaway is paying over a period of time for merchandise held by the store until the customer pays in full.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": "Explain the purposes and importance of credit"
+   },
+   "sources": [
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Which of the following is an example of a real estate investment:",
+   "choices": {
+    "A": "Land to be developed in the future",
+    "B": "A certificate of deposit",
+    "C": "A corporate bond",
+    "D": "Partial ownership of a corporation"
+   },
+   "answer": "A",
+   "rationale": "Land to be developed in the future. Real estate is property, such as land to be developed in the future. If the property becomes more valuable, investors can sell it for a profit. A certificate of deposit is a lending investment in which an individual lends money to a bank to earn a set rate of interest for a specified period of time. A bond is a lending investment in which an individual lends money to a government, municipality, or corporation to earn a set rate of interest for a specified time period. Partial ownership of a corporation is stock.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": "Explain types of investments"
+   },
+   "sources": [
+    "LAP-FI-077—Invest for Success (Types of Investments)"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "Jack broke his left leg in a snowboarding accident and won't be able to work for three months. What type of insurance will help Jack cover his living expenses while he is recovering from his accident?",
+   "choices": {
+    "A": "Liability",
+    "B": "Disability",
+    "C": "Term life",
+    "D": "Health"
+   },
+   "answer": "B",
+   "rationale": "Disability. Disability insurance provides a percentage of a worker's normal wages to the worker when they cannot work because of an illness or injury. Often, businesses obtain disability coverage for their employees as a component of their benefits package. Health insurance covers such medical expenses as hospital bills, doctors' fees, lab charges, and other medical costs. Liability insurance protects against lawsuits that result from injuries to others. Term-life insurance provides insurance coverage at a fixed rate for a limited amount of time. The beneficiary receives payment upon the death of the insured during that time.",
+   "pi": {
+    "code": "FI:081",
+    "area": "FI",
+    "text": "Describe the concept of insurance"
+   },
+   "sources": [
+    "Guardian. (2022). Disability insurance. Retrieved October 6, 2022, from https://www.guardianlife.com/disability-insurance"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "Shawn wants to know if his company is staying on budget, so he looks at the difference between the budgeted amount and the amount the company actually spent. Shawn is analyzing a(n)",
+   "choices": {
+    "A": "sales forecast.",
+    "B": "asset.",
+    "C": "expense.",
+    "D": "variance."
+   },
+   "answer": "D",
+   "rationale": "Variance. A variance is the difference between a budgeted amount and an actual amount. Budget variances let businesses know where they are on target and where they are not. An expense is the money that the business spends. An asset is something of value that a business owns. A sales forecast is a prediction of future sales over a specific period of time.",
+   "pi": {
+    "code": "FI:106",
+    "area": "FI",
+    "text": "Describe the nature of budgets"
+   },
+   "sources": [
+    "LAP-FI-106—Money Tracks (Nature of Budgets)"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "How much will $5,000 be worth in five years if invested at an 8% compound interest rate?",
+   "choices": {
+    "A": "$5,400",
+    "B": "$5,045",
+    "C": "$7,347",
+    "D": "$8,000"
+   },
+   "answer": "C",
+   "rationale": "$7,347. To calculate the future value of money, first add 1 to the interest rate expressed as a decimal (1 + 0.08 = 1.08). Then, raise that sum to the power of the number of periods; in other words, multiply that sum by itself 5 times (1.08 X 1.08 X 1.08 X 1.08 X 1.08 = 1.46933). Finally, multiply the product by the original investment (1.46933 X $5,000 = $7,346.65). Rounded up, the final value is $7,347.",
+   "pi": {
+    "code": "FI:238",
+    "area": "FI",
+    "text": "Calculate the time value of money"
+   },
+   "sources": [
+    "Heyford, S.C. (2022, May 23). Understanding the time value of money. Retrieved October 6, 2022, from https://www.investopedia.com/articles/03/082703.asp"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Stefan decides to invest a sum of $1,200 into one of his favorite stocks that typically earns 9% or more each year. If the stock earns 9% this year, what will be the total value of his investment?",
+   "choices": {
+    "A": "$1,200",
+    "B": "$1,308",
+    "C": "$1,420",
+    "D": "$1,080"
+   },
+   "answer": "B",
+   "rationale": "$1,308. To calculate the future value of a one-year investment, first calculate the earned interest by multiplying the original amount by the interest rate ($1,200 X .09 = $108). Then, the amount of earned interest is added to the original amount to calculate the total value of the investment ($108 + $1,200 = $1,308).",
+   "pi": {
+    "code": "FI:238",
+    "area": "FI",
+    "text": "Calculate the time value of money"
+   },
+   "sources": [
+    "TVMCalcs. (2022). Time value of money: Concepts and calculations. Retrieved October 7, 2022, from http://www.tvmcalcs.com/index.php/tvm/tvm_intro"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "What does an income statement show about a company over a period of time?",
+   "choices": {
+    "A": "Profitability",
+    "B": "Liabilities",
+    "C": "Reliability",
+    "D": "Equity"
+   },
+   "answer": "A",
+   "rationale": "Profitability. The income statement shows a company's profitability over a period of time. Reliability, equity, and liabilities are not part of the income statement.",
+   "pi": {
+    "code": "FI:274",
+    "area": "FI",
+    "text": "Describe sources of securities information"
+   },
+   "sources": [
+    "Averkamp, H. (2022). Income statement. Retrieved October 7, 2022, from https://www.accountingcoach.com/income-statement/explanation"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Seamus is calculating the value of all the outstanding Google stock owned by Google's shareholders. Seamus is determining",
+   "choices": {
+    "A": "cash flow.",
+    "B": "shareholder's equity.",
+    "C": "liability.",
+    "D": "revenue."
+   },
+   "answer": "B",
+   "rationale": "Shareholder's equity. Shareholder's equity is determined by subtracting the liabilities from the assets on a balance sheet. Liability is what the company owes. Revenue is money that is earned. Cash flow consists of the money that comes into and flows back out of a company.",
+   "pi": {
+    "code": "FI:274",
+    "area": "FI",
+    "text": "Describe sources of securities information"
+   },
+   "sources": [
+    "Hayes, A. (2022, March 20). What is shareholder equity (SE) and how is it calculated? Retrieved October 7, 2022, from https://www.investopedia.com/terms/s/shareholdersequity.asp"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "An investor using a securities table can learn about a stock's volatility by checking the stock's",
+   "choices": {
+    "A": "CLOSE.",
+    "B": "52-Week HI/LO.",
+    "C": "VOL.",
+    "D": "DIV."
+   },
+   "answer": "B",
+   "rationale": "52-Week HI/LO. The highest and lowest prices paid during the past year can be used to learn how volatile a stock is. If the range between the lowest and highest prices is large, then the stock's price has risen or fallen sharply in the past year. Such a stock would be considered volatile. The stock's dividend, volume, and closing price are much less reliable indicators of a stock's volatility.",
+   "pi": {
+    "code": "FI:275",
+    "area": "FI",
+    "text": "Interpret securities table"
+   },
+   "sources": [
+    "Merritt, C. (n.d.). What is the importance of the 52-week high & the 52-week low prices? Retrieved October 7, 2022, from https://www.sapling.com/6576738/read-stock-charts-beginners"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "A stock with a high dividend yield is typically __________ than one with a low yield.",
+   "choices": {
+    "A": "less established",
+    "B": "more established",
+    "C": "less volatile",
+    "D": "more volatile"
+   },
+   "answer": "C",
+   "rationale": "Less volatile. Volatility is the movement of a stock's price. A stock with a higher yield percentage is less volatile, while a stock with a low yield tends to be more volatile. The yield percentage is not necessarily an indication of how established a company is or isn't; rather, a company that pays out dividends is seen as more established than one that puts profits back into the business.",
+   "pi": {
+    "code": "FI:275",
+    "area": "FI",
+    "text": "Interpret securities table"
+   },
+   "sources": [
+    "LAP-QS-037—Table Talk (Reading Stock Tables)"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "As financial intermediaries, what is all financial institutions' primary responsibility?",
+   "choices": {
+    "A": "Transferring money from those who have it to those who need it",
+    "B": "Investing clients' money in mid-cap growth companies",
+    "C": "Calculating the opportunity costs of clients' potential investments",
+    "D": "Conducting fundamental and technical analyses to evaluate securities"
+   },
+   "answer": "A",
+   "rationale": "Transferring money from those who have it to those who need it. Financial institutions play an integral role in our economic system. They act as financial intermediaries (middlemen) by transferring money from those who have it to those who need it. In essence, financial institutions facilitate the flow/movement of money through the economy. Investment institutions such as mutual funds, investment banks, pension funds, and exchanges may invest clients' money in mid-cap growth companies; calculate the opportunity costs of clients' potential investments; and conduct fundamental and technical analyses to evaluate securities. However, none of those activities is the primary responsibility of all financial institutions, including deposit-taking institutions, finance and insurance institutions, and investment institutions.",
+   "pi": {
+    "code": "FI:336",
+    "area": "FI",
+    "text": "Describe the role of financial institutions"
+   },
+   "sources": [
+    "Horton, M. (2022, April 29). What are the 9 major types of financial institutions? Retrieved October 7, 2022, from https://www.investopedia.com/ask/answers/061615/what-are-major-categories-financial- institutions-and-what-are-their-primary-roles.asp"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Which type of financial institution facilitates the buying and selling of securities between investors?",
+   "choices": {
+    "A": "Savings and loan associations",
+    "B": "Brokerage firms",
+    "C": "Insurance companies",
+    "D": "Credit unions"
+   },
+   "answer": "B",
+   "rationale": "Brokerage firms. Brokerage firms are financial institutions that act as intermediaries between investors who buy and sell stocks and securities. Savings and loan associations are financial institutions that specialize in savings deposits, mortgages, and other loans. They can only have 20% of their lending in commercial loans, and 65% or more must be in residential mortgages. Credit unions are not-for-profit cooperatives that have higher rates on deposits and lower rates on loans than commercial banks but are restricted to particular membership groups. Finally, insurance companies collect premiums from people who want to protect themselves against loss, help manage risk, and preserve wealth.",
+   "pi": {
+    "code": "FI:336",
+    "area": "FI",
+    "text": "Describe the role of financial institutions"
+   },
+   "sources": [
+    "Horton, M. (2021, April 29). What are the 9 major types of financial institutions? Retrieved October 21, 2022, from https://www.investopedia.com/ask/answers/061615/what-are-major-categories- financial-institutions-and-what-are-their-primary-roles.asp"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "Mortgages and government bonds are examples of",
+   "choices": {
+    "A": "interest-free services.",
+    "B": "debt instruments.",
+    "C": "equity products.",
+    "D": "unrated investments."
+   },
+   "answer": "B",
+   "rationale": "Debt instruments. Debt instruments are assets that generate income, usually by charging interest, for the asset provider. For example, a mortgage is a financial product (asset) provided by a financial institution (asset provider or lender) to a home or business owner. The borrower pays back the mortgage or loan with interest. Charging and collecting interest is the way that the financial institution makes money by providing the loan. Government bonds are debt instruments because the organizations or individuals who purchase the bonds (asset providers) earn interest (income) on the bond from the bond issuer (government). An equity instrument involves acquiring ownership of an asset, such as stock. Mortgages and government bonds are not examples of unrated investments or interest-free services.",
+   "pi": {
+    "code": "FI:337",
+    "area": "FI",
+    "text": "Explain types of financial markets (e.g., money market, capital market, insurance market, commodities markets, etc.)"
+   },
+   "sources": [
+    "Chen, J. (2022, September 26). Debt instrument. Retrieved October 7, 2022, from https://www.investopedia.com/terms/d/debtinstrument.asp"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "Which of the following is a characteristic of a call market:",
+   "choices": {
+    "A": "Buyers and sellers determine prices.",
+    "B": "Buy orders are made at specific times.",
+    "C": "Trades occur continuously.",
+    "D": "Prices change from moment to moment."
+   },
+   "answer": "B",
+   "rationale": "Buy orders are made at specific times. In call markets, transactions take place at specific times. When individuals put in orders to buy or sell a commodity, analysts review the orders to determine the optimal selling price that will satisfy most of the orders. After determining the price, all transactions occur at the same time. In call markets, there are typically few traders and a low trading volume. On the other hand, trades occur continuously on auction markets, and the buyers' and sellers' activities influence the price at any given time.",
+   "pi": {
+    "code": "FI:337",
+    "area": "FI",
+    "text": "Explain types of financial markets (e.g., money market, capital market, insurance market, commodities markets, etc.)"
+   },
+   "sources": [
+    "McMahon, M. (2022, September 28). What is a call market? Retrieved October 7, 2022, from https://www.wise-geek.com/what-is-a-call-market.htm"
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "Which of the following is an ethical principle that is applicable to finance:",
+   "choices": {
+    "A": "Incrementalism",
+    "B": "Competence",
+    "C": "Self-interest",
+    "D": "Framing"
+   },
+   "answer": "B",
+   "rationale": "Competence. Competence is the ability to do what needs to be done. Financial professionals have an ethical responsibility to do their jobs with a high level of skill. Incrementalism is the diminishing of ethical values over time. Self-interest is looking out for your own well-being. Framing is the tendency to respond to situations based on how those situations are posed or viewed.",
+   "pi": {
+    "code": "FI:355",
+    "area": "FI",
+    "text": "Discuss the role of ethics in finance"
+   },
+   "sources": [
+    "LAP-FI-355—Money Morals (The Role of Ethics in Finance)"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "The Money for You Bank recently merged with the Keeping You Safe Insurance Company. The merger is an example of __________ in the finance industry.",
+   "choices": {
+    "A": "tactical planning",
+    "B": "consolidation",
+    "C": "convergence",
+    "D": "licensing"
+   },
+   "answer": "C",
+   "rationale": "Convergence. Convergence occurs when financial providers from different financial sectors (e.g., banking services and insurance) merge. Consolidation takes place when financial providers within the same institutional category merge. For example, if two banks were to merge, they would be consolidating their companies. Tactical planning is short-range planning (one year) of specific actions the business will take. Two businesses should look much further ahead than just one year before making the decision to merge. Licensing is a business structure that requires the authorization or permission from an owner of another entity to use trademarked, copyrighted, or patented material for a specific activity, during a specific time period, for the profit of both parties. Businesses that enter into licensing agreements do not merge.",
+   "pi": {
+    "code": "FI:573",
+    "area": "FI",
+    "text": "Discuss the nature of convergence/consolidation in the finance industry"
+   },
+   "sources": [
+    "Chen, J. (2022, April 21). Convergence. Retrieved October 7, 2022, from https://www.investopedia.com/terms/c/convergence.asp"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "When a business reviews a customer's credit application, it is evaluating risks associated with the",
+   "choices": {
+    "A": "customer's beneficiaries.",
+    "B": "business's reporting strategies.",
+    "C": "business's accounting processes.",
+    "D": "customer's ability to pay."
+   },
+   "answer": "D",
+   "rationale": "Customer's ability to pay. Credit is the arrangement by which businesses or individuals can purchase now and pay later. Before offering credit to a prospective customer, the business needs to analyze the customer's financial status to determine if the customer has the money available to make payments on time and in the full amount of the agreement. Businesses review the customer's income, assets, debt ratio, credit history, etc. If the customer's financial status meets the business's credit standards, then a credit arrangement is a viable option. If the customer carries high debt in relation to assets, it would be too risky for the business to offer credit because the customer is more likely to become delinquent. The business does not analyze risks related to its own accounting processes or reporting strategies. A beneficiary is a person who receives benefits, most often money, from another person. For example, a beneficiary of a life insurance policy receives money upon the insured's death.",
+   "pi": {
+    "code": "FM:009",
+    "area": "FM",
+    "text": "Describe techniques used to analyze customer financial information"
+   },
+   "sources": [
+    "Williams, M. (2019, March 4). What banks look for when reviewing a loan application. Retrieved October 7, 2022, from https://www.wolterskluwer.com/en/expert-insights/what-banks-look-for-when- reviewing-a-loan-application"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "According to most analysts, the three economic indicators that stock market investors and traders should pay the closest attention to are",
+   "choices": {
+    "A": "gross domestic product, overhead expenses, and unemployment.",
+    "B": "gross domestic product, unemployment, and inflation.",
+    "C": "inflation, unemployment, and bonds rates.",
+    "D": "interest rates, overhead expenses, and inflation."
+   },
+   "answer": "B",
+   "rationale": "Gross domestic product, unemployment, and inflation. According to most analysts, the three economic indicators that impact the stock market the most (and, therefore, the three that stock market investors and traders should pay the closest attention to) are the gross domestic product, unemployment, and inflation. The gross domestic product (GDP) is the final market value of the total output of all goods and services produced within a country's geographic boundaries during a year's time. The stock market mirrors the GDP—if the GDP goes up, the stock market usually goes up with it. The unemployment rate is the percentage of the workforce that is unemployed. The stock market is inversely related to the unemployment rate—if the unemployment rate goes up, stock prices usually go down. Inflation is a rise in prices that may occur when demand exceeds supply or when productivity declines and costs of labor go up. If inflation and interest rates both rise, the stock market will suffer. However, if inflation goes up while interest rates stay low, the stock market is likely to benefit. Overhead expenses and bond rates are not economic indicators.",
+   "pi": {
+    "code": "FI:574",
+    "area": "FI",
+    "text": "Describe the relationship between economic conditions and financial markets"
+   },
+   "sources": [
+    "Levitt, A. (2022, January 23). Macroeconomic indicators that affect the US stock market. Retrieved October 7, 2022, from https://www.investopedia.com/articles/investing/031413/economic-indicatiors- affect-us-stock-market.asp"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "When a country is experiencing a recession, which of the following typically occurs first:",
+   "choices": {
+    "A": "Stock prices increase",
+    "B": "A stock market crash",
+    "C": "A stock market recovery",
+    "D": "Stock prices decrease"
+   },
+   "answer": "D",
+   "rationale": "Stock prices decrease. A country's stock market usually reflects the economic condition of its overall economy. During a recession, stock prices tend to decrease in value because investors are more likely to sell stock because they expect lower profits and the potential for firms to go bankrupt. A recession does not typically lead to a stock market crash. A stock market recovery is an indicator that the country is coming out of a recession.",
+   "pi": {
+    "code": "FI:574",
+    "area": "FI",
+    "text": "Describe the relationship between economic conditions and financial markets"
+   },
+   "sources": [
+    "Pettinger, T. (2018, December 9). Relationship between stock market and economy. Retrieved October 7, 2022, from https://www.economicshelp.org/blog/541/economics/relationship-between- stock-market-and-economy"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Which of the following statements about hedge funds is true:",
+   "choices": {
+    "A": "Hedge funds involve private investment partnerships.",
+    "B": "Government agencies usually manage hedge funds.",
+    "C": "Investment options for hedge funds are limited in scope.",
+    "D": "Hedge funds are designed to generate conservative financial returns."
+   },
+   "answer": "A",
+   "rationale": "Hedge funds involve private investment partnerships. A hedge fund is a pooled investment fund that uses many types of aggressive investment strategies to maximize returns. A hedge fund involves a limited number of investors (private partnership) and requires a large minimum investment amount. Professional financial managers manage hedge funds rather than government agencies.",
+   "pi": {
+    "code": "FI:575",
+    "area": "FI",
+    "text": "Explain the nature and scope of financial globalization"
+   },
+   "sources": [
+    "Investopedia. (2022, August 11). What is a hedge fund? Examples, types, and strategies. Retrieved October 7, 2022, from https://www.investopedia.com/terms/h/hedgefund.asp"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "An increase in free-flowing capital is a benefit of",
+   "choices": {
+    "A": "global protectionism.",
+    "B": "economic conservatism.",
+    "C": "investor innovation.",
+    "D": "financial globalization."
+   },
+   "answer": "D",
+   "rationale": "Financial globalization. Globalization is the rapid and unimpeded flow of capital, labor, and ideas across national borders. Free-flowing capital on an international level has led to the integration of financial markets, offering equal access to market participants, regardless of their home countries. Liberalization and financial product innovation (rather than investor innovation) are factors that have fueled the movement to financial globalization. Protectionism refers to government policies that aim to protect domestic industries and businesses against foreign competition. Protectionism hinders the free flow of capital across national borders. Free-flowing capital is not necessarily a benefit of economic conservatism.",
+   "pi": {
+    "code": "FI:575",
+    "area": "FI",
+    "text": "Explain the nature and scope of financial globalization"
+   },
+   "sources": [
+    "Agrawal, A.J. (2017, August 15). Ten reasons why businesses are going global. Retrieved October 7, 2022, from https://www.huffpost.com/entry/ten-reasons-why-businesse_b_11512636"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "When preparing a statement of equity, what does a business deduct from its total net income to obtain its retained earnings?",
+   "choices": {
+    "A": "Bad debt",
+    "B": "Depreciation of assets",
+    "C": "Sales tax payable",
+    "D": "Dividends paid"
+   },
+   "answer": "D",
+   "rationale": "Dividends paid. Retained earnings are the income that a corporation keeps after paying dividends to its stockholders. This amount, which includes any forwarding balance of retained earnings from the previous accounting period, is reported on the company's statement of equity, which is also called the statement of retained earnings. The depreciation of assets, sales tax payable, and bad or uncollectible debt are not included on the statement of equity.",
+   "pi": {
+    "code": "FI:630",
+    "area": "FI",
+    "text": "Explain the nature of statements of changes in equity"
+   },
+   "sources": [
+    "Carlson, R. (2021, April 15). How to prepare a statement of retained earnings. Retrieved October 7, 2022, from https://www.thebalancemoney.com/statement-of-retained-earnings-393591"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "One of the benefits of marginal analysis is",
+   "choices": {
+    "A": "understanding the impact of sunk costs.",
+    "B": "optimal decision-making.",
+    "C": "improved workplace communication.",
+    "D": "improved long-term strategy."
+   },
+   "answer": "B",
+   "rationale": "Optimal decision-making. Marginal analysis is a technique used to make financial decisions by comparing the relevant costs of each alternative to determine the difference in cost. Marginal analysis helps companies make decisions that optimize resource use and maximize profits. It helps them select the best financial option. However, marginal analysis is not always suited for long-term decisions; rather, it is better suited for short-term decision-making. Marginal analysis should not take sunk costs into account because they do not impact future outcomes. Finally, marginal analysis is not necessarily related to improved workplace communication.",
+   "pi": {
+    "code": "FI:659",
+    "area": "FI",
+    "text": "Describe marginal analysis techniques and applications"
+   },
+   "sources": [
+    "Ross, S. (2021, July 31). How marginal analysis helps in managerial decisions. Retrieved October 7, 2022, from https://www.investopedia.com/ask/answers/042315/how-marginal-analysis-used-making- managerial-decision.asp"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "Which of the following is a responsibility of a managerial accountant:",
+   "choices": {
+    "A": "Compiling the company's financial information for release to the public",
+    "B": "Training employees and management on personal financial literacy",
+    "C": "Making managerial decisions regarding planning, pricing, and sales",
+    "D": "Conducting a cost analysis and explaining the findings to management"
+   },
+   "answer": "D",
+   "rationale": "Conducting a cost analysis and explaining the findings to management. Managerial accountants conduct many types of financial analyses. A cost analysis involves measuring direct expenses such as materials and labor and indirect expenses such as overhead costs to estimate the total cost of a project. Managerial accountants are responsible for explaining the findings of their analyses to management so that management can make informed financial decisions. Managerial accountants are strictly internal accountants, meaning their work is not typically released to the public. Managerial accountants do not make management decisions regarding planning, pricing, and sales—they simply inform and advise management on company finances. Managerial accountants do not train employees or management on personal financial literacy.",
+   "pi": {
+    "code": "FI:660",
+    "area": "FI",
+    "text": "Explain the nature of managerial accounting"
+   },
+   "sources": [
+    "Corporate Finance Institute. (2022, April 29). Managerial accounting. Retrieved October 7, 2022, from https://corporatefinanceinstitute.com/resources/knowledge/accounting/managerial-accounting"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "In corporate governance, oversight of management, segregation of control, and policy development are all examples of",
+   "choices": {
+    "A": "tasks of the board of directors.",
+    "B": "internal control mechanisms.",
+    "C": "transparency in management.",
+    "D": "external control mechanisms."
+   },
+   "answer": "B",
+   "rationale": "Internal control mechanisms. Internal control mechanisms monitor the progress and activities of an organization and make corrections when the company goes off track. Examples of internal control mechanisms include oversight of management, segregation of control, independent internal audits, and policy development. These are not examples of tasks of the board of directors—rather, internal control mechanisms are intended to make sure that the board of directors behaves in accordance with company values and goals. These are also not examples of transparency in management or external control mechanisms. External control mechanisms are controlled by people outside of an organization and are designed to serve the objectives of regulators, governments, trade unions, and financial institutions, for example.",
+   "pi": {
+    "code": "PD:214",
+    "area": "PD",
+    "text": "Describe the components of a well-governed company (e.g., board of directors, reporting, transparency, internal and external audit functions)"
+   },
+   "sources": [
+    "Davoren, J. (n.d.). Three types of corporate governance mechanisms. Retrieved October 11, 2022, from https://smallbusiness.chron.com/three-types-corporate-governance-mechanisms-66711.html"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "Budgets are important to the management process because they",
+   "choices": {
+    "A": "remove the possibility of financial constraints.",
+    "B": "shift focus from future events to daily issues.",
+    "C": "ensure that organizational goals come before personal goals.",
+    "D": "help determine roles and responsibilities."
+   },
+   "answer": "D",
+   "rationale": "Help determine roles and responsibilities. Budgets can be used to determine employees' responsibilities and measure performance so that resources are used wisely. Budgets do not shift the focus from future events to daily issues; in fact, they encourage organizations to focus on both the big and small pictures. Budgets also do not necessarily put the focus on organizational goals over personal goals; rather, they try to allow both sets of goals to align. Finally, budgets do not remove the possibility of financial constraints altogether, but they allow organizations to recognize constraints before they become problematic.",
+   "pi": {
+    "code": "FI:662",
+    "area": "FI",
+    "text": "Discuss the nature of cost accounting budgets"
+   },
+   "sources": [
+    "PrinciplesofAccounting.com. (2022). Importance of budgets. Retrieved October 7, 2022, from https://www.principlesofaccounting.com/chapter-21/budgets"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "Which of the following is a cost driver that could affect the cost of internet service in a coffee shop:",
+   "choices": {
+    "A": "Number of ingredients per product",
+    "B": "Number of products sold",
+    "C": "Number of direct labor hours",
+    "D": "Number of customers"
+   },
+   "answer": "D",
+   "rationale": "Number of customers. A cost driver is a variable that causally affects costs over time. Because internet service becomes more expensive as the number of people using it increases, the number of customers in a coffee shop drives the cost of the internet service. The number of products sold, the number of direct labor hours, and the number of ingredients per product could all be considered cost drivers but not specifically for the cost of internet service.",
+   "pi": {
+    "code": "FI:663",
+    "area": "FI",
+    "text": "Discuss the nature of cost allocation"
+   },
+   "sources": [
+    "Banton, C. (2020, November 14). Activity cost driver. Retrieved October 7, 2022, from https://www.investopedia.com/terms/a/activity-cost-driver.asp"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "A financial information management system is often responsible for",
+   "choices": {
+    "A": "assisting in the preparation of financial statements.",
+    "B": "supervising the accounting and finance departments.",
+    "C": "purchasing raw materials for production.",
+    "D": "developing a corporate investment portfolio."
+   },
+   "answer": "A",
+   "rationale": "Assisting in the preparation of financial statements. Financial information management systems are often responsible for collecting, maintaining, and reporting data about financial transactions; assisting in the preparation of financial statements; supporting budgeting activities; and storing and protecting customers' financial information. Individuals in the finance department are typically responsible for developing a corporate investment portfolio. Operations personnel normally purchase raw materials for production. Someone within the finance or accounting department is likely to supervise the financial-information management system, rather than the financial information management system supervising the accounting and finance departments.",
+   "pi": {
+    "code": "FM:002",
+    "area": "FM",
+    "text": "Explain the nature and scope of the financial-information management function"
+   },
+   "sources": [
+    "Gartenstein, D. (2018, April 5). Why is financial management so important in business? Retrieved October 7, 2022, from https://yourbusiness.azcentral.com/financial-management-important-business- 4406.html"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Financial information management is responsible for collecting, maintaining, and reporting data about financial transactions. Business managers often use these data to",
+   "choices": {
+    "A": "develop secondary equity markets.",
+    "B": "determine if liability insurance is needed.",
+    "C": "forecast financial inflows and outflows.",
+    "D": "calculate the level of corporate groupthink."
+   },
+   "answer": "C",
+   "rationale": "Forecast financial inflows and outflows. Financial information management has multiple responsibilities in an organization. For example, it collects, maintains, and reports data about financial transactions. Business managers often use these data to forecast financial inflows and outflows, which is extremely helpful when developing a budget. The financial information management function also assists in the preparation of financial statements and protects customer financial information. Business managers are unlikely to use the data to determine if liability insurance is needed, develop secondary equity markets, or calculate the level of corporate groupthink.",
+   "pi": {
+    "code": "FM:002",
+    "area": "FM",
+    "text": "Explain the nature and scope of the financial-information management function"
+   },
+   "sources": [
+    "Chapter 12: Information systems for business functions. (n.d.). Retrieved October 7, 2022, from http://www.umsl.edu/~joshik/msis480/chapt12.htm"
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "To guard against intentional ethical violations, such as deliberate financial data tampering, an organization should maintain",
+   "choices": {
+    "A": "hard copies of all documents.",
+    "B": "audit trails of data changes.",
+    "C": "daily balance sheets.",
+    "D": "an accounts receivable schedule."
+   },
+   "answer": "B",
+   "rationale": "Audit trails of data changes. An organization should maintain audit trails to record the details of any financial data tampering and/or erasures. After the organization discovers tampering and/or erasures, the data in question can be recovered and/or restored to its original state. It is not necessary to keep hard copies of every document. An accounts receivable schedule and daily balance sheets do not guard against deliberate financial data tampering or erasures.",
+   "pi": {
+    "code": "FM:003",
+    "area": "FM",
+    "text": "Explain the role of ethics in financial-information management"
+   },
+   "sources": [
+    "Beal, V. (2021, May 24). Audit trail. Retrieved October 7, 2022, from https://www.webopedia.com/definitions/audit-trail"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "Which of the following can be used to trace a financial transaction from beginning to end to ensure that the data are accurate and have not been altered:",
+   "choices": {
+    "A": "Accounting standards",
+    "B": "Supply chain",
+    "C": "Audit trail",
+    "D": "Separation of duties"
+   },
+   "answer": "C",
+   "rationale": "Audit trail. One way to identify potential ethical violations in financial information management is to trace financial transactions from beginning to end using audit trails. A financial information manager can utilize an audit trail to review all documents pertaining to a particular transaction and determine if data recorded in the system are accurate or altered. Separation of duties is an internal control requiring more than one person to complete a task. Accounting standards are principles or rules that businesses must follow when recording and presenting their financial information. The supply chain is a system of organizations, people, processes, etc., used to move a product from supplier to user.",
+   "pi": {
+    "code": "FM:003",
+    "area": "FM",
+    "text": "Explain the role of ethics in financial-information management"
+   },
+   "sources": [
+    "Brenner, L.J. (n.d.). Accounting systems ethics. Retrieved October 7, 2022, from https://smallbusiness.chron.com/accounting-systems-ethics-24413.html"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "By reviewing a prospective customer's borrowing and repayment history, a business can determine if it should",
+   "choices": {
+    "A": "provide the prospective customer with a high credit rating.",
+    "B": "charge sales tax.",
+    "C": "offer credit to the prospective customer.",
+    "D": "increase the prime lending rate."
+   },
+   "answer": "C",
+   "rationale": "Offer credit to the prospective customer. Credit is the arrangement by which businesses or individuals can purchase now and pay later. Before offering credit options to a prospective customer, the business should review the customer's borrowing and repayment history by obtaining a credit report. The credit report, which is generated by a credit-rating agency, indicates the prospect's borrowing and repayment history and provides a credit rating. The credit rating indicates the extent to which the business or individual pays its debts in a timely manner. The government, rather than businesses, sets the prime lending (interest) rate and establishes sales- tax rates. Various jurisdictions have laws that require businesses to collect sales tax from customers on certain purchases.",
+   "pi": {
+    "code": "FM:009",
+    "area": "FM",
+    "text": "Describe techniques used to analyze customer financial information"
+   },
+   "sources": [
+    "Treece, K., & Tarver, J. (2022, March 26). Focus on payment history—it's the most important credit factor. Retrieved October 7, 2022, from https://www.forbes.com/advisor/credit-score/payment- history"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "Which of the following statements regarding convergence and consolidation in the finance industry is true:",
+   "choices": {
+    "A": "A desire for lower costs has slowed the pace of convergence and consolidation.",
+    "B": "When multiple financial firms merge, they often end up with less capital to invest.",
+    "C": "Technological advancements have increased the costs of offering new and different products.",
+    "D": "Financial companies often enjoy higher earnings as a result of convergence and consolidation."
+   },
+   "answer": "D",
+   "rationale": "Financial companies often enjoy higher earnings as a result of convergence and consolidation. Convergence within the finance industry typically involves financial providers from different financial sectors merging, such as a retail bank merging with an insurance company. Consolidation takes place when financial providers within the same institutional category merge, such as a retail bank merging with another retail bank. Some of the factors leading to convergence and consolidation in the finance industry are technology, liquidity constraints, a desire for increased profitability, and a desire for lower costs. Technological advancements have reduced the costs of offering new and different financial products. The convergence/consolidation of multiple financial companies usually results in more liquid capital to invest or to offer as loans for all companies involved. By merging, some financial firms (especially those converging with others within their financial sector) can achieve economies of scale, which result in reduced redundancy and lower costs for all involved. Finally, financial companies often enjoy higher earnings as a result of convergence and consolidation.",
+   "pi": {
+    "code": "FI:573",
+    "area": "FI",
+    "text": "Discuss the nature of convergence/consolidation in the finance industry"
+   },
+   "sources": [
+    "Kenton, W. (2020, November 27). Consolidate. Retrieved October 7, 2022, from https://www.investopedia.com/terms/c/consolidate.asp"
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "One step that financial-services companies can take to protect their clients' online business transactions from hackers is to",
+   "choices": {
+    "A": "use intranet capabilities.",
+    "B": "install firewalls.",
+    "C": "limit the number of client transactions.",
+    "D": "avoid encryption methods."
+   },
+   "answer": "B",
+   "rationale": "Install firewalls. To protect their clients' financial well-being, financial institutions must take great care to ensure that their online systems are safe from hackers. One way financial institutions protect their clients from hackers is by installing firewalls. A firewall is a type of computer security system that interfaces between the business's computer system and the internet. The firewall protects sensitive information from hacking activities. Encryption is another way that financial-services businesses protect online financial information. Encryption is the process of transforming information into a secret code so only the recipient can read it. Intranet refers to a system of networked computers within a business. Limiting the number of online transactions does not secure or protect financial information from hackers.",
+   "pi": {
+    "code": "FM:011",
+    "area": "FM",
+    "text": "Describe the use of technology in the financial-information management function"
+   },
+   "sources": [
+    "Acevedo, L. (2017, September 26). How to build a management information system. Retrieved October 17, 2022, from https://bizfluent.com/how-6331269-build-management-information- system.html"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "When employees have the ability to retrieve only the computer data that are important for them to have to perform their job, the business is applying the",
+   "choices": {
+    "A": "concept of intrusion prevention.",
+    "B": "doctrine of organizational structure.",
+    "C": "principle of least authority.",
+    "D": "law of diminishing capacity."
+   },
+   "answer": "C",
+   "rationale": "Principle of least authority. By limiting employees' access to the data necessary to perform their work, a business protects confidential information, reduces risks associated with internal fraud, and helps keep the computer system secure. Diminished capacity is a legal doctrine or defense that states that an accused wrongdoer's mental state may have been negatively affected by trauma or intoxication during a crime, but was not suffering from a severe mental disease or disorder that relieves the accused from criminal responsibility. Concept of intrusion prevention and doctrine of organizational structure are fictitious terms. Businesses use firewalls and antivirus software to prevent external computer intrusions or disruptions. Organizational structure defines the levels of authority within a business or organization.",
+   "pi": {
+    "code": "FM:011",
+    "area": "FM",
+    "text": "Describe the use of technology in the financial-information management function"
+   },
+   "sources": [
+    "Indiana University. (2021, March 16). About the principle of least privilege. Retrieved October 7, 2022, from https://kb.iu.edu/d/amsv"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "Joanna works as an accountant for a construction company. She is drafting a budget to determine whether the company has enough money to start construction on a new high-rise building. As part of her research for the budget, Joanna examines the company's accounts payable and receivable. Joanna is drafting a(n) __________ budget.",
+   "choices": {
+    "A": "static",
+    "B": "operating",
+    "C": "cash flow",
+    "D": "master"
+   },
+   "answer": "C",
+   "rationale": "Cash flow. Companies use cash flow budgets to project how and when cash will flow in and out of a business within a specified time period. Cash flow budgets help organizations determine if they are handling their money wisely, and if they have enough cash on hand to continue operating as normal. An operating budget is a forecast and analysis of projected income and expenses over the course of a specified time period. Operating budgets are often compared month to month to see if a company is overspending on supplies. A master budget is a comprehensive budget that provides a complete picture of a company's financial activity and health. A static budget is a fixed budget that remains unchanged throughout the year. For example, a company may have a static budget for standard office supplies. In this example, Joanna is creating a cash flow budget because she is specifically examining her company's accounts payable and receivable to determine the amount of available cash.",
+   "pi": {
+    "code": "FM:013",
+    "area": "FM",
+    "text": "Demonstrate budgeting applications"
+   },
+   "sources": [
+    "Girsch-Bock, M. (2022, August 5). How to create a business budget for your small business. Retrieved October 7, 2022, from https://www.fool.com/the-ascent/small- business/accounting/articles/business-budget"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Spreadsheets, database applications, and other software are often used by businesses for",
+   "choices": {
+    "A": "staff communication.",
+    "B": "financial analysis.",
+    "C": "employee recognition.",
+    "D": "public relations."
+   },
+   "answer": "B",
+   "rationale": "Financial analysis. Modern technology such as spreadsheets, databases, and other software applications have made it easier for companies to perform financial analysis. Companies use these technologies to analyze their financial performance, create budgets, predict future incomes and expenses, and review their overall financial health. Companies do not generally use these technologies for employee recognition, staff communication, or public relations.",
+   "pi": {
+    "code": "FM:014",
+    "area": "FM",
+    "text": "Demonstrate financial analysis applications"
+   },
+   "sources": [
+    "Corporate Finance Institute. (2020, February 17). Types of financial analysis. Retrieved October 7, 2022, from https://corporatefinanceinstitute.com/resources/knowledge/finance/types-of-financial- analysis"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "Which of the following is a result that is likely to occur when companies take negative actions:",
+   "choices": {
+    "A": "Increased efficiency",
+    "B": "Excellent business reputation",
+    "C": "High employee turnover",
+    "D": "Bankruptcy"
+   },
+   "answer": "C",
+   "rationale": "High employee turnover. Taking negative actions can result in unhappy employees who will soon look for other jobs, creating high turnover. This costs a company a lot of time and money in hiring and training new employees. Negative actions will not necessarily result in bankruptcy, but they definitely will not result in increased efficiency or an excellent business reputation.",
+   "pi": {
+    "code": "MK:019",
+    "area": "MK",
+    "text": "Demonstrate connections between company actions and results (e.g., influencing consumer buying behavior, gaining market share, etc.)"
+   },
+   "sources": [
+    "LAP-MK-019—Just Do It…Right (Company Actions and Results)"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "Google Calendar and Microsoft Outlook are both examples of",
+   "choices": {
+    "A": "personal information management systems.",
+    "B": "smartphone operating systems.",
+    "C": "mobile geolocation tracking systems.",
+    "D": "virtual reality applications for smart TVs."
+   },
+   "answer": "A",
+   "rationale": "Personal information management systems. Personal information management systems are designed to help you keep track of important dates, meetings, deadlines, and other critical information. Google Calendar and Microsoft Outlook are two examples of personal information management systems—not virtual reality applications, mobile geolocation tracking systems, or smartphone operating systems. Virtual reality applications are designed to make users feel like they are experiencing an \"alternate world,\" whereas mobile geolocation tracking systems are intended to pinpoint a user's location. A smartphone operating system is the overarching system that controls a cell phone—such as Android.",
+   "pi": {
+    "code": "NF:005",
+    "area": "NF",
+    "text": "Demonstrate personal information management/productivity applications"
+   },
+   "sources": [
+    "White, D. (2022, October 4). What is a personal information manager? Retrieved October 6, 2022, from https://www.easytechjunkie.com/what-is-a-personal-information-manager.htm"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "What type of business record can a gift shop review to determine how many customers purchased items on Tuesday?",
+   "choices": {
+    "A": "Cash balances",
+    "B": "Quarterly credit statements",
+    "C": "Inventory status records",
+    "D": "Daily sales receipts"
+   },
+   "answer": "D",
+   "rationale": "Daily sales receipts. A business maintains receipts for each sales transaction it processes. Sales receipts provide the business with different types of information including which products were purchased, the dollar volume of sales for a particular day, the form of payment used, and the number of customers who purchased items. Quarterly credit statements, cash balances, and inventory status records will not provide the gift shop with the desired information.",
+   "pi": {
+    "code": "NF:014",
+    "area": "NF",
+    "text": "Monitor internal records for business information"
+   },
+   "sources": [
+    "QuickBooks. (2022). Record your total daily sales in QuickBooks Online. Retrieved October 6, 2022, from https://quickbooks.intuit.com/learn-support/en-us/help-article/sales-receipts/record-total-daily- sales-quickbooks-online/L0rHb69Mh_US_en_US"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "One of the primary purposes of information management is to provide businesses with the strategic information they need to",
+   "choices": {
+    "A": "create sales presentations.",
+    "B": "develop a short-term advertising campaign.",
+    "C": "make long-term decisions.",
+    "D": "write an annual report."
+   },
+   "answer": "C",
+   "rationale": "Make long-term decisions. Information management is the process of accessing, processing, maintaining, evaluating, and disseminating knowledge, facts, or data for the purpose of assisting business planning and decision-making. One type of planning that a business conducts is strategic planning, which involves making long-term decisions for the company as a whole. These decisions often involve planning how to grow the business over a period of years. Whatever the purpose, businesses need strategic information to be able to make those long-term decisions. The purpose of strategic information is usually not to help businesses create sales presentations or write an annual report.",
+   "pi": {
+    "code": "NF:110",
+    "area": "NF",
+    "text": "Discuss the nature of information management"
+   },
+   "sources": [
+    "LAP-NF-110—In the Know (Nature of Information Management)"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "Determine if the following statement is true or false: It is acceptable for a business to distribute its customers' personal information without their consent to third parties.",
+   "choices": {
+    "A": "True; most international trade agreements include provisions that allow businesses to sell their customers' personal information to other businesses.",
+    "B": "True; after collecting customers' information, the business owns the information and can do whatever it wants with the information.",
+    "C": "False; it is unethical to distribute customers' personal information without their permission to third parties.",
+    "D": "False; a business that distributes its customers' personal information is breaking antitrust laws."
+   },
+   "answer": "C",
+   "rationale": "False; it is unethical to distribute customers' personal information without their permission to third parties. Businesses collect and maintain information about their customers, employees, products, and vendors. Governments require businesses to maintain certain types of information to be in compliance. Some information, such as customer credit card account numbers and health information, are confidential, so the business should take steps to secure the information. Distributing customer information (e.g., mailing lists) without their consent to third parties is not ethical behavior and is illegal in many jurisdictions. Trade agreements are agreements between nations that provide for favorable trade relations. Trade agreements do not allow businesses to sell customers' personal information. Antitrust laws are regulations that prevent a person or company from taking actions that restrain free trade and competition in the marketplace.",
+   "pi": {
+    "code": "NF:111",
+    "area": "NF",
+    "text": "Explain the role of ethics in information management"
+   },
+   "sources": [
+    "Lutkevich, B. (2020, February). Consumer privacy (Customer privacy). Retrieved October 6, 2022, from https://www.techtarget.com/searchdatamanagement/definition/consumer-privacy"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "William is in charge of using a database application to organize a large amount of his company's data. When he looks through the numbers, he notices that the majority of them start with one, while very few begin with nine. This is an example of what universal law?",
+   "choices": {
+    "A": "Numerical law",
+    "B": "The law of diminishing returns",
+    "C": "Benford's law",
+    "D": "The law of supply and demand"
+   },
+   "answer": "C",
+   "rationale": "Benford's law. Benford's law states that in many large sets of numerical data, numbers that begin with lower digits occur significantly more frequently than numbers that begin with higher digits (i.e., one is the most frequent, while nine is the least frequent). This is not an example of the law of supply and demand, numerical law, or the law of diminishing returns.",
+   "pi": {
+    "code": "NF:124",
+    "area": "NF",
+    "text": "Demonstrate advanced database applications"
+   },
+   "sources": [
+    "Weisstein, E.W. (2022). Benford's law. Retrieved October 7, 2022, from https://mathworld.wolfram.com/BenfordsLaw.html"
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "The purpose of data normalization is to",
+   "choices": {
+    "A": "improve data integrity.",
+    "B": "increase data redundancy.",
+    "C": "remove new types of data.",
+    "D": "delete conforming data."
+   },
+   "answer": "A",
+   "rationale": "Improve data integrity. Data normalization is a process that improves data integrity by reducing data redundancy, removing anomalies, and making it easier to accommodate new types of data. The purpose of data normalization is not to increase data redundancy, delete conforming data, or remove new types of data.",
+   "pi": {
+    "code": "NF:124",
+    "area": "NF",
+    "text": "Demonstrate advanced database applications"
+   },
+   "sources": [
+    "Wambler, S. (2002-2012). Introduction to data normalization. Retrieved October 7, 2022, from http://agiledata.org/essays/dataNormalization.html"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "A small food market that calls several vendors to obtain a price and then places an order with the lowest bidder is using the __________ buying method.",
+   "choices": {
+    "A": "informal",
+    "B": "competitive-bid",
+    "C": "negotiated",
+    "D": "standing-order"
+   },
+   "answer": "A",
+   "rationale": "Informal. The informal buying method is often effective for small food markets and usually involves calling several vendors to obtain prices. Then, the market calls the lowest bidder to place an order. This is a simple process that reduces the need for a lot of paperwork. Also, orders can be placed quickly. Formal buying methods require more paperwork and usually written quotes rather than verbal quotes over the phone. Competitive-bid, negotiated, and standing-order are formal buying methods that take more time than informal methods.",
+   "pi": {
+    "code": "OP:016",
+    "area": "OP",
+    "text": "Place orders/reorders"
+   },
+   "sources": [
+    "Arkansas Department of Education. (2018, February 13). Informal procurement method \"Three bids and a buy.\" Retrieved October 6, 2022, from https://dese.ade.arkansas.gov/Files/20201103162859_3_Bids_and_a_Buy_-_Steps_1.pdf"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "Employees who are responsible for paying a business's bills can help the business to control its expenses by",
+   "choices": {
+    "A": "paying bills within the discount period.",
+    "B": "paying all bills as soon as they are received.",
+    "C": "asking vendors to negotiate dating terms.",
+    "D": "controlling the business's trade credit."
+   },
+   "answer": "A",
+   "rationale": "Paying bills within the discount period. Most suppliers grant discounts to businesses that pay their bills within a certain period of time. Employees who are responsible for paying the business's bills should make sure that payment is made on time so that the business saves the amount of the discount. Paying all bills as soon as they are received would not help control expenses since some bills have an extended payment period of 60 or 90 days. The business can use its money in other ways during the extended payment period. Buyers try to negotiate the most favorable dating terms with vendors at the time of purchase, not when the bills are due. Trade credit is credit granted by suppliers when they allow businesses an extended period of time in which to pay for goods.",
+   "pi": {
+    "code": "OP:025",
+    "area": "OP",
+    "text": "Explain employee's role in expense control"
+   },
+   "sources": [
+    "LAP-OP-025—Buck Busters (Employee Role in Expense Control)"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "Operations activities are most closely related to a business's",
+   "choices": {
+    "A": "location.",
+    "B": "product.",
+    "C": "name.",
+    "D": "taxes."
+   },
+   "answer": "B",
+   "rationale": "Product. Operations activities are most closely related to a business's product. The product a business makes or provides affects every aspect of operations. A business's name, taxes, or location are not as directly related to its operations activities.",
+   "pi": {
+    "code": "OP:189",
+    "area": "OP",
+    "text": "Explain the nature of operations"
+   },
+   "sources": [
+    "LAP-OP-189—Smooth Operations (Nature of Operations)"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "What is one way that employers can avoid conflict over use of company property?",
+   "choices": {
+    "A": "Enact a zero-tolerance policy for property misconduct.",
+    "B": "Appoint an employee to handle all conflicts.",
+    "C": "Allow minor misuse of company property.",
+    "D": "Put clear, specific guidelines and consequences in writing."
+   },
+   "answer": "D",
+   "rationale": "Put clear, specific guidelines and consequences in writing. The more clearly policies are laid out, the easier it is to handle any disputes that may arise with company property without conflict. Allowing minor misuse of company property may be a company-wide policy, but it does not necessarily prevent conflict, because it may become difficult to know what is acceptable and what is not. Likewise, enacting a zero-tolerance policy will not necessarily prevent conflict, because it does not account for accidental or minute infractions. Employees may not feel that they are being treated fairly, because they are being held to impossibly high standards. Finally, while appointing an employee to handle conflicts is a good practice, it does not necessarily help avoid conflict in the first place.",
+   "pi": {
+    "code": "OP:442",
+    "area": "OP",
+    "text": "Comply with policies and procedures for use of property and equipment"
+   },
+   "sources": [
+    "Snook, A. (2021, August 5). Policies and procedures in the workplace: The ultimate guide [2021]. Retrieved October 6, 2022, from https://i-sight.com/resources/policies-and-procedures-in-the- workplace-the-ultimate-guide/"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "A direct benefit of supply chain collaboration is",
+   "choices": {
+    "A": "lower cost due to reduced inventory.",
+    "B": "an increase in business profits.",
+    "C": "lower cost due to higher inventory.",
+    "D": "less flexibility in purchasing decisions."
+   },
+   "answer": "A",
+   "rationale": "Lower cost due to reduced inventory. Collaborating within a supply chain can reduce the amount of inventory a company needs to carry, which reduces inventory, storage, and transportation costs. Lower cost is not achieved with higher inventory. A company benefits from more flexibility—not less—when it collaborates with its supply chain because doing so gives the company access to more resources and helps it develop stronger supplier relationships. When supply chain collaboration is effective, it can increase a company's profits, but increased profits are an indirect, not direct, benefit.",
+   "pi": {
+    "code": "OP:444",
+    "area": "OP",
+    "text": "Explain the benefits of supply chain collaboration"
+   },
+   "sources": [
+    "Andrews, J. (2022). The importance of supply chain collaboration. Retrieved October 6, 2022, from https://www.supplytechnologies.com/blog/the-importance-of-supply-chain-collaboration"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "Employees who understand who they are, accept their weaknesses, and realize that they each possess unique talents usually have high",
+   "choices": {
+    "A": "self-fulfillment.",
+    "B": "self-understanding.",
+    "C": "self-preservation.",
+    "D": "self-esteem."
+   },
+   "answer": "D",
+   "rationale": "Self-esteem. Self-esteem is the regard or respect that you have for yourself. Employees who recognize their strengths and weaknesses are able to accept who they are and like themselves, which is the basis of self- esteem. Self-fulfillment involves achieving personal growth and reaching one's fullest potential. Self- understanding is comprehending one's own abilities, interests, values, attitudes, and personality traits and recognizing their effects on one's behavior. Self-preservation involves preserving oneself from destruction or harm.",
+   "pi": {
+    "code": "PD:013",
+    "area": "PD",
+    "text": "Assess personal interests and skills needed for success in business"
+   },
+   "sources": [
+    "Cherry, K. (2022, August 3). What is self-esteem? Retrieved October 6, 2022, from https://www.verywellmind.com/what-is-self-esteem-2795868"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "During a job interview, job applicants can indicate their interest in the job by asking questions about the",
+   "choices": {
+    "A": "fringe benefits.",
+    "B": "company.",
+    "C": "interviewer.",
+    "D": "vacation policy."
+   },
+   "answer": "B",
+   "rationale": "Company. Asking questions about the company and the job tells the interviewer that the applicant is very interested in the position. Oftentimes, the applicant will obtain advance information about the company to be able to ask good questions. Questions about fringe benefits, such as the business's vacation policy, may be appropriate, but they indicate the applicant's interest in what the job will provide, not the applicant's interest in the job itself. Questions about the interviewer would be inappropriate.",
+   "pi": {
+    "code": "PD:028",
+    "area": "PD",
+    "text": "Interview for a job"
+   },
+   "sources": [
+    "Herrity, J. (2022, July 14). What is the purpose of a job interview? (Plus tips for success). Retrieved October 6, 2022, from https://www.indeed.com/career-advice/interviewing/purpose-of-an-interview"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "When an employee is dependable, is willing to learn new skills, and takes initiative in the workplace, the employee is more likely to",
+   "choices": {
+    "A": "obtain advice.",
+    "B": "receive a promotion.",
+    "C": "acknowledge others.",
+    "D": "be passive."
+   },
+   "answer": "B",
+   "rationale": "Receive a promotion. When an employee receives a promotion, they are usually given more responsibility and authority, which often includes managing other people or performing more complex work. Employees who receive promotions often share common traits and patterns of behavior. These employees tend to be dependable—they follow through on their promises and complete their work on time. Employees who receive promotions are also willing to learn new skills, such as mastering a new computer program. Employees who receive promotions also take initiative. Initiative is the willingness to do something or perform a task without being told to do so, rather than taking a passive approach to work. Many types of employees obtain advice and acknowledge coworkers in the workplace.",
+   "pi": {
+    "code": "PD:035",
+    "area": "PD",
+    "text": "Identify skills needed to enhance career progression"
+   },
+   "sources": [
+    "Glassdoor. (2021, December 17). 8 habits of employees that get promoted. Retrieved October 6, 2022, from https://www.glassdoor.com/blog/8-habits-of-employees-that-get-promoted/"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "Miguel always enjoyed designing and building bookshelves, tables, and storage cabinets for his family and friends in his spare time. Through word-of-mouth, others started to ask Miguel to build items for them. Requests for his services became so great that he decided to open his own woodworking business. Miguel decided to start his own business because of his",
+   "choices": {
+    "A": "desire for a flexible schedule.",
+    "B": "need for adventure.",
+    "C": "passion for a hobby.",
+    "D": "technological knowledge."
+   },
+   "answer": "C",
+   "rationale": "Passion for a hobby. Entrepreneurial ventures often begin as hobbies such as sewing, baking, jewelry making, or woodworking. Because Miguel enjoyed woodworking in his spare time, his business started out as a hobby. There is not enough information to determine if Miguel wanted a more flexible schedule, had technological knowledge, or needed more adventure in his life when he started his business.",
+   "pi": {
+    "code": "PD:066",
+    "area": "PD",
+    "text": "Explain career opportunities in entrepreneurship"
+   },
+   "sources": [
+    "LAP-PD-066—Own Your Own (Career Opportunities in Entrepreneurship)"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "Which of the following finance professionals typically oversees a company's cash management, capital raising, and investment activities:",
+   "choices": {
+    "A": "Underwriter",
+    "B": "Risk manager",
+    "C": "Cash manager",
+    "D": "Treasurer"
+   },
+   "answer": "D",
+   "rationale": "Treasurer. A treasurer working in corporate finance typically oversees the business's cash management, capital raising, and investment activities. The treasurer is also usually responsible for the business's financial goals and objectives. Risk managers and cash managers are also financial managers, but their duties are more limited than those of the treasurer. Risk and insurance managers oversee the company's risk-management programs as well as the organizational insurance budget. Cash managers monitor the organization's cash flow. Underwriters work in the insurance industry. They are responsible for calculating the risk of loss, establishing premium rates, and designing policies to cover risk.",
+   "pi": {
+    "code": "PD:152",
+    "area": "PD",
+    "text": "Discuss employment opportunities in the finance industry"
+   },
+   "sources": [
+    "LAP-PD-152—Career Opportunities in Finance"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "Investment banking, portfolio management, and accounting are all part of which of the following sectors of business:",
+   "choices": {
+    "A": "Finance",
+    "B": "Marketing",
+    "C": "Entrepreneurship",
+    "D": "Management"
+   },
+   "answer": "A",
+   "rationale": "Finance. The finance field includes career pathways in accounting, banking services, corporate finance, insurance, and securities and investments. Investment banking, portfolio management, and accounting are, therefore, all part of the finance sector of business. The marketing sector of business includes career pathways in marketing communications, marketing management, marketing research, merchandising, and professional selling. Entrepreneurship careers involve starting and running a successful business. The management sector of business includes career pathways in administrative services, business information management, general management, human resources management, and operations.",
+   "pi": {
+    "code": "PD:152",
+    "area": "PD",
+    "text": "Discuss employment opportunities in the finance industry"
+   },
+   "sources": [
+    "Folger, J. (2022, September 16). Is finance a good career path? Retrieved October 7, 2022, from https://www.investopedia.com/articles/financial-careers/08/financial-career-options- professionals.asp"
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "To build professional relationships, a finance professional might talk with friends, family, and business associates to discuss ways they can advance in their career. This is an activity called",
+   "choices": {
+    "A": "networking.",
+    "B": "selling.",
+    "C": "socializing.",
+    "D": "coordinating."
+   },
+   "answer": "A",
+   "rationale": "Networking. When people connect with others who might help them accomplish their personal career and professional goals, they are networking. Finance professionals might learn about employment and continuing education opportunities as well as prospective clients (selling opportunities) through the networking process. Socializing involves personal activities rather than professional activities. Coordinating is linking activities together in a systematic or organized way.",
+   "pi": {
+    "code": "PD:153",
+    "area": "PD",
+    "text": "Discuss opportunities for building professional relationships in finance"
+   },
+   "sources": [
+    "Lotich, P. (2019, July 9). 5 advantages of professional networking. Retrieved October 7, 2022, from https://thethrivingsmallbusiness.com/what-are-5-advantages-of-professional-networking"
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "Which of the following has proven to be an effective way to initiate a professional relationship with a vendor:",
+   "choices": {
+    "A": "Having salespeople talk to the vendor",
+    "B": "Offering jobs to people on the vendor's staff",
+    "C": "Giving the vendor an expensive gift",
+    "D": "Treating the person to a round of golf"
+   },
+   "answer": "D",
+   "rationale": "Treating the person to a round of golf. Something as simple as four hours of golf gives you the opportunity to get to know a vendor better. It gives you an opportunity to learn the person's interests and to talk business in a casual environment. Giving the vendor an expensive gift might be construed as a bribe. Although having salespeople talk to the vendor is helpful, it doesn't foster a professional relationship with you. Offering jobs to people on the vendor's staff would create conflict rather than helping to build a positive, professional relationship.",
+   "pi": {
+    "code": "PD:153",
+    "area": "PD",
+    "text": "Discuss opportunities for building professional relationships in finance"
+   },
+   "sources": [
+    "Hoban, S. (2022). Building business relationships. Retrieved October 7, 2022, from https://www.ccim.com/cire-magazine/articles/building-business-relationships"
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "Which of the following best describes the purpose of corporate governance:",
+   "choices": {
+    "A": "To ensure that companies are held to high ethical standards",
+    "B": "To improve relations with company stockholders",
+    "C": "To create a favorable image for the company",
+    "D": "To make hiring and firing decisions for entry-level employees"
+   },
+   "answer": "A",
+   "rationale": "To ensure that companies are held to high ethical standards. Corporate governance is important because it holds companies accountable for their behavior and helps organizations avoid financial, legal, and ethical pitfalls. The purpose of corporate governance is not to create a favorable image for the company, to make hiring and firing decisions for entry-level employees, or to improve relations with company stockholders.",
+   "pi": {
+    "code": "PD:213",
+    "area": "PD",
+    "text": "Discuss the importance of corporate governance in business"
+   },
+   "sources": [
+    "Reference. (2020, April 13). Why is corporate governance important? Retrieved October 7, 2022, from https://www.reference.com/business-finance/corporate-governance-important- 6f7173fe92e0b495"
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "Managerial accountants provide assistance to management by",
+   "choices": {
+    "A": "gathering information on social media trends.",
+    "B": "calculating probability of risky events.",
+    "C": "accumulating data on costs and profits.",
+    "D": "preparing financial statements for public review."
+   },
+   "answer": "C",
+   "rationale": "Accumulating data on costs and profits. Managerial accountants provide financial information to managers to help managers make informed business decisions. The financial information that managerial accountants provide can vary from manager to manager, but a large part of managerial accounting work is accumulating data on business costs and profits. Preparing financial statements for public review is a responsibility of a financial accountant; managerial accounting is not for external use. Gathering social media trends and calculating risk probability are not accounting activities.",
+   "pi": {
+    "code": "FI:660",
+    "area": "FI",
+    "text": "Explain the nature of managerial accounting"
+   },
+   "sources": [
+    "Tuovila, A. (2022, August 23). Managerial accounting meaning, pillars, and types. Retrieved October 7, 2022, from https://www.investopedia.com/terms/m/managerialaccounting.asp"
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "In a well-governed organization, what typically helps employees understand their roles and encourages positive public impressions?",
+   "choices": {
+    "A": "Transparency",
+    "B": "Efficiency",
+    "C": "Anonymity",
+    "D": "Flexibility"
+   },
+   "answer": "A",
+   "rationale": "Transparency. When a business is transparent, it means it maintains open and truthful communications. If a business is transparent about company goals, values, and strategies, employees are better able to understand their roles within the greater organization. The public also views the organization more positively, because secretive businesses are sometimes viewed with suspicion or skepticism. Efficiency, flexibility, and anonymity neither help employees better understand their roles nor encourage positive public impression.",
+   "pi": {
+    "code": "PD:214",
+    "area": "PD",
+    "text": "Describe the components of a well-governed company (e.g., board of directors, reporting, transparency, internal and external audit functions)"
+   },
+   "sources": [
+    "Mack, S. (2019, March 8). Seven characteristics of good corporate governance. Retrieved October 7, 2022, from https://smallbusiness.chron.com/seven-characteristics-good-corporate-governance- 57207.html"
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "Which of the following most likely led to a greater emphasis on governance structures in recent years:",
+   "choices": {
+    "A": "Accounting fraud",
+    "B": "Stock market crash",
+    "C": "New technology in the industry",
+    "D": "Competitor saturation"
+   },
+   "answer": "A",
+   "rationale": "Accounting fraud. Governance structures help balance the interests of a company's stakeholders and would most likely be impacted by internal happenings such as accounting fraud. Competitor saturation, a stock market crash, and new technology in the industry are all examples of external factors that most likely would not affect a company's governance structure.",
+   "pi": {
+    "code": "PD:302",
+    "area": "PD",
+    "text": "Identify the factors that impact governance structures"
+   },
+   "sources": [
+    "Shaftoe, R. (n.d.). Reasons for corporate governance. Retrieved October 7, 2022, from https://smallbusiness.chron.com/reasons-corporate-governance-70176.html"
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "Which of the following statements regarding corporate governance is true:",
+   "choices": {
+    "A": "Small organizations do not need corporate governance.",
+    "B": "All companies need a board of directors to perform corporate governance.",
+    "C": "Corporate governance can benefit organizations of any size.",
+    "D": "Large companies are better at monitoring corporate governance."
+   },
+   "answer": "C",
+   "rationale": "Corporate governance can benefit organizations of any size. While small organizations might not have to follow the same regulations or take the same type of structured approach, they can still benefit from corporate governance. They do not, however, necessarily need a board of directors. Large companies are not necessarily better at monitoring corporate governance.",
+   "pi": {
+    "code": "PD:302",
+    "area": "PD",
+    "text": "Identify the factors that impact governance structures"
+   },
+   "sources": [
+    "Chen, J. (2022, August 18). Corporate governance definition: How it works, principles, and examples. Retrieved October 7, 2022, from https://www.investopedia.com/terms/c/corporategovernance.asp"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "Which of the following serves as an organization's conscience during decision-making:",
+   "choices": {
+    "A": "The public",
+    "B": "Board of directors",
+    "C": "Employees",
+    "D": "The “C-Suite” (CEO, CFO, etc.)"
+   },
+   "answer": "B",
+   "rationale": "Board of directors. The board of directors guides the organization during the decision-making process so that the organization continues to accomplish its mission in an efficient and ethical way. It would not be appropriate for the C-Suite, an organization's employees, or the public to act as an organization's conscience during decision-making.",
+   "pi": {
+    "code": "PD:303",
+    "area": "PD",
+    "text": "Describe the impact of governance processes on decision-making and management functions"
+   },
+   "sources": [
+    "Management Study Guide. (2022). Corporate governance - definition, scope and benefits. Retrieved October 7, 2022, from https://www.managementstudyguide.com/corporate-governance.htm"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "Which of the following ethical issues is most likely to cause hazard risks:",
+   "choices": {
+    "A": "Misuse of resources",
+    "B": "Lack of transparency",
+    "C": "Unsafe working conditions",
+    "D": "Conflicts of interest"
+   },
+   "answer": "C",
+   "rationale": "Unsafe working conditions. Hazard risks are situations that can cause injury or harm to people, property, or the environment. They are most likely to result from issues related to unsafe working conditions. Lack of transparency, misuse of resources, and conflicts of interest are more likely to cause strategic, operational, or financial risks than hazard risks.",
+   "pi": {
+    "code": "RM:041",
+    "area": "RM",
+    "text": "Explain the role of ethics in risk management"
+   },
+   "sources": [
+    "LAP-RM-041—Manage Risk the Right Way (Ethics in Risk Management)"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "One of the goals of risk management is to",
+   "choices": {
+    "A": "limit losses.",
+    "B": "determine right from wrong.",
+    "C": "increase revenue.",
+    "D": "increase risk-taking."
+   },
+   "answer": "A",
+   "rationale": "Limit losses. Risk management is a business activity that involves the planning, controlling, preventing, and limiting of business losses and enhancing possibilities for gain. One of the goals of risk management, therefore, is to limit business losses. Increasing revenue might be a benefit of implementing risk management, but it is not a goal of risk management. Risk management does not necessarily aim to increase risk-taking or to determine right from wrong.",
+   "pi": {
+    "code": "RM:041",
+    "area": "RM",
+    "text": "Explain the role of ethics in risk management"
+   },
+   "sources": [
+    "LAP-RM-041—Manage Risk the Right Way (Ethics in Risk Management)"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "To secure confidential financial data that are transmitted online, businesses often use",
+   "choices": {
+    "A": "cross-platform technology.",
+    "B": "debuggers.",
+    "C": "encryption techniques.",
+    "D": "bots."
+   },
+   "answer": "C",
+   "rationale": "Encryption techniques. Risk management is a business activity that involves implementing activities to limit business losses. One way that businesses control security risks is by using encryption to prevent unauthorized individuals (e.g., hackers) from obtaining confidential financial data. Encryption is the process of transforming information into a code so that only the recipient can read it. A bot is a program that scans the web looking for information changes. Cross-platform technology refers to computer applications that can run on different platforms, such as Windows and Macintosh. Debuggers are computer programs that help programmers identify flaws or \"bugs\" in a computer program.",
+   "pi": {
+    "code": "RM:042",
+    "area": "RM",
+    "text": "Describe the use of technology in risk management"
+   },
+   "sources": [
+    "Loshin, P. (2022). Encryption. Retrieved October 7, 2022, from https://www.techtarget.com/searchsecurity/definition/encryption"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "Which of the following issues is keeping risk managers from getting the right information into the right context so that the right decisions can be made:",
+   "choices": {
+    "A": "Having a centralized enterprise risk management system",
+    "B": "Having transparency around the effects of volatility on the organization",
+    "C": "Having many different sources of data that can be used to assess risk",
+    "D": "Having too little information that can be used to assess and understand risk"
+   },
+   "answer": "C",
+   "rationale": "Having many different sources of data that can be used to assess risk. Many financial institutions maintain individual or departmental databases that cannot interact with the data throughout the organization. This keeps risk managers from having a clear picture of the organization-wide risks. Rather than having too little information, risk managers have just the opposite problem: too much decentralized information. Centralized information is needed. Transparency is needed around the effects of volatility on the organization.",
+   "pi": {
+    "code": "RM:042",
+    "area": "RM",
+    "text": "Describe the use of technology in risk management"
+   },
+   "sources": [
+    "Reciprocity. (2021, December 13). Emerging risk management trends you need to know. Retrieved October 7, 2022, from https://reciprocity.com/blog/emerging-risk-management-trends-you-need-to- know"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "Which of the following is an ethical issue related to public safety that may increase a business's risk levels:",
+   "choices": {
+    "A": "Implementing changes to increase production-line security levels",
+    "B": "Monitoring smokestack emissions on an occasional basis",
+    "C": "Taking shortcuts to complete a bridge construction project on time",
+    "D": "Exaggerating the capabilities of a commercial vacuum cleaner"
+   },
+   "answer": "C",
+   "rationale": "Taking shortcuts to complete a bridge construction project on time. While shortcuts might save time and money, they might increase the business's risk. If less durable materials are used, processes are skipped, or undertrained workers make mistakes, the bridge may not be safe. If the bridge collapses as a result of shortcuts taken, the construction company may be held liable for damages. Smokestack emissions pose environmental risks, which may result in health-related issues. Changes to increase security reduce the business's risk. Exaggerating the capabilities of a commercial vacuum cleaner are risks related to advertising and/or sales.",
+   "pi": {
+    "code": "RM:043",
+    "area": "RM",
+    "text": "Discuss legal considerations affecting risk management"
+   },
+   "sources": [
+    "Milano, S. (n.d.). Examples of unethical managers. Retrieved October 7, 2022, from https://yourbusiness.azcentral.com/examples-unethical-managers-15693.html"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "How do many professionals reduce their risks associated with client or patient lawsuits?",
+   "choices": {
+    "A": "Develop noncompete contracts",
+    "B": "Sign vendor contracts",
+    "C": "Obtain professional liability insurance",
+    "D": "Purchase disability insurance"
+   },
+   "answer": "C",
+   "rationale": "Obtain professional liability insurance. Professional liability insurance is a type of insurance that provides financial protection for certain types of professionals, such as doctors, nurses, lawyers, architects, and accountants. The purpose of the insurance is to reduce the risk of financial loss to the individual and to the company for whom they work if a client or patient sues them. The purpose of disability insurance is to cover people who cannot work for long periods of time due to illness or injury. Signing vendor contracts and developing noncompete contracts do not reduce risks associated with client or patient lawsuits.",
+   "pi": {
+    "code": "RM:043",
+    "area": "RM",
+    "text": "Discuss legal considerations affecting risk management"
+   },
+   "sources": [
+    "Beam, J. (2022, October 2). What is malpractice insurance? Retrieved October 7, 2022, from https://www.smartcapitalmind.com/what-is-malpractice-insurance.htm"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "Which of the following is a benefit of implementing enterprise risk management (ERM):",
+   "choices": {
+    "A": "Improved sales in previously sluggish categories",
+    "B": "Fewer expenses related to public relations",
+    "C": "Increased performance variability",
+    "D": "Increased confidence from company stakeholders"
+   },
+   "answer": "D",
+   "rationale": "Increased confidence from company stakeholders. Companies that implement enterprise risk management (ERM) are more likely to enjoy confidence from their shareholders and other stakeholders. ERM sends a strong signal to shareholders that the organization is taking risk management seriously. ERM can provide assurance to management, the board of directors, and shareholders that all possible steps are being taken to manage and prevent risk. Improved sales and decreased expenses in public relations are not guaranteed when implementing ERM. Ideally, ERM would result in less performance variability—meaning that the organization's performance would remain consistently high.",
+   "pi": {
+    "code": "RM:062",
+    "area": "RM",
+    "text": "Discuss the nature of enterprise risk management (ERM)"
+   },
+   "sources": [
+    "Hayes, A. (2022, September 7). Enterprise risk management (ERM): What it is and how it works. Retrieved October 7, 2022, from https://www.investopedia.com/terms/e/enterprise-risk- management.asp"
+   ]
+  }
+ ]
+}

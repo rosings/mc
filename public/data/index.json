@@ -1,0 +1,1864 @@
+{
+ "exams": [
+  {
+   "id": "business-management-and-administration-icdc-2025",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2025,
+   "variant": 1,
+   "title": "ICDC 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2024",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2022",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2020",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2020,
+   "variant": 1,
+   "title": "ICDC 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2013",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2013,
+   "variant": 1,
+   "title": "ICDC 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2012",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2012,
+   "variant": 1,
+   "title": "ICDC 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2011",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2011,
+   "variant": 1,
+   "title": "ICDC 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-icdc-2010",
+   "cluster": "Business Management and Administration",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2010,
+   "variant": 1,
+   "title": "ICDC 2010",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-provincials-2026",
+   "cluster": "Business Management and Administration",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-provincials-2023",
+   "cluster": "Business Management and Administration",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-provincials-2022",
+   "cluster": "Business Management and Administration",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-provincials-2017",
+   "cluster": "Business Management and Administration",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2017,
+   "variant": 1,
+   "title": "Provincials 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2026",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2025",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2024",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2023",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2022",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2021",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2020",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2019",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2018",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 1,
+   "title": "Regionals 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2017",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2016",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2015",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2015,
+   "variant": 1,
+   "title": "Regionals 2015",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2014",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2014,
+   "variant": 1,
+   "title": "Regionals 2014",
+   "questionCount": 100
+  },
+  {
+   "id": "business-management-and-administration-regionals-2012",
+   "cluster": "Business Management and Administration",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2012,
+   "variant": 1,
+   "title": "Regionals 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-collegiate-regionals-2026",
+   "cluster": "Entrepreneurship",
+   "level": "Collegiate",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Collegiate Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-collegiate-provincials-2024",
+   "cluster": "Entrepreneurship",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Collegiate Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-collegiate-provincials-2023",
+   "cluster": "Entrepreneurship",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Collegiate Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-collegiate-provincials-2022",
+   "cluster": "Entrepreneurship",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Collegiate Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-collegiate-provincials-2019",
+   "cluster": "Entrepreneurship",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2019,
+   "variant": 1,
+   "title": "Collegiate Provincials 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2026",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2026,
+   "variant": 1,
+   "title": "ICDC 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2025",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2025,
+   "variant": 1,
+   "title": "ICDC 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2024",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2023",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2023,
+   "variant": 1,
+   "title": "ICDC 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2022",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-icdc-2018",
+   "cluster": "Entrepreneurship",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2018,
+   "variant": 1,
+   "title": "ICDC 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-provincials-2026",
+   "cluster": "Entrepreneurship",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-provincials-2025",
+   "cluster": "Entrepreneurship",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2025,
+   "variant": 1,
+   "title": "Provincials 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-provincials-2022",
+   "cluster": "Entrepreneurship",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-provincials-2021",
+   "cluster": "Entrepreneurship",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2021,
+   "variant": 1,
+   "title": "Provincials 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2026",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2025",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2024",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2023",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2022",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2021",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2020",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2019",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "entrepreneurship-regionals-2018",
+   "cluster": "Entrepreneurship",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 1,
+   "title": "Regionals 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-collegiate-regionals-2026",
+   "cluster": "Finance",
+   "level": "Collegiate",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Collegiate Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-collegiate-provincials-2024",
+   "cluster": "Finance",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Collegiate Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-collegiate-provincials-2022",
+   "cluster": "Finance",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Collegiate Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2023",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2023,
+   "variant": 1,
+   "title": "ICDC 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2022",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2020",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2020,
+   "variant": 1,
+   "title": "ICDC 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2013",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2013,
+   "variant": 1,
+   "title": "ICDC 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2012",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2012,
+   "variant": 1,
+   "title": "ICDC 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2011",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2011,
+   "variant": 1,
+   "title": "ICDC 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-icdc-2010",
+   "cluster": "Finance",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2010,
+   "variant": 1,
+   "title": "ICDC 2010",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-provincials-2026",
+   "cluster": "Finance",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-provincials-2024",
+   "cluster": "Finance",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-provincials-2023",
+   "cluster": "Finance",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-provincials-2021",
+   "cluster": "Finance",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2021,
+   "variant": 1,
+   "title": "Provincials 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2026",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2025",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2024",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2023",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2022",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2021",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2020",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2019",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2018",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 1,
+   "title": "Regionals 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2017",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2017-v2",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 2,
+   "title": "Regionals 2017 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2016",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2015",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2015,
+   "variant": 1,
+   "title": "Regionals 2015",
+   "questionCount": 100
+  },
+  {
+   "id": "finance-regionals-2014",
+   "cluster": "Finance",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2014,
+   "variant": 1,
+   "title": "Regionals 2014",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2024",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2022",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2013",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2013,
+   "variant": 1,
+   "title": "ICDC 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2012",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2012,
+   "variant": 1,
+   "title": "ICDC 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2011",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2011,
+   "variant": 1,
+   "title": "ICDC 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-icdc-2010",
+   "cluster": "Hospitality & Tourism",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2010,
+   "variant": 1,
+   "title": "ICDC 2010",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-provincials-2026",
+   "cluster": "Hospitality & Tourism",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-provincials-2025",
+   "cluster": "Hospitality & Tourism",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2025,
+   "variant": 1,
+   "title": "Provincials 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-provincials-2023",
+   "cluster": "Hospitality & Tourism",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2026",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2025",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2024",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2023",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2022",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2021",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2020",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2019",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2017",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2017-v2",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 2,
+   "title": "Regionals 2017 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2016",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2015",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2015,
+   "variant": 1,
+   "title": "Regionals 2015",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2014",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2014,
+   "variant": 1,
+   "title": "Regionals 2014",
+   "questionCount": 100
+  },
+  {
+   "id": "hospitality-tourism-regionals-2012",
+   "cluster": "Hospitality & Tourism",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2012,
+   "variant": 1,
+   "title": "Regionals 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-collegiate-provincials-2022",
+   "cluster": "Marketing",
+   "level": "Collegiate",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Collegiate Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2026",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2026,
+   "variant": 1,
+   "title": "ICDC 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2025",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2025,
+   "variant": 1,
+   "title": "ICDC 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2024",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2022",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2020",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2020,
+   "variant": 1,
+   "title": "ICDC 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2019",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2019,
+   "variant": 1,
+   "title": "ICDC 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2018",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2018,
+   "variant": 1,
+   "title": "ICDC 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2017",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2017,
+   "variant": 1,
+   "title": "ICDC 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2013",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2013,
+   "variant": 1,
+   "title": "ICDC 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2012",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2012,
+   "variant": 1,
+   "title": "ICDC 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2011",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2011,
+   "variant": 1,
+   "title": "ICDC 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-icdc-2010",
+   "cluster": "Marketing",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2010,
+   "variant": 1,
+   "title": "ICDC 2010",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2026",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2025",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2025,
+   "variant": 1,
+   "title": "Provincials 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2024",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2023",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2023-v2",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 2,
+   "title": "Provincials 2023 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2022",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2022,
+   "variant": 1,
+   "title": "Provincials 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2021",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2021,
+   "variant": 1,
+   "title": "Provincials 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2020",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2020,
+   "variant": 1,
+   "title": "Provincials 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2019",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2019,
+   "variant": 1,
+   "title": "Provincials 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2018",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2018,
+   "variant": 1,
+   "title": "Provincials 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-provincials-2012",
+   "cluster": "Marketing",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2012,
+   "variant": 1,
+   "title": "Provincials 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2026",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2025",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2024",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2023",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2022",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2021",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2019",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2018-v2",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 2,
+   "title": "Regionals 2018 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2017",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2017-v3",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 3,
+   "title": "Regionals 2017 (Set 3)",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2016",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2015",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2015,
+   "variant": 1,
+   "title": "Regionals 2015",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2014",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2014,
+   "variant": 1,
+   "title": "Regionals 2014",
+   "questionCount": 100
+  },
+  {
+   "id": "marketing-regionals-2011",
+   "cluster": "Marketing",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2011,
+   "variant": 1,
+   "title": "Regionals 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-icdc-2024",
+   "cluster": "Personal Financial Literacy",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-icdc-2022",
+   "cluster": "Personal Financial Literacy",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-icdc-2020",
+   "cluster": "Personal Financial Literacy",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2020,
+   "variant": 1,
+   "title": "ICDC 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-provincials-2026",
+   "cluster": "Personal Financial Literacy",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-provincials-2024",
+   "cluster": "Personal Financial Literacy",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2026",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2025",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2024",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2023",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2022",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2021",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2020",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2019",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2018",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 1,
+   "title": "Regionals 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2017",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2017-v2",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 2,
+   "title": "Regionals 2017 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2016",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "personal-financial-literacy-regionals-2015",
+   "cluster": "Personal Financial Literacy",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2015,
+   "variant": 1,
+   "title": "Regionals 2015",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2024",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2024,
+   "variant": 1,
+   "title": "ICDC 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2022",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2022,
+   "variant": 1,
+   "title": "ICDC 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2013",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2013,
+   "variant": 1,
+   "title": "ICDC 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2012",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2012,
+   "variant": 1,
+   "title": "ICDC 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2011",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2011,
+   "variant": 1,
+   "title": "ICDC 2011",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-icdc-2010",
+   "cluster": "Principles",
+   "level": "ICDC",
+   "stage": "ICDC",
+   "year": 2010,
+   "variant": 1,
+   "title": "ICDC 2010",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2026",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2026,
+   "variant": 1,
+   "title": "Provincials 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2025",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2025,
+   "variant": 1,
+   "title": "Provincials 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2024",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2024,
+   "variant": 1,
+   "title": "Provincials 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2023",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2023,
+   "variant": 1,
+   "title": "Provincials 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2021",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2021,
+   "variant": 1,
+   "title": "Provincials 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2017",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2017,
+   "variant": 1,
+   "title": "Provincials 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2013",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2013,
+   "variant": 1,
+   "title": "Provincials 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-provincials-2012",
+   "cluster": "Principles",
+   "level": "Provincials",
+   "stage": "Provincials",
+   "year": 2012,
+   "variant": 1,
+   "title": "Provincials 2012",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2026",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2026,
+   "variant": 1,
+   "title": "Regionals 2026",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2025",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2025,
+   "variant": 1,
+   "title": "Regionals 2025",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2024",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2024,
+   "variant": 1,
+   "title": "Regionals 2024",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2023",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2023,
+   "variant": 1,
+   "title": "Regionals 2023",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2022",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2022,
+   "variant": 1,
+   "title": "Regionals 2022",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2021",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2021,
+   "variant": 1,
+   "title": "Regionals 2021",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2020",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2020,
+   "variant": 1,
+   "title": "Regionals 2020",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2019",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2019,
+   "variant": 1,
+   "title": "Regionals 2019",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2018",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2018,
+   "variant": 1,
+   "title": "Regionals 2018",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2017",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2017,
+   "variant": 1,
+   "title": "Regionals 2017",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2016",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2016,
+   "variant": 1,
+   "title": "Regionals 2016",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2014",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2014,
+   "variant": 1,
+   "title": "Regionals 2014",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2013",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2013,
+   "variant": 1,
+   "title": "Regionals 2013",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2011-v2",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2011,
+   "variant": 2,
+   "title": "Regionals 2011 (Set 2)",
+   "questionCount": 100
+  },
+  {
+   "id": "principles-regionals-2010",
+   "cluster": "Principles",
+   "level": "Regionals",
+   "stage": "Regionals",
+   "year": 2010,
+   "variant": 1,
+   "title": "Regionals 2010",
+   "questionCount": 100
+  }
+ ]
+}

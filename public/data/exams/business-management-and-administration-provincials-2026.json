@@ -1,0 +1,2013 @@
+{
+ "id": "business-management-and-administration-provincials-2026",
+ "cluster": "Business Management and Administration",
+ "level": "Provincials",
+ "stage": "Provincials",
+ "year": 2026,
+ "variant": 1,
+ "title": "Provincials 2026",
+ "sourcePdf": "Business Management and Administration-20261203T162150Z-1-001/Business Management and Administration/Provincials/Provincials_2026.pdf",
+ "testNumber": "1330",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "Keeping human resources files on a password-protected server or in a secure physical location is an example of __________ confidentiality.",
+   "choices": {
+    "A": "internal",
+    "B": "secure",
+    "C": "continued",
+    "D": "external"
+   },
+   "answer": "A",
+   "rationale": "Internal. Internal confidentiality involves any information shared among employees and their employers, including trade secrets and personnel information. External confidentiality, on the other hand, includes information that comes from clients or partners outside of a business. Secure confidentiality and continued confidentiality are side effects from maintaining internal and external confidentiality.",
+   "pi": {
+    "code": "EI:103",
+    "area": "EI",
+    "text": "Maintain the confidentiality of others"
+   },
+   "sources": [
+    "Indeed. (2025, March 27). What is the importance of confidentiality? (With examples). Retrieved October 7, 2025, from https://uk.indeed.com/career-advice/career-development/importance-of- confidentiality"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Who should be considered in regard to health and safety during a project?",
+   "choices": {
+    "A": "Anyone who comes in contact with project deliverables",
+    "B": "Anyone who is especially vulnerable to health and safety issues",
+    "C": "The customers/clients",
+    "D": "The project team members"
+   },
+   "answer": "A",
+   "rationale": "Anyone who comes in contact with project deliverables. Project managers need to pay attention to the health and safety of all stakeholders who might come in contact with project deliverables. This includes the project team members and customers/clients. While it is important to take note of anyone who is especially vulnerable to health and safety issues, all people who come in contact with project deliverables should be considered.",
+   "pi": {
+    "code": "OP:675",
+    "area": "OP",
+    "text": "Describe the role of ethics in project management"
+   },
+   "sources": [
+    "LAP-OP-675—Projects With Principles (Ethics in Project Management)"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "What often happens when a nation has a high unemployment rate?",
+   "choices": {
+    "A": "The gross domestic product increases.",
+    "B": "The nation experiences an economic slowdown.",
+    "C": "The consumer price index decreases.",
+    "D": "The stock market remains unaffected."
+   },
+   "answer": "B",
+   "rationale": "The nation experiences an economic slowdown. A nation's unemployment rate refers to the amount of people who do not have jobs and are currently seeking work. When a nation has a high number of unemployed people, the country experiences an economic slowdown, which can result in an economic recession. The consumer price index is a tool that measures changes in consumer prices over time. During a recession, people have less money to spend and, therefore, the consumer price index increases (people pay more for products), and stock market activity tends to fall. The gross domestic product is the final market value of the total output of all goods and services produced within a country's geographic boundaries during a year's time. The gross domestic product tends to increase during a time of expansion rather than during a contraction.",
+   "pi": {
+    "code": "EC:082",
+    "area": "EC",
+    "text": "Discuss the impact of a nation's unemployment rates"
+   },
+   "sources": [
+    "Picardo, E. (2024, September 19). How the unemployment rate affects everybody. Retrieved October 7, 2025, from https://www.investopedia.com/articles/economics/10/unemployment-rate- get-real.asp"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "A disadvantage for employees of labor specialization by job task is that",
+   "choices": {
+    "A": "changing jobs is difficult.",
+    "B": "their work may become boring.",
+    "C": "learning a job is harder.",
+    "D": "their job knowledge decreases."
+   },
+   "answer": "B",
+   "rationale": "Their work may become boring. Doing the same job over and over can make work uninteresting, and workers may become dissatisfied with their jobs. Specialization increases the worker's knowledge of their job, and it is easier to change jobs because the worker has perfected a job skill. Learning a small part of a job process is easier than learning the entire procedure.",
+   "pi": {
+    "code": "EC:014",
+    "area": "EC",
+    "text": "Analyze impact of specialization/division of labor on productivity"
+   },
+   "sources": [
+    "LAP-EC-914—Divide and Conquer (Specialization and Division of Labor)"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Why are capital goods scarce in some countries?",
+   "choices": {
+    "A": "Lack of technology",
+    "B": "Lack of job training",
+    "C": "Population increases",
+    "D": "Weather conditions"
+   },
+   "answer": "A",
+   "rationale": "Lack of technology. In some countries, people use hand tools rather than mechanized machinery to produce goods and services. As a result, they produce fewer goods and services than other societies, and those that they produce are for personal use rather than capital goods. Lack of job training is a limitation on human resources. Weather conditions and population increases are limitations on natural resources.",
+   "pi": {
+    "code": "EC:001",
+    "area": "EC",
+    "text": "Describe the concepts of economics and economic activities"
+   },
+   "sources": [
+    "LAP-EC-901—Are You Satisfied? (Economics and Economic Activities)"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "Most businesses expect their employees to show an interest in the company by being",
+   "choices": {
+    "A": "cooperative.",
+    "B": "impulsive.",
+    "C": "emotional.",
+    "D": "aggressive."
+   },
+   "answer": "A",
+   "rationale": "Cooperative. Businesses expect their employees to show an interest in their jobs and the company by being cooperative and doing tasks when asked, even if they don't like to do them. A way that employees can be cooperative is by helping coworkers who have too much to do. Cooperative employees do all the work they are assigned on time, and they are willing to work reasonable overtime or occasionally through lunch to get the job done. They are team members and do their share of the work. Aggressive employees exhibit feelings of anger and disrespect for others. Emotional employees tend to be oversensitive. Impulsive employees act quickly without thinking about the consequences. Being aggressive, emotional, or impulsive are not ways of showing an interest in the company.",
+   "pi": {
+    "code": "PD:020",
+    "area": "PD",
+    "text": "Analyze employer expectations in the business environment"
+   },
+   "sources": [
+    "Kissflow. (2025, June 11). The importance of collaboration in the workplace. Retrieved October 7, 2025, from https://kissflow.com/digital-workplace/collaboration/importance-of-collaboration-in-the- workplace/"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "A credit account in which the purchaser usually makes a down payment and signs a contract to make a series of scheduled payments and finance charges describes which of the following:",
+   "choices": {
+    "A": "Revolving credit",
+    "B": "Layaway plan",
+    "C": "Installment credit",
+    "D": "Open account"
+   },
+   "answer": "C",
+   "rationale": "Installment credit. Installment credit is frequently used in the purchase of big-ticket items such as furniture. An open, or regular, credit account allows credit users to buy at any time during a set period, usually 30 days. A revolving credit account limits the total amount of money that may be owed and charges interest on outstanding balances. Layaway is paying over a period of time for merchandise held by the store until the customer pays in full.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": "Explain the purposes and importance of credit"
+   },
+   "sources": [
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "An employee may be reluctant to report a safety violation because they",
+   "choices": {
+    "A": "don't want to tell on a coworker.",
+    "B": "don't want to receive a fine.",
+    "C": "will have to give their name.",
+    "D": "may get in trouble for reporting it."
+   },
+   "answer": "A",
+   "rationale": "Don't want to tell on a coworker. An employee may be reluctant to report a safety violation because they don't want to tell on a coworker. This can create an ethical conflict. An employee shouldn't get in trouble or receive a fine for reporting a safety violation. Often, there are ways to report violations that don't involve giving your name.",
+   "pi": {
+    "code": "OP:190",
+    "area": "OP",
+    "text": "Discuss the role of ethics in operations"
+   },
+   "sources": [
+    "LAP-OP-190—Above Board (Ethics in Operations)"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which of the following is a common way for customers to express their complaints:",
+   "choices": {
+    "A": "Verbally",
+    "B": "Silently",
+    "C": "Patiently",
+    "D": "Directly to the CEO"
+   },
+   "answer": "A",
+   "rationale": "Verbally. Customers often express their complaints either verbally or in writing. Most of the time, they speak directly to the employee they’re dealing with, not the company’s CEO. Dissatisfied customers aren’t usually patient or silent.",
+   "pi": {
+    "code": "CR:010",
+    "area": "CR",
+    "text": "Handle customer/client complaints"
+   },
+   "sources": [
+    "LAP-CR-010—Righting Wrongs (Handling Customer Complaints)"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "To keep communication flowing with other departments, the finance function depends on",
+   "choices": {
+    "A": "information systems.",
+    "B": "accounts receivable.",
+    "C": "marketing.",
+    "D": "production."
+   },
+   "answer": "A",
+   "rationale": "Information systems. To keep communication flowing with other departments, the finance function depends on information systems. Information systems refers to any tools of communication within a business. Accounts receivable refers to money owed to the business by others. Marketing and production are not responsible for keeping communication flowing within the business.",
+   "pi": {
+    "code": "FI:354",
+    "area": "FI",
+    "text": "Explain the role of finance in business"
+   },
+   "sources": [
+    "LAP-FI-354—Money Matters (Role of Finance)"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "Your school takes a vote to decide the theme of the next dance. Is this an example of consensus building?",
+   "choices": {
+    "A": "Yes, consensus building is not about equal power.",
+    "B": "No, consensus building is not voting.",
+    "C": "No, consensus building involves minority rule.",
+    "D": "Yes, consensus building involves majority rule."
+   },
+   "answer": "B",
+   "rationale": "No, consensus building is not voting. When group members vote, they total the votes for or against a decision, and whichever has the greater number of votes wins. But, in consensus building, no one wins. Each group member's opinion is worth the same as any other member's opinion. With consensus, nothing can be accomplished without everyone's agreement. Consensus building is about equal power, not minority or majority rule.",
+   "pi": {
+    "code": "EI:011",
+    "area": "EI",
+    "text": "Use consensus-building skills"
+   },
+   "sources": [
+    "LAP-EI-911—It's a Group Thing (Consensus Building)"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "By looking at freely available data, a computer programmer working for a city government discovered that an elected official had several unpaid traffic tickets. The decision to release this information to the public is an ethical issue of",
+   "choices": {
+    "A": "privacy.",
+    "B": "control.",
+    "C": "ownership.",
+    "D": "accuracy."
+   },
+   "answer": "A",
+   "rationale": "Privacy. With the availability of more information than ever, privacy has become an important ethical issue. In this case, the programmer had to weigh the ethics of privacy versus the public's right to know about its elected officials. Accuracy, ownership, and control are also ethical issues related to information management. Accuracy deals with whether the data is correct. Ownership refers to the right to own information. Control involves what type of information a person or organization has a right to obtain.",
+   "pi": {
+    "code": "NF:111",
+    "area": "NF",
+    "text": "Explain the role of ethics in information management"
+   },
+   "sources": [
+    "LAP-NF-111—FYI (Ethics in Information Management)"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Advancements in technology, management techniques, and employee training enable businesses to encourage economic growth by",
+   "choices": {
+    "A": "increasing their productivity.",
+    "B": "shifting consumer investments.",
+    "C": "increasing natural resources.",
+    "D": "improving working conditions."
+   },
+   "answer": "A",
+   "rationale": "Increasing their productivity. When businesses keep up with advancements in technology, management, and training, they should be able to produce more goods and services without having to increase their investment in human resources and capital goods. This may also improve working conditions, but such improvements are not likely to encourage economic growth. While businesses may influence consumer investment, they cannot shift or change it. The supply of natural resources is limited and cannot be increased.",
+   "pi": {
+    "code": "EC:017",
+    "area": "EC",
+    "text": "Explain the concept of Gross Domestic Product (GDP)"
+   },
+   "sources": [
+    "LAP-EC-917—Measure Up? (Gross Domestic Product)"
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "Which of the following is an example of a touchpoint:",
+   "choices": {
+    "A": "A company provides new employees with customer service training.",
+    "B": "Company management analyzes customer buying behavior.",
+    "C": "A company researches customer relationship management software.",
+    "D": "A customer watches a company's TV commercial."
+   },
+   "answer": "D",
+   "rationale": "A customer watches a company's TV commercial. A touchpoint is any opportunity a company has to connect with its customers and potential customers. Touchpoints include a customer watching a company's TV commercial, a customer browsing a company's website, a customer interacting with a salesperson or other company employee, a customer receiving a bill in the mail, etc. A company providing new employees with customer service training, a company's management analyzing customer buying behavior, and a company researching customer relationship management software are all situations that indirectly impact customers. However, none are situations in which a company is interacting or connecting directly with its customers and potential customers.",
+   "pi": {
+    "code": "MK:019",
+    "area": "MK",
+    "text": "Describe connections between company actions and results (e.g., influencing consumer buying behavior, gaining market share, etc.)"
+   },
+   "sources": [
+    "LAP-MK-019—Just Do It...Right (Company Actions and Results)"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "The overall goal of your efforts to get organized on the job should be to",
+   "choices": {
+    "A": "reduce your workload.",
+    "B": "make your work area look attractive.",
+    "C": "impress your supervisor.",
+    "D": "create a work system appropriate for you."
+   },
+   "answer": "D",
+   "rationale": "Create a work system appropriate for you. Arrange the items you need on a regular basis in a manner that is convenient for you. This will not reduce your workload, but it will make your work go more smoothly. Your efforts may make your work area more attractive or impress your supervisor, but those are not overall goals for getting organized.",
+   "pi": {
+    "code": "PD:009",
+    "area": "PD",
+    "text": "Demonstrate systematic behavior"
+   },
+   "sources": [
+    "Herrity, J. (2025, May 1). 21 tips on how to be organized in the workplace. Retrieved October 7, 2025, from https://www.indeed.com/career-advice/career-development/how-to-be-organized"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Which of the following is a source of money coming into a business:",
+   "choices": {
+    "A": "Product returns from customers",
+    "B": "Payments to suppliers or vendors",
+    "C": "Trade credit",
+    "D": "Operating expenses"
+   },
+   "answer": "C",
+   "rationale": "Trade credit. When businesses ask vendors to allow them a longer period of time to pay than usual, they are receiving trade credit. These are, in effect, short-term loans that businesses use to obtain and sell products before having to pay the vendors. Product returns from customers, operating expenses, and payments to suppliers or vendors are examples of money going out of the business.",
+   "pi": {
+    "code": "FI:091",
+    "area": "FI",
+    "text": "Describe the nature of cash flow statements"
+   },
+   "sources": [
+    "LAP-FI-091—Count the Cash (Cash Flow Statements)"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Which of the following is an example of formal communication in the workplace:",
+   "choices": {
+    "A": "Tessa asks Keoni for his opinion about an article she has written.",
+    "B": "Phil asks Lamar if he has an extra product brochure he can give to a customer.",
+    "C": "Melinda meets with her manager to discuss a possible promotion.",
+    "D": "Soraya tells a coworker that she thinks her manager is going to be fired."
+   },
+   "answer": "C",
+   "rationale": "Melinda meets with her manager to discuss a possible promotion. A discussion between an employee and a supervisor about work-related issues is formal communication. Formal communication in the workplace involves behaving professionally and using a respectful tone. It also refers to communication that follows channels predetermined by the organization, such as those established in an organizational chart. Asking another person (coworker) for an opinion or brochure are informal forms of workplace communication. A possible firing in the workplace is an example of gossip, which is a type of informal communication that should be avoided.",
+   "pi": {
+    "code": "CO:084",
+    "area": "CO",
+    "text": "Employ communication styles appropriate to target audience"
+   },
+   "sources": [
+    "Indeed. (2025, March 4). Formal and informal communication: What's the difference? Retrieved October 7, 2025, from https://uk.indeed.com/career-advice/career-development/formal-and- informal-communication"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Which of the following statements about the organizational culture of a company is true:",
+   "choices": {
+    "A": "A company that encourages employee creativity tends to have a negative impact on the culture.",
+    "B": "Managers' beliefs and actions do not have a major effect on the company's culture.",
+    "C": "Managers who fail to communicate well with employees tend to create a positive culture.",
+    "D": "All employees' experiences, assumptions, and expectations can affect the culture of a company."
+   },
+   "answer": "D",
+   "rationale": "All employees' experiences, assumptions, and expectations can affect the culture of a company. The values, assumptions, attitudes, and belief systems that create the workplace environment and influence the interactions within it are the factors that create the organizational culture. Each employee has assumptions and expectations. Managers assume employees will come to work each day and expect them to perform certain tasks. Employees assume their managers will guide their work efforts and expect compensation for the work they complete. Managers define the organizational culture through their actions and leadership, which impact the employees' attitudes about the company. Each employee brings to the company their unique skills and experiences that affect each employee's interactions with coworkers. Poor communication usually has a negative effect on a company's organizational culture because employees often do not know what is expected of them. Companies that encourage creativity and teamwork tend to foster a positive organizational culture.",
+   "pi": {
+    "code": "EI:064",
+    "area": "EI",
+    "text": "Explain the nature of organizational culture"
+   },
+   "sources": [
+    "LAP-EI-064—Culture Club (The Nature of Organizational Culture)"
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "When aggregate demand decreases, which of the following will mostly likely increase:",
+   "choices": {
+    "A": "Expansion",
+    "B": "Unemployment",
+    "C": "Inflation",
+    "D": "Production"
+   },
+   "answer": "B",
+   "rationale": "Unemployment. Unemployment increases when aggregate demand (the total demand for goods and services) decreases. When aggregate demand decreases, production, inflation, and expansion also decrease.",
+   "pi": {
+    "code": "EC:018",
+    "area": "EC",
+    "text": "Determine the impact of business cycles on business activities"
+   },
+   "sources": [
+    "LAP-EC-918—Boom or Bust (Impact of Business Cycles)"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "What type of information should employees be able to locate in their company's employee handbook?",
+   "choices": {
+    "A": "The company's policy on using company property",
+    "B": "The number of vacation days an employee has taken",
+    "C": "The company's annual report",
+    "D": "The company's list of current job openings"
+   },
+   "answer": "A",
+   "rationale": "The company's policy on using company property. Businesses often develop employee handbooks, which provide information about their general policies and procedures. Employee handbooks are usually given to new employees when they are hired. Employee handbooks usually provide information about overtime and vacation policies, disciplinary and grievance procedures, pay schedules, dress codes, and behavioral expectations in its employee handbook. Many employee handbooks include information about employees and their personal use of company property. Company property issues that the handbook might address using the office copier or laser printer for non-business purposes. Lists of the company's current job openings and personal information about vacation days are usually available through the human resources department, and are not included in the employee handbook. Additionally, the company's annual report is not usually included in the employee handbook. Often, corporations post their annual reports on the company's website.",
+   "pi": {
+    "code": "CO:057",
+    "area": "CO",
+    "text": "Analyze company resources to ascertain policies and procedures"
+   },
+   "sources": [
+    "Thomson Reuters. (2024, August 13). Employee handbooks: Best practices. Retrieved October 7, 2025, from https://legal.thomsonreuters.com/en/insights/articles/best-practices-for-creating- employee-handbooks"
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "The basic structure of a webpage is typically dictated by",
+   "choices": {
+    "A": "CDML.",
+    "B": "JavaScript.",
+    "C": "HTML.",
+    "D": "online visitors."
+   },
+   "answer": "C",
+   "rationale": "HTML. HTML, or HyperText Markup Language, is the basic language that provides the structure for a webpage. HTML is then modified and enhanced by other technologies and languages such as JavaScript. CDML is not a type of web language. The basic structure of a webpage is not dictated by online visitors.",
+   "pi": {
+    "code": "NF:042",
+    "area": "NF",
+    "text": "Create and post basic web page"
+   },
+   "sources": [
+    "Lee, K. (2025, September 11). How HTML, CSS, and JavaScript work together in web design. Retrieved October 7, 2025, from https://blog.hubspot.com/marketing/web-design-html-css- javascript"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Jersey needs to tell her best friend, Eliza, that she can't make it to her birthday dinner. She has an important job interview that she can't miss, and she knows Eliza will be upset. When Jersey sees her friend from across the hall at school, she starts to make her way over to her, but realizes that Eliza is frowning and hunched over. Jersey decides to tell Eliza another time, when she's in a better mood. Which of the following nonverbal cues did Eliza display that signaled to Jersey that she was in a bad mood:",
+   "choices": {
+    "A": "Facial expressions and body language",
+    "B": "Body language and tone of voice",
+    "C": "Eye contact and facial expressions",
+    "D": "Tone of voice and eye contact"
+   },
+   "answer": "A",
+   "rationale": "Facial expressions and body language. Nonverbal communication involves the use of actions and expressions, known as nonverbal cues, that send messages. Nonverbal cues include body language, personal space, eye contact, facial expressions, posture, and even the tone and pitch of a person's voice. In this example, Eliza displayed a facial expression (frowning) and body language (hunching over) to signal that she was in a bad mood. There is not enough information given to determine whether she displayed nonverbal cues relating to tone of voice or eye contact.",
+   "pi": {
+    "code": "CO:059",
+    "area": "CO",
+    "text": "Interpret others' nonverbal cues"
+   },
+   "sources": [
+    "Cherry, K. (2025, January 30). Understanding body language and facial expressions. Retrieved October 7, 2025, from https://www.verywellmind.com/understand-body-language-and-facial- expressions-4147228"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "What is the advantage of using a rolling or continuous budget?",
+   "choices": {
+    "A": "It requires managers to demonstrate the need for every expense at one time.",
+    "B": "It eliminates the need for the business to develop a master budget.",
+    "C": "It encourages managers to assess activities and adjust figures more frequently.",
+    "D": "It provides managers with the ability to accurately forecast unexpected expenses."
+   },
+   "answer": "C",
+   "rationale": "It encourages managers to assess activities and adjust figures more frequently. A rolling (continuous) budget replaces each passing month with a new month added to the end of the budget, so there is always a year-long budget in place. Because a new month is added to the budget on a regular basis, managers need to assess and adjust figures on a monthly basis to reflect the various factors that influence business activities. By being able to change and adapt, the rolling budget provides the business with flexibility. The zero-based budgeting method requires managers to demonstrate the need for every expense. Although unexpected expenses do come up and should be a consideration when establishing any type of budget, a rolling budget does not provide managers with an advantage over other budgeting methods in terms of forecasting unexpected expenses. A rolling budget does not eliminate the need for a master budget. A master budget can be developed using the rolling budget methodology.",
+   "pi": {
+    "code": "FI:106",
+    "area": "FI",
+    "text": "Describe the nature of budgets"
+   },
+   "sources": [
+    "LAP-FI-106—Money Tracks (Nature of Budgets)"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Which of the following is an example of a policy that's influenced by environmental law:",
+   "choices": {
+    "A": "Drinking water must meet state, provincial, and federal quality standards.",
+    "B": "In many places, seatbelts are required by the government.",
+    "C": "Medicine must be approved to be marketed to the public.",
+    "D": "Drivers must obey posted speed limits."
+   },
+   "answer": "A",
+   "rationale": "Drinking water must meet state, provincial, and federal quality standards. Water meeting state, provincial, and federal quality standards is required by environmental law. Environmental law includes all government regulations that protect the environment, wildlife, endangered species, water, and land and that prevent pollution and over-cutting of forests. Because of environmental law, businesses must dispose of hazardous chemicals in safe, approved ways to protect the land and water. They also must meet emissions standards to protect the quality of the air. Seatbelts, medicine, and speed limit regulations are all important, but none of them are influenced specifically by environmental law.",
+   "pi": {
+    "code": "BL:073",
+    "area": "BL",
+    "text": "Discuss the nature of environmental law"
+   },
+   "sources": [
+    "Legal Career Path. (2025, April 8). What is environmental law? Retrieved October 7, 2025, from https://legalcareerpath.com/what-is-environmental-law/"
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Businesses must keep in mind that word-of-mouth promotion can be",
+   "choices": {
+    "A": "inconsequential.",
+    "B": "bought.",
+    "C": "avoided.",
+    "D": "negative."
+   },
+   "answer": "D",
+   "rationale": "Negative. Businesses must keep in mind that word-of-mouth promotion can be negative as well as positive. It’s important for businesses to build positive customer relations so word-of-mouth promotion will work in their favor since it cannot be avoided, cannot be bought, and is very powerful.",
+   "pi": {
+    "code": "CR:003",
+    "area": "CR",
+    "text": "Explain the nature of positive customer relations"
+   },
+   "sources": [
+    "LAP-CR-003—Accentuate the Positive (Nature of Customer Relations)"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Penelope pays attention to what's going on around her, so she notices opportunities in which she can show initiative. Penelope shows",
+   "choices": {
+    "A": "independence.",
+    "B": "empathy.",
+    "C": "alertness.",
+    "D": "adaptability."
+   },
+   "answer": "C",
+   "rationale": "Alertness. People who are alert are tuned in and aware of what is going on around them at all times. They are more aware of the opportunities they might have to take initiative. Adaptable people are flexible and able to adjust to changes that occur. People with empathy can put themselves in another person's place and imagine how they feel, even if they haven't had the same experience. Independent people set goals for themselves and work on their own to carry them out. Adaptability, empathy, and independence are all related to initiative, but Penelope is not showing them in this example.",
+   "pi": {
+    "code": "EI:024",
+    "area": "EI",
+    "text": "Explain the importance of demonstrating initiative"
+   },
+   "sources": [
+    "LAP-EI-024—Hustle! (Taking Initiative)"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "Which of the following statements about body language is true:",
+   "choices": {
+    "A": "You should refrain from using body language as much as possible.",
+    "B": "Your body language says as much as, or more than, your words do.",
+    "C": "Your body language has little impact on the people around you.",
+    "D": "Your body language is an indication of your education."
+   },
+   "answer": "B",
+   "rationale": "Your body language says as much as, or more than, your words do. Body language is often called \"silent language.\" Your body language is not an indication of your education. While it is not necessary to refrain from using body language as much as possible, you should consider what you are communicating through your body language. Your body language can have a significant impact on the people around you.",
+   "pi": {
+    "code": "EI:030",
+    "area": "EI",
+    "text": "Show empathy for others"
+   },
+   "sources": [
+    "LAP-EI-030—Have a Heart (Showing Empathy for Others)"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "Why do businesses use data mining?",
+   "choices": {
+    "A": "To make decisions for them",
+    "B": "To eliminate the need to understand data",
+    "C": "To show why information is valuable",
+    "D": "To see patterns within data"
+   },
+   "answer": "D",
+   "rationale": "To see patterns within data. Data mining is a way for businesses to see the relationships and patterns within data. Data mining can give businesses the information they need to make decisions, but it cannot make decisions for them. Businesses must decide for themselves why the information is valuable. Businesses still need to understand data.",
+   "pi": {
+    "code": "NF:152",
+    "area": "NF",
+    "text": "Interpret data mining findings"
+   },
+   "sources": [
+    "SAS. (2025). Data mining: What it is & why it matters. Retrieved October 7, 2025, from https://www.sas.com/en_us/insights/analytics/data-mining.html"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "Savannah's supervisor asked her to test a new software for bugs while they are on vacation, and they left her written instructions to follow. When following the instructions, Savannah should",
+   "choices": {
+    "A": "break down the steps into smaller parts.",
+    "B": "repeat all steps to make sure she did them correctly.",
+    "C": "first try the test without the instructions.",
+    "D": "skip ahead when she is starting to understand."
+   },
+   "answer": "A",
+   "rationale": "Break down the steps into smaller parts. When following written instructions, it is important to make sure you do everything required in one step before you move on to the next step. Savannah can be sure she does this by breaking down each step of the instructions into smaller parts. Savannah should not skip ahead when she is starting to understand because each step of the instructions must be completed in sequential order. There is no need for Savannah to repeat all of the steps to make sure she did them correctly; this is not practical and might not even be possible. Finally, trying to perform the software test without the instructions first is not a good idea because Savannah could make a costly mistake without the instructions.",
+   "pi": {
+    "code": "CO:056",
+    "area": "CO",
+    "text": "Apply written directions to achieve tasks"
+   },
+   "sources": [
+    "Rotem, D. (2022, August 30). Step by step instruction: How to write instructions like a pro. Retrieved October 7, 2025, from https://www.guidde.com/blog/step-by-step-instruction-how- to-write-instructions-like-a-pro"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Eugenia is using Microsoft PowerPoint to prepare slides for her next workshop. In addition to putting the name and date of the workshop on the title slide, where else could Eugenia include this information in her presentation?",
+   "choices": {
+    "A": "Transitions",
+    "B": "Bibliography",
+    "C": "Footers",
+    "D": "Animations"
+   },
+   "answer": "C",
+   "rationale": "Footers. A footer is a line of text appearing at the bottom of a presentation slide. A presenter may choose to include the name and date of their presentation in the footer to remind viewers of the focus of the presentation. Slide numbers are also often included in footers for the presenter's and viewers' reference. A header is a line of text or other data that appears at the top of a presentation slide or document. The bibliography slide contains links and sources relevant to the presentation and does not typically have the name or date. Animations are movements added to objects (e.g., text, images) on presentation slides. Transitions are animations added to slides. Transitions dictate how one slide is removed from the screen and replaced with another. The presentation name and date are not typically included in animations or transitions.",
+   "pi": {
+    "code": "NF:008",
+    "area": "NF",
+    "text": "Demonstrate basic presentation applications"
+   },
+   "sources": [
+    "Microsoft. (2025). Add page numbers, date and time, or footer text to all slides in PowerPoint for Mac. Retrieved October 7, 2025, from https://support.microsoft.com/en-us/office/add-page- numbers-date-and-time-or-footer-text-to-all-slides-in-powerpoint-for-mac-abb23f0c-760a-46ef- 940e-be5074d3f287"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "Membership in a local chamber of commerce is __________ for marketing businesses.",
+   "choices": {
+    "A": "unimportant",
+    "B": "voluntary",
+    "C": "required",
+    "D": "necessary"
+   },
+   "answer": "B",
+   "rationale": "Voluntary. A chamber of commerce is an organization that supports businesses and business growth in the community. It also helps local businesses resolve common problems. Membership is voluntary, not required or necessary. Member businesses often display their membership plaques because they feel it benefits them for customers to know they are part of the organization.",
+   "pi": {
+    "code": "PD:036",
+    "area": "PD",
+    "text": "Utilize resources that can contribute to professional development (e.g., trade journals/periodicals, professional/trade associations, classes/seminars, trade shows, and mentors)"
+   },
+   "sources": [
+    "Khawaja, H. (2024, October 25). The top 16 reasons why joining a chamber of commerce is essential for your business growth. Retrieved October 7, 2025, from https://www.glueup.com/blog/why-join-a-chamber-of-commerce"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "How can an individual employee help protect company information on a daily basis?",
+   "choices": {
+    "A": "Log out of their computer when leaving work",
+    "B": "Transfer files from a home computer to a work computer",
+    "C": "Store log-in information in a desk drawer at work",
+    "D": "Check personal email on a work computer"
+   },
+   "answer": "A",
+   "rationale": "Log out of their computer when leaving work. One way an individual employee can help protect company information on a daily basis is to log out of their computer when leaving work for lunch or for the evening. By doing so, it becomes much more difficult for an intruder to access company information on that particular computer. However, if the employee also stores their log-in information (i.e., username and password) in a desk drawer at work, that very same intruder can easily access company data. Checking personal email on a work computer and transferring files from a home computer to a work computer are potentially dangerous. They make the computer vulnerable to hackers' attacks and viruses, which could result in the loss of company information.",
+   "pi": {
+    "code": "OP:153",
+    "area": "OP",
+    "text": "Protect company information and intangibles"
+   },
+   "sources": [
+    "Alinto. (2025). Why is it important to log out of your computer? Retrieved October 7, 2025, from https://www.alinto.com/why-is-it-important-log-out-computer/"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "Rex is the purchasing agent for a publishing company. His best friend Mia is a sales agent for the Root Paper Company. When Rex needs paper supplies, how can he ethically purchase them?",
+   "choices": {
+    "A": "Contact Mia at the Root Paper Company to buy the paper at cost",
+    "B": "Request quotes from several different paper companies",
+    "C": "Use a quote from Mia to negotiate lower prices from other suppliers",
+    "D": "Get quotes from other suppliers and ask Mia if she can beat those prices"
+   },
+   "answer": "B",
+   "rationale": "Request quotes from several different paper companies. It is important for Rex to compare prices from several companies to receive the best price for his company and to allow fair competition to occur among suppliers. Allowing competition to occur is ethical because it creates a fair marketplace. It is unethical for Rex to use his friendship with Mia to purchase the paper at cost because doing so could cause Mia to lose her job and her company to lose profit. It is unethical to use a low price obtained questionably to persuade other suppliers to offer discounts.",
+   "pi": {
+    "code": "OP:246",
+    "area": "OP",
+    "text": "Discuss the importance of utilizing ethical purchasing methods"
+   },
+   "sources": [
+    "LAP-OP-246—Quid Pro No (Ethics in Purchasing)"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "Ethical accounting practices involve presenting a business's financial information in a",
+   "choices": {
+    "A": "format that can be interpreted in many ways.",
+    "B": "clear and impartial way.",
+    "C": "systematic and biased manner.",
+    "D": "way that enables managers to manipulate data."
+   },
+   "answer": "B",
+   "rationale": "Clear and impartial way. The accounting function of business is responsible for maintaining, gathering, and reporting a business's financial data and information. Accountants must present and report the information so that managers, vendors, and investors understand the business's financial situation, which helps them make sound business and investing decisions. Accountants must provide and summarize accurate data in a clear and impartial (unbiased) way for the information to be useful. Accountants should not present financial information in ways that can be changed, manipulated, or misinterpreted.",
+   "pi": {
+    "code": "FI:351",
+    "area": "FI",
+    "text": "Discuss the role of ethics in accounting"
+   },
+   "sources": [
+    "LAP-FI-351—With Due Care (The Role of Ethics in Accounting)"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Which of the following approaches would help workers involved in conflict to negotiate a solution to the problem that is satisfactory to all:",
+   "choices": {
+    "A": "Being determined to win",
+    "B": "Having a set outcome in mind",
+    "C": "Knowing how to manipulate",
+    "D": "Being willing to compromise"
+   },
+   "answer": "D",
+   "rationale": "Being willing to compromise. Some kind of compromise is necessary to the solution of most conflicts. Individuals seeking to resolve the conflict need to be open-minded and willing to make concessions to find a solution that everyone involved can accept. Being determined to win at all costs, having a set outcome in mind, and trying to manipulate others in the group are negative approaches that are more likely to hinder resolution of the conflict than to resolve it.",
+   "pi": {
+    "code": "EI:062",
+    "area": "EI",
+    "text": "Demonstrate negotiation skills"
+   },
+   "sources": [
+    "LAP-EI-062—Make It A Win-Win (Negotiation in Business)"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Quantex is organized as a partnership with eight equal partners. The partners would like to expand their business, but limit the amount of money they could personally lose if the business were to fail. What form of ownership should Quantex consider?",
+   "choices": {
+    "A": "Sole proprietorship",
+    "B": "Corporation",
+    "C": "Monopoly",
+    "D": "Partnership"
+   },
+   "answer": "B",
+   "rationale": "Corporation. A corporation would benefit the partners by allowing them to have limited liability and greater financial power by issuing stock. A partnership is a form of business ownership in which the business is owned by two or more persons who combine the capital, but the partners have unlimited financial liability. A sole proprietorship is a form of business ownership in which the business is owned by one person who has limited capital and unlimited liability. A monopoly is a condition in which a market is controlled by one supplier, and there are no substitute goods or services readily available.",
+   "pi": {
+    "code": "BL:003",
+    "area": "BL",
+    "text": "Explain types of business ownership"
+   },
+   "sources": [
+    "LAP-BL-003—Own It Your Way (Types of Business Ownership)"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "If a business wants to prepare reliable financial reports, it must be",
+   "choices": {
+    "A": "neutral.",
+    "B": "partial.",
+    "C": "supervised.",
+    "D": "certified."
+   },
+   "answer": "A",
+   "rationale": "Neutral. If a business wants to prepare reliable financial reports, it must be neutral, or impartial. This means the business has put no bias into the reports, either positive or negative. A business does not necessarily need any certifications to prepare reliable financial reports, although the more education and experience its accountants have, the better. A business can generally create a reliable financial report without supervision.",
+   "pi": {
+    "code": "FI:579",
+    "area": "FI",
+    "text": "Describe the need for financial information"
+   },
+   "sources": [
+    "LAP-FI-579—By the Numbers (The Need for Financial Information)"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Ava usually feels refreshed and the most focused between 7:30 a.m. and 10:30 a.m. Which of the following should Ava work on during this time:",
+   "choices": {
+    "A": "Low priorities",
+    "B": "Simple daily tasks",
+    "C": "Complex cognitive activities",
+    "D": "Routine correspondence"
+   },
+   "answer": "C",
+   "rationale": "Complex cognitive activities. An important aspect of managing work commitments such as projects, meetings, presentations, etc., is scheduling your time in the most efficient ways. Most people have times of the day when they feel more energetic and focused than others. Some people, like Ava, are “morning people” and feel best early in the day. Because Ava is at her best early in the morning, she should focus on complex work commitments that require a lot of logical thinking, analyzing, and problem-solving. Routine correspondence, simple daily tasks, and low priorities may not require a lot of cognitive activity or “brain power” to perform.",
+   "pi": {
+    "code": "EI:077",
+    "area": "EI",
+    "text": "Manage commitments in a timely manner"
+   },
+   "sources": [
+    "LAP-EI-077—Commit to It! (Managing Commitments in a Timely Manner)"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "How can you build trust by being honest?",
+   "choices": {
+    "A": "Always do the right thing, no matter what.",
+    "B": "Use tact when sharing difficult information.",
+    "C": "Share confidential information with others.",
+    "D": "Tell everyone exactly what you're thinking."
+   },
+   "answer": "B",
+   "rationale": "Use tact when sharing difficult information. Honesty, or being truthful, is one of the most obvious qualities that all trustworthy people have in common. But this doesn't mean that all trustworthy people say everything they're thinking. A big part of earning trust is knowing when you should share important information and how to share difficult information with tact and kindness. Confidential information should be kept private. Always doing the right thing is part of integrity.",
+   "pi": {
+    "code": "EI:128",
+    "area": "EI",
+    "text": "Build trust in relationships"
+   },
+   "sources": [
+    "LAP-EI-128—Trust in Me (Building Trust in Relationships)"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "When preparing a resume, which section is typically included immediately following the personal contact information at the top of the page?",
+   "choices": {
+    "A": "Hobbies and interests",
+    "B": "Career goals",
+    "C": "Professional summary",
+    "D": "References"
+   },
+   "answer": "C",
+   "rationale": "Professional summary. The section that immediately follows the personal contract information is the professional summary or summary of qualifications. This short paragraph generally highlights the individual's relevant skills, experience, and accomplishments for the employer to review at a glance. Career goals are not commonly used on modern resumes. References are not included on the resume; they are provided upon request. Hobbies and interests would typically not be included on a resume unless they are directly related to the job; in that case, they would appear near the end of the page.",
+   "pi": {
+    "code": "PD:031",
+    "area": "PD",
+    "text": "Prepare a resume"
+   },
+   "sources": [
+    "Buckner, L. (2025, July 26). What to include on a resume: Key elements, tips and examples. Retrieved October 7, 2025, from https://www.indeed.com/career-advice/resumes-cover- letters/what-to-include-on-a-resume"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "Jasmin Boutique, a perfume retailer, keeps a large supply of cleaning products, office supplies, and repair tools. These items are known as __________ inventory.",
+   "choices": {
+    "A": "raw materials",
+    "B": "work-in-process",
+    "C": "finished goods",
+    "D": "MRO"
+   },
+   "answer": "D",
+   "rationale": "MRO. Maintenance, repair, and operations (MRO) inventory refers to supplies consumed during production, such as cleaning products, office supplies, and repair tools, that do not become part of the finished product. Finished goods inventory refers to the completed products that are ready to be marketed. Work-in-process inventory refers to products that are being used to make the finished goods. Raw materials inventory refers to the component parts that have not yet been used in production.",
+   "pi": {
+    "code": "OP:336",
+    "area": "OP",
+    "text": "Discuss types of inventory"
+   },
+   "sources": [
+    "Jenkins, A. (2024, July 25). What is MRO inventory? An expert guide. Retrieved October 7, 2025, from https://www.netsuite.com/portal/resource/articles/inventory-management/mro-inventory.shtml"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Lyla is thinking about expanding her business internationally. However, she is worried that __________ might negatively affect her ability to compete in a foreign market.",
+   "choices": {
+    "A": "systematic withdrawals",
+    "B": "time horizons",
+    "C": "trade barriers",
+    "D": "investment returns"
+   },
+   "answer": "C",
+   "rationale": "Trade barriers. Trade barriers are a type of political risk that develops when a country unexpectedly changes its policies and negatively affects a business. Trade barriers can place limitations on or even prevent international trade. Other types of political risk include tariffs and quotas. Political risk can affect investment returns, but investment returns do not directly affect a business's competition in a foreign market. Time horizons, the length of an investment, and systematic withdrawals (a strategy to generate retirement income) are not related to risk management or international business.",
+   "pi": {
+    "code": "RM:092",
+    "area": "RM",
+    "text": "Describe international considerations affecting risk management"
+   },
+   "sources": [
+    "Beers, B. (2025, January 10). Top risks for international business. Retrieved October 7, 2025, from https://www.investopedia.com/ask/answers/06/internationalfinancerisks.asp"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "An organization can increase transparency by",
+   "choices": {
+    "A": "rewarding individual achievement.",
+    "B": "providing a framework for knowledge sharing.",
+    "C": "creating and enforcing a strict code of conduct.",
+    "D": "using reliable sources for research."
+   },
+   "answer": "B",
+   "rationale": "Providing a framework for knowledge sharing. Transparency is maintaining open and truthful communications. Knowledge management increases transparency because it encourages people to share and communicate honestly. Organizations can encourage transparency by providing a framework for knowledge sharing. Creating and enforcing a strict code of conduct, using reliable sources for research, and rewarding individual achievement do not necessarily increase transparency.",
+   "pi": {
+    "code": "KM:002",
+    "area": "KM",
+    "text": "Discuss the role of ethics in knowledge management"
+   },
+   "sources": [
+    "LAP-KM-002—Know What's Right (Ethics in Knowledge Management)"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "What can businesses do to better protect online accounts and databases?",
+   "choices": {
+    "A": "Use secure passwords",
+    "B": "Send daily risk reports to the authorities",
+    "C": "Monitor network speeds",
+    "D": "Monitor employee internet use"
+   },
+   "answer": "A",
+   "rationale": "Use secure passwords. To reduce the risk of unauthorized access to confidential information, businesses often maintain secure passwords to allow authorized employees to view secured information. It is unnecessary for companies to send daily risk reports to the authorities. Monitoring network speeds can help increase efficiency, not security. Monitoring employee internet use is often impractical and can pose numerous ethical and legal risks.",
+   "pi": {
+    "code": "RM:042",
+    "area": "RM",
+    "text": "Describe the use of technology in risk management"
+   },
+   "sources": [
+    "Ten Six. (2025). What risk management technology should you use? Retrieved October 7, 2025, from https://tensix.com/what-risk-management-technology-should-you-use/"
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "A company is involved in a lawsuit that it is unlikely to win. What should it do?",
+   "choices": {
+    "A": "Enter the discovery phase",
+    "B": "Move to appeal",
+    "C": "Settle the case",
+    "D": "Request a mistrial"
+   },
+   "answer": "C",
+   "rationale": "Settle the case. Settling a case means that the two sides end a dispute before the conclusion of a trial. Settlement is a more affordable, time-efficient alternative to going to trial. If a company is in a lawsuit that it is unlikely to win, settlement might be the best option. Moving to appeal, entering the discovery phase, or requesting a mistrial are not necessarily the best options for a company that is in a lawsuit that it is unlikely to win.",
+   "pi": {
+    "code": "BL:159",
+    "area": "BL",
+    "text": "Describe factors affecting the settlement of legal matters"
+   },
+   "sources": [
+    "Hilotin-Lee, L.T.A. (2024, May 14). What does it mean to settle a case? Retrieved October 7, 2025, from https://www.findlaw.com/litigation/legal-system/what-does-it-mean-to-settle-a-case.html"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "Which of the following is a reason for a company to locate its manufacturing operations close to its target market:",
+   "choices": {
+    "A": "Shipping costs tend to be lower if a product is manufactured closer to customers.",
+    "B": "Packaging costs are greatly reduced in areas where only one language is used.",
+    "C": "Quality standards are decreased if customers know the laborers personally.",
+    "D": "Labor costs tend to be lower in areas that have both customers and workers."
+   },
+   "answer": "A",
+   "rationale": "Shipping costs tend to be lower if a product is manufactured closer to customers. This is especially the case for heavy or large products. Even if raw materials need to be shipped to the manufacturing center from great distances, these raw materials are usually much cheaper and easier to ship than large manufactured items. Proximity to target markets also allows companies to respond more quickly to customer demands. Labor costs tend to be higher in areas where the local population can afford to purchase the products. Customers are not likely to accept poor quality from purchased products even if they know the people who work at a manufacturing plant. Packaging costs relating to which language is used are not likely to affect where manufacturing takes place.",
+   "pi": {
+    "code": "OP:480",
+    "area": "OP",
+    "text": "Discuss global supply chain issues"
+   },
+   "sources": [
+    "Arena. (2025). Should you move manufacturing closer to your customers? Retrieved October 7, 2025, from https://www.arenasolutions.com/resources/articles/should-you-move-manufacturing- closer-to-customers/"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "Which of the following is the correct hierarchical order of decomposition in a project's work breakdown structure, from the highest level of scope to the lowest level of detail:",
+   "choices": {
+    "A": "Work assignment, subtask, and task",
+    "B": "Subtask, task, and work assignment",
+    "C": "Work assignment, task, and subtask",
+    "D": "Task, subtask, and work assignment"
+   },
+   "answer": "C",
+   "rationale": "Work assignment, task, and subtask. The work breakdown structure (WBS) is a hierarchical decomposition of the overall project scope. Dividing the entire project into smaller components helps the project manager effectively schedule, assign, and monitor complex project activities. When dividing the work, the project manager first divides the entire project into work assignments. Then, each work assignment is broken down by the tasks that the assignment requires for completion. In some situations, each task has subtasks that need to be completed before moving on to the next task.",
+   "pi": {
+    "code": "PJ:006",
+    "area": "PJ",
+    "text": "Prepare work breakdown structure (WBS)"
+   },
+   "sources": [
+    "ProjectManager. (2025). Work breakdown structure (WBS) guide. Retrieved October 7, 2025, from https://www.projectmanager.com/guides/work-breakdown-structure"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "The first step in protecting a business's digital assets is taking an inventory. This includes what information is on what media, where the information is located, and",
+   "choices": {
+    "A": "how the information is accessed.",
+    "B": "costs associated with the information.",
+    "C": "the order of information importance.",
+    "D": "how the information will be used."
+   },
+   "answer": "A",
+   "rationale": "How the information is accessed. An effective digital inventory records what information is on what media, where the information is located, and how it is accessed. The order of importance, costs associated with the information, and how the information will be used are not as important while inventorying digital assets.",
+   "pi": {
+    "code": "OP:517",
+    "area": "OP",
+    "text": "Comply with strategies for protecting business' digital assets (e.g., website, social media, email, etc.)"
+   },
+   "sources": [
+    "Trounce, D. (2024, November 19). How to achieve success with small business digital asset management. Retrieved October 7, 2025, from https://www.business.com/articles/managing- business-assets/"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "Yabbie’s BBQ just hired several new staff members, so it decides to increase the number of managers working at once. This is an example of how",
+   "choices": {
+    "A": "organizing keeps a business cohesive and coordinated.",
+    "B": "the size of an organization affects organizing decisions.",
+    "C": "organizing must be done before staffing decisions are made.",
+    "D": "employees’ competence affects organizing decisions."
+   },
+   "answer": "D",
+   "rationale": "Employees' competence affects organizing decisions. Employees' abilities, strengths, and weaknesses need to be taken into account when determining departments, assigning tasks, and allocating resources. The inexperience of the new employees at Yabbie's BBQ affects the company's organizational structure. This is not an example of how the size of an organization affects organizing decisions, how organizing must be done before staffing decisions are made, or how organizing keeps a business cohesive and coordinated.",
+   "pi": {
+    "code": "SM:064",
+    "area": "SM",
+    "text": "Explain managerial considerations in organizing"
+   },
+   "sources": [
+    "LAP-SM-064—Put It All Together (Managerial Organizing)"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Sunset Airlines experienced a rare mechanical malfunction with one of its plane's engines and needs to purchase a new part. What type of purchase order would Sunset Airlines likely use?",
+   "choices": {
+    "A": "Standard purchase order",
+    "B": "Contract purchase order",
+    "C": "Blanket purchase order",
+    "D": "Planned purchase order"
+   },
+   "answer": "A",
+   "rationale": "Standard purchase order. A standard purchase order is used as the need arises, generally for infrequent or one-time purchases. Sunset Airlines is replacing a broken part to deal with a rare mechanical malfunction, rather than ordering mechanical parts on a regular basis, so it is likely to use a standard purchase order. Planned purchase orders are determined in advance and on a regular basis, rather than as needed. Blanket purchase orders involve planning several orders at once, usually for a repetitive purchase. A contract purchase order creates an agreement and terms of supply between a purchaser and a business to form an ongoing relationship. A contract purchase order is not likely to be used for an infrequent purchase, such as a new mechanical part for a rare malfunction.",
+   "pi": {
+    "code": "OP:250",
+    "area": "OP",
+    "text": "Describe types of purchase orders"
+   },
+   "sources": [
+    "Unleashed. (2019, December 16). 4 types of purchase orders every business needs to know. Retrieved October 7, 2025, from https://www.unleashedsoftware.com/blog/managing- procurement-purchase-orders"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Which of the following is an effective type of knowledge transfer in the workplace:",
+   "choices": {
+    "A": "A veteran employee mentoring a new employee",
+    "B": "A new employee learning “by doing”",
+    "C": "Maintaining an organizational flow chart",
+    "D": "Keeping veteran employees' phone numbers"
+   },
+   "answer": "A",
+   "rationale": "A veteran employee mentoring a new employee. A business benefits by having a veteran employee mentoring a new employee, because the more experienced employee can impart successful work practices to the new one. That makes training more efficient. A new employee learning “by doing” does not involve knowledge transfer. While maintaining veteran employees' phone numbers can be helpful when questions arise, keeping phone numbers is not transferring knowledge. A flow chart may be helpful for the workplace but is not necessarily a type of knowledge transfer.",
+   "pi": {
+    "code": "KM:005",
+    "area": "KM",
+    "text": "Identify techniques that can be used to capture and transfer knowledge in an organization"
+   },
+   "sources": [
+    "Bloomfire. (2023, June 6). How to make your knowledge transfer plan a success. Retrieved October 7, 2025, from https://bloomfire.com/blog/knowledge-transfer-plan/"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "Which of the following might occur during the litigation process:",
+   "choices": {
+    "A": "Jury selection",
+    "B": "Attorney recertification",
+    "C": "Arbitration",
+    "D": "Online dispute resolution"
+   },
+   "answer": "A",
+   "rationale": "Jury selection. Litigation means taking legal action, or resolving a case through the court system. Not all litigation cases require a jury, but for the ones that do, jury selection is an important part of that process. Arbitration is a form of alternative dispute resolution that attempts to settle a dispute out of the litigation system. Online dispute resolution is a low-cost option for those whose issues are not worth the cost of litigation. Attorney recertification is not a recognized term or process.",
+   "pi": {
+    "code": "BL:160",
+    "area": "BL",
+    "text": "Describe the litigation process"
+   },
+   "sources": [
+    "Brillant, D. (2024, March 22). A comprehensive guide to understanding the litigation process. Retrieved October 7, 2025, from https://brillantlaw.com/litigation-means/"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "How does an efficient supply chain impact business operations?",
+   "choices": {
+    "A": "Greater rigidity",
+    "B": "Increased duplication",
+    "C": "Reduced quality control",
+    "D": "Less waste"
+   },
+   "answer": "D",
+   "rationale": "Less waste. An efficient supply chain optimizes the process at all stages, reducing redundancy, minimizing costs, and limiting excessive or wasteful effort, time, and resources. Managing a supply chain efficiently means greater flexibility, not rigidity, as companies can use their optimized processes to adapt to different scenarios as needed. An efficient supply chain also reduces duplication and increases quality control.",
+   "pi": {
+    "code": "OP:477",
+    "area": "OP",
+    "text": "Explain the impact of supply chains on business performance"
+   },
+   "sources": [
+    "LAP-OP-477—Chain Reaction (Impact of Supply Chains on Business Performance)"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "Is it ethical for an employee to bypass internal business policies and sell expensive products to individuals or businesses without verifying their credit histories?",
+   "choices": {
+    "A": "No, the employee may be jeopardizing the business's financial well-being without first obtaining permission from management.",
+    "B": "No, most companies provide employees with a great deal of flexibility in terms of following internal business policies.",
+    "C": "Yes, various government regulations state that businesses must offer credit to all individuals and businesses.",
+    "D": "Yes, the employee is actually helping the business meet its financial goals more quickly by skipping an unnecessary step."
+   },
+   "answer": "A",
+   "rationale": "No, the employee may be jeopardizing the business's financial well-being without first obtaining permission from management. Business policies are the rules or guidelines that employees must follow. One reason that businesses develop credit policies is to protect the business from financial losses. Offering credit to a customer who does not meet the business's credit criteria may be costly to the business because the customer may not be able to make installment payments for the product. Employees who bypass these types of policies without proper authorization from management are breaking company rules, are not behaving ethically, and are, in many situations, fired for such behavior. Although some businesses have flexible policies, not all businesses do. Governments regulate credit practices, but they do not require businesses to offer credit to individuals and businesses that have poor credit scores or do not meet basic criteria.",
+   "pi": {
+    "code": "RM:041",
+    "area": "RM",
+    "text": "Explain the role of ethics in risk management"
+   },
+   "sources": [
+    "Allianz. (2024, May 6). Credit risk management: Best process and practice. Retrieved October 7, 2025, from https://www.allianz-trade.com/en_global/news-insights/business-tips-and-trade- advice/hub/credit-risk-management-best-practices.html"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "When negotiating with a vendor, it's important to __________ them.",
+   "choices": {
+    "A": "take advantage of",
+    "B": "defer to",
+    "C": "overcharge",
+    "D": "partner with"
+   },
+   "answer": "D",
+   "rationale": "Partner with. When negotiating with a vendor, it's important to partner with them so that each of you can achieve your respective goals and objectives. Successful vendor negotiation means both parties are able to benefit from the partnership and create a lasting, positive working relationship. It does not benefit you to overcharge or take advantage of your vendors, as this will create short-term relationships where each party aims to benefit only themselves. While it's important to reach agreements with your vendor, you shouldn't automatically defer to them in case they are not looking out for your best interests.",
+   "pi": {
+    "code": "OP:337",
+    "area": "OP",
+    "text": "Negotiate terms with vendors in business"
+   },
+   "sources": [
+    "Jenkins, A. (2024, November 14). How to find the right suppliers: 14 traits to look for. Retrieved October 7, 2025, from https://www.netsuite.com/portal/resource/articles/erp/find-right- supplier.shtml"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "Which of the following is a common reason why companies implement business process change:",
+   "choices": {
+    "A": "To reduce costs",
+    "B": "To gain publicity",
+    "C": "To decrease profitability",
+    "D": "To attract new talent"
+   },
+   "answer": "A",
+   "rationale": "To reduce costs. One common reason for implementing business process change is to reduce overall costs related to a certain process. Many companies also implement process change to improve performance and increase profitability, resulting in a competitive advantage over other companies. Gaining publicity and attracting new talent are not generally reasons for implementing business process change.",
+   "pi": {
+    "code": "OP:476",
+    "area": "OP",
+    "text": "Explain the causes of business process changes"
+   },
+   "sources": [
+    "The Hackett Group. (2025). Enabling business process change. Retrieved October 7, 2025, from https://www.thehackettgroup.com/business-process-change-hackett"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "Which of the following is a way in which technology facilitates knowledge management:",
+   "choices": {
+    "A": "It complicates the storage of knowledge.",
+    "B": "It ensures knowledge is retained.",
+    "C": "It makes knowledge harder to access.",
+    "D": "It makes knowledge easier to record."
+   },
+   "answer": "D",
+   "rationale": "It makes knowledge easier to record. Knowledge management is the process of creating, identifying, collecting, organizing, sharing, and using knowledge and knowledge sources for the benefit of the organization or business. Technology facilitates knowledge management in organizations because it makes knowledge easier to record, access, and store. While knowledge management can go a long way toward helping professionals retain knowledge, it does not necessarily ensure that knowledge will be retained.",
+   "pi": {
+    "code": "KM:003",
+    "area": "KM",
+    "text": "Explain the use of technology in knowledge management"
+   },
+   "sources": [
+    "IBM. (2025, July 22). What is knowledge management? Retrieved October 7, 2025, from https://www.ibm.com/topics/knowledge-management&nbsp;"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "A large company recently made many changes to the product description data in its database. What is the best practice for monitoring the changes and controlling database management costs?",
+   "choices": {
+    "A": "Use change-value selection to monitor the changes.",
+    "B": "Use change data capture to identify the insert, update, and delete operations made by users.",
+    "C": "Use table differencing to compare the source database to the staging database.",
+    "D": "Redesign the database to accommodate a new field for documenting product description changes."
+   },
+   "answer": "B",
+   "rationale": "Use change data capture to identify the insert, update, and delete operations made by users. When changes are made to a database, there are several ways to extract and transport relational data for analysis. One of the most efficient ways is to use a Change Data Capture that identifies and captures only the data that have changed—data resulting from INSERT, UPDATE, and DELETE operations made by users. Since it does not require the source database to be compared to the staging database, it is less costly and less time-consuming. It can also be easier to interpret since only the change data are captured. Change-value selections require expensive queries against the source table in the source database. Change-value selection queries also often force the user to add indexes that serve no other purpose. Table differencing requires the new version of the entire table (not just the change data) to be transported to the staging database, which can greatly increase data transport costs. Redesigning a database to accommodate a new field is an ill-advised practice if the change does not occur frequently and can be captured in less costly ways.",
+   "pi": {
+    "code": "NF:264",
+    "area": "NF",
+    "text": "Adhere to data change best practices"
+   },
+   "sources": [
+    "Qlik. (1993-2025). Change data capture. Retrieved October 7, 2025, from https://www.qlik.com/us/change-data-capture/cdc-change-data-capture"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Lizzie recently ordered a new aquarium filter for her tropical fish tank. When she ordered the filter, the company told her that she could expect her item in 7-10 business days. After 10 days had passed, Lizzie called the company to inquire about her shipment. The company told her it had no control over the delay and was still waiting to receive the item from its supplier. Lizzie was disappointed and vowed never to buy anything from the company again. In this situation, poor supply chain management",
+   "choices": {
+    "A": "led to greater business sustainability.",
+    "B": "directly prevented business success.",
+    "C": "resulted in higher sales.",
+    "D": "was unrelated to customer satisfaction."
+   },
+   "answer": "B",
+   "rationale": "Directly prevented business success. Supply chain management directly impacts a business's success. This means that poor supply chain management negatively influences the companies within the supply chain. One way that poor supply chain management can negatively impact businesses is through product fulfillment. If customers do not receive their orders by the date promised, they will likely be angry and may even stop buying from the company, as in this example. Supply chain management is, therefore, directly related to customer satisfaction. Good supply chain management, not poor supply chain management, generally results in higher sales and greater business sustainability.",
+   "pi": {
+    "code": "OP:477",
+    "area": "OP",
+    "text": "Explain the impact of supply chains on business performance"
+   },
+   "sources": [
+    "O'Byrne, R. (2024, November 4). Why the supply chain matters to business success. Retrieved October 7, 2025, from https://www.logisticsbureau.com/why-the-supply-chain-matters-to-business- success/"
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "Which of the following is an operations management career:",
+   "choices": {
+    "A": "Benefits administrator",
+    "B": "Administrative assistant",
+    "C": "Store manager",
+    "D": "Sustainability specialist"
+   },
+   "answer": "D",
+   "rationale": "Sustainability specialist. Operations management careers focus on planning, organizing, coordinating, and controlling the resources needed to produce and provide a business's goods or services. A sustainability specialist is an example of an operations management career. Sustainability specialists are often responsible for developing and implementing programs and processes to reduce a company's impact on the environment. A store manager is a general management position. An administrative assistant is an office management position. A benefits administrator works in human resources management.",
+   "pi": {
+    "code": "PD:297",
+    "area": "PD",
+    "text": "Discuss employment opportunities in business management and administration"
+   },
+   "sources": [
+    "LAP-PD-297—Career Opportunities in Business Management and Administration"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "When companies work with their vendors to develop mutually beneficial business arrangements, they are more likely to",
+   "choices": {
+    "A": "experience horizontal conflict.",
+    "B": "double their profit margins.",
+    "C": "experience vertical conflict.",
+    "D": "maintain long-term relationships."
+   },
+   "answer": "D",
+   "rationale": "Maintain long-term relationships. To establish favorable relationships with vendors, both the company and its vendors must receive something they want. Companies must be willing to work with vendors to achieve mutual goals. To achieve their mutual goals, the company and its vendors should be willing to share relevant information, negotiate fairly and compromise, and be trustworthy and reliable. By taking these actions, the company and its vendors are less likely to experience serious conflicts. A good working relationship can facilitate profitability for both the company and the vendor, but does not always double a company's profit margin.",
+   "pi": {
+    "code": "OP:241",
+    "area": "OP",
+    "text": "Maintain vendor/supplier relationships"
+   },
+   "sources": [
+    "Heaslip, E. (2025). 5 tips for building strong vendor relationships. Retrieved October 8, 2025, from https://www.uschamber.com/co/start/strategy/how-to-build-strong-vendor-relationships"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "Knowledge management is important for business success, but it is often limited by __________ team members.",
+   "choices": {
+    "A": "unmotivated",
+    "B": "specialist",
+    "C": "collaborative",
+    "D": "gossipy"
+   },
+   "answer": "A",
+   "rationale": "Unmotivated. A common challenge with knowledge management is motivating people to share information and apply that shared knowledge consistently. Knowledge leaders need to foster communities of collaboration and cultures of growth to develop effective knowledge management systems. Collaborative team members will be more inclined to share knowledge. Team members with specialized knowledge are assets to a knowledge community. Gossipy team members might be unprofessional, but they aren't as directly challenging to knowledge management success as those who are unmotivated and unwilling to participate.",
+   "pi": {
+    "code": "KM:018",
+    "area": "KM",
+    "text": "Apply knowledge management processes"
+   },
+   "sources": [
+    "Casey, M. (2018, June 21). 11 knowledge management challenges managers face. Retrieved October 8, 2025, from https://dzone.com/articles/11-knowledge-management-challenges- managers-face"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "Every __________ is the result of a process.",
+   "choices": {
+    "A": "outcome",
+    "B": "activity",
+    "C": "input",
+    "D": "project"
+   },
+   "answer": "A",
+   "rationale": "Outcome. Process thinking is a philosophy that emphasizes a documented, standardized set of steps to accomplish an outcome. Every outcome is the result of a process. Activities are breakdowns of processes. Inputs go into a process, rather than being the result of a process. A project can be made up of many processes, but every project is not necessarily the result of a process.",
+   "pi": {
+    "code": "OP:474",
+    "area": "OP",
+    "text": "Discuss business process thinking and its impact"
+   },
+   "sources": [
+    "Kothari, A. (2025, May 25). Importance of process thinking in business management. Retrieved October 8, 2025, from https://tallyfy.com/process-thinking/"
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "Before managing change, a company must",
+   "choices": {
+    "A": "sustain outcomes.",
+    "B": "review performance.",
+    "C": "transfer ownership.",
+    "D": "define its approach."
+   },
+   "answer": "D",
+   "rationale": "Define its approach. The initial phase of change management—before managing the change itself—involves creating a plan of action, including defining key concepts such as success, impact, and approach. Transferring ownership, reviewing performance, and sustaining outcomes are all performed in the last phase of change management.",
+   "pi": {
+    "code": "SM:095",
+    "area": "SM",
+    "text": "Explain the nature of change management"
+   },
+   "sources": [
+    "Prosci. (2025, August 20) Change management process. Retrieved October 8, 2025, from https://www.prosci.com/blog/change-management-process"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "What is an advantage of managerial planning?",
+   "choices": {
+    "A": "Decreases the need to delegate work",
+    "B": "Lessens the need to monitor employees",
+    "C": "Eliminates errors",
+    "D": "Reduces uncertainty"
+   },
+   "answer": "D",
+   "rationale": "Reduces uncertainty. Planning is the management function of deciding what needs done and how it will be accomplished. Planning is a futuristic process, which means that managers are forced to think ahead about needed resources, risks, and desired outcomes. Thinking ahead or planning reduces uncertainty because managers are evaluating various scenarios to determine the best way to achieve goals. Planning may reduce errors but does not eliminate them. Delegating work is an organizing activity, which involves assigning authority or responsibility for something to another person. Planning does not lessen the need to monitor employees, which is a controlling activity.",
+   "pi": {
+    "code": "SM:063",
+    "area": "SM",
+    "text": "Discuss the nature of managerial planning"
+   },
+   "sources": [
+    "Indeed. (2025, June 9). What is planning in management and why is it important? Retrieved October 8, 2025, from https://ca.indeed.com/career-advice/career-development/planning-in- management"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "Which of the following statements is true about the Six Sigma quality management framework:",
+   "choices": {
+    "A": "It emphasizes lowering costs more than improving quality.",
+    "B": "It can be effective without establishing incremental benchmarks.",
+    "C": "It focuses on increasing employee job satisfaction.",
+    "D": "It involves change throughout the entire organization."
+   },
+   "answer": "D",
+   "rationale": "It involves change throughout the entire organization. Six Sigma is an internationally recognized quality management framework that was developed by Motorola. Six Sigma focuses on continuously improving quality throughout an organization while lowering its costs at the same time. An important aspect of using the Six Sigma framework is continuously setting incremental goals and measuring their success against the established benchmarks. To implement and execute Six Sigma successfully, improvement efforts should involve input and action from employees at all levels of the organization. When all employees are involved in the process, they often feel as if they have control over their work, which can increase personal job-satisfaction levels.",
+   "pi": {
+    "code": "QM:002",
+    "area": "QM",
+    "text": "Describe the nature of quality management frameworks (e.g., Six Sigma, ITIL, CMMI)"
+   },
+   "sources": [
+    "Hayes, A. (2025, October 2). What is Six Sigma? Concept, steps, examples, and certification. Retrieved October 8, 2025, from https://www.investopedia.com/terms/s/six-sigma.asp"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Which of the following best describes the relationship among different factors that a project manager has to consider and balance:",
+   "choices": {
+    "A": "Certain factors are always more important than others.",
+    "B": "When one factor changes, others are likely to be affected.",
+    "C": "Factors are usually isolated and managed separately.",
+    "D": "Changing one factor reduces the risk associated with other factors."
+   },
+   "answer": "B",
+   "rationale": "When one factor changes, others are likely to be affected. The various aspects of managing a project are interrelated and cannot be altered without affecting one another. It is impossible to keep factors separate from one another. Certain factors are not always more important than others; rather, the importance of each factor depends on the particular project. Changing one of the factors can create risks rather than reducing them.",
+   "pi": {
+    "code": "PJ:009",
+    "area": "PJ",
+    "text": "Execute and control projects"
+   },
+   "sources": [
+    "Rittenberg, J. (2024, May 29). What is a project manager and what do they do? Retrieved October 8, 2025, from https://www.forbes.com/advisor/business/software/what-is-a-project-manager"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "A complicated, labor-intensive manufacturing process is limited by the number of hours that an employee can work without becoming fatigued. This is an example of how __________ factors influence process design.",
+   "choices": {
+    "A": "regulatory",
+    "B": "technology",
+    "C": "environmental",
+    "D": "human"
+   },
+   "answer": "D",
+   "rationale": "Human. People have a big impact on business processes. Stress, fatigue, and morale all influence how successful a process will be. When designing a business process, companies should consider how human factors will affect the process. Technology, regulations, and the environment surrounding the company or employee also impact business processes; however, this example best demonstrates how human factors impact process design.",
+   "pi": {
+    "code": "OP:475",
+    "area": "OP",
+    "text": "Describe the factors that influence business process design"
+   },
+   "sources": [
+    "Raia, M. (2024, November 6). A guide to business process design examples. Retrieved October 8, 2025, from https://www.nutrient.io/blog/how-to-design-a-process/"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "How can managers coordinate employees’ activities?",
+   "choices": {
+    "A": "Evaluate their results.",
+    "B": "Give them the equipment they need.",
+    "C": "Tell them what to do.",
+    "D": "Share organizational charts with them."
+   },
+   "answer": "D",
+   "rationale": "Share organizational charts with them. Managers need to integrate the work of employees and teams together to achieve organizational goals. The manager is in charge of facilitating this coordination by clearly communicating with employees, making connections among departments, and demonstrating the relationships among work tasks. One way to do this is to share organizational charts with employees so they have an understanding of where they fall in the larger scheme of the company. Telling employees what to do, giving them the equipment they need, and evaluating their results are not related to coordinating their activities.",
+   "pi": {
+    "code": "SM:064",
+    "area": "SM",
+    "text": "Explain managerial considerations in organizing"
+   },
+   "sources": [
+    "LAP-SM-064—Put It All Together (Managerial Organizing)"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "When Raegan used a copyrighted image in her company's logo, she didn't realize she was doing anything wrong. According to the law, Raegan isn't allowed to claim a copyrighted image as her own by using it in her company's logo. That's because the copyrighted image is someone else's",
+   "choices": {
+    "A": "trade secret.",
+    "B": "intellectual property.",
+    "C": "tangible asset.",
+    "D": "industrial property."
+   },
+   "answer": "B",
+   "rationale": "Intellectual property. Intellectual property refers to intangible business assets that result from thinking processes. Copyrights are a major type of intellectual property that is protected under the law, meaning that nobody can use the copyrighted work without the explicit permission of the owner. A copyright is not a tangible asset, a trade secret, or industrial property.",
+   "pi": {
+    "code": "KM:004",
+    "area": "KM",
+    "text": "Explain legal considerations for knowledge management"
+   },
+   "sources": [
+    "World Intellectual Property Organization. (n.d.). What is intellectual property? Retrieved October 8, 2025, from https://www.wipo.int/en/web/about-ip"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "During the closing phase of a project, Melissa sends an email to her project-team members asking them to describe the problems and successes that they encountered during the course of the project. Then, Melissa synthesizes the feedback and develops a document for other managers to refer to in the future, when they work on similar projects. What component of the project closure phase is Melissa focusing on?",
+   "choices": {
+    "A": "Lessons learned",
+    "B": "Closeout report",
+    "C": "Project deliverables",
+    "D": "Resource reassignment"
+   },
+   "answer": "A",
+   "rationale": "Lessons learned. The lessons-learned document summarizes the project's successes and failures and includes suggestions for improvement for similar future projects to which other managers can refer. Melissa is not focusing on the closeout report, resource reassignment, or project deliverables.",
+   "pi": {
+    "code": "PJ:008",
+    "area": "PJ",
+    "text": "Close project"
+   },
+   "sources": [
+    "Martins, J. (2025, February 9). How to capture lessons learned in project management. Retrieved October 9, 2025, from https://asana.com/resources/lessons-learned"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "Riya is working with her team to develop the company’s annual report. The report itself was designed on time, but delays in the approval process caused the project to fall behind schedule. To make sure the annual report is ready for the company’s annual conference next week, Riya pays a rush fee to the printer—essentially, increasing her project budget to meet a deadline. What is this an example of?",
+   "choices": {
+    "A": "Delegating responsibilities",
+    "B": "Demonstrating honesty",
+    "C": "Crashing a project",
+    "D": "Prioritizing cost-effectiveness"
+   },
+   "answer": "C",
+   "rationale": "Crashing a project. Crashing a project means increasing a project’s resources to speed up its timeline. In this example, Riya spent more money on a rush printing job so the annual report would be ready for the annual conference on time. This is not an example of delegating responsibilities, demonstrating honesty, or prioritizing cost-effectiveness.",
+   "pi": {
+    "code": "PJ:010",
+    "area": "PJ",
+    "text": "Manage project schedule"
+   },
+   "sources": [
+    "Simmons, M. (2025, March 24). Project crashing in project management: Definition & best practices. Retrieved October 9, 2025, from https://www.projectmanager.com/blog/project-crashing- definition"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "Which of the following is an activity that is conducted during the closing phase of a project:",
+   "choices": {
+    "A": "Determining deliverables",
+    "B": "Identifying stakeholders",
+    "C": "Obtaining resources",
+    "D": "Archiving documents"
+   },
+   "answer": "D",
+   "rationale": "Archiving documents. When closing a project, important documents should be filed and stored for future reference. Determining deliverables and identifying stakeholders are activities performed during the definition phase of the project. Resources are obtained before executing the project.",
+   "pi": {
+    "code": "PJ:008",
+    "area": "PJ",
+    "text": "Close project"
+   },
+   "sources": [
+    "Malsam, W. (2024, September 26). 7 steps to project closure (Checklist included). Retrieved October 9, 2025, from https://www.projectmanager.com/blog/project-closure"
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "Experts typically identify five elements of traditional supply chain management. Which of the following is the correct order of those five components:",
+   "choices": {
+    "A": "Sourcing, planning, manufacturing, delivery and logistics, returning",
+    "B": "Planning, sourcing, manufacturing, delivery and logistics, returning",
+    "C": "Planning, manufacturing, sourcing, delivery and logistics, returning",
+    "D": "Manufacturing, planning, delivery and logistics, sourcing, returning"
+   },
+   "answer": "B",
+   "rationale": "Planning, sourcing, manufacturing, delivery and logistics, returning. Supply chain management (SCM) is the career area in which employees supervise the flow of goods and services as well as all processes that transform raw materials into final products, and getting those products into the marketplace. The planning element of SCM involves creating a strategy that meets customer demand, industry standards, and company goals. The sourcing element includes choosing suppliers for goods and services, ordering and receiving raw materials, and managing inventory. The manufacturing element is focused on the development of products, productivity, and efficiency. The delivery and logistics element deals with coordinating customer orders, deliveries, invoicing customers, and receiving payments, among other tasks. The returning element deals with the return of defective or unwanted products.",
+   "pi": {
+    "code": "OP:303",
+    "area": "OP",
+    "text": "Discuss the nature of supply chain management"
+   },
+   "sources": [
+    "Fernando, J. (2025, August 16). Understanding supply chain management (SCM) and its importance. Retrieved October 9, 2025, from https://www.investopedia.com/terms/s/scm.asp"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "Motivation can best be thought of as",
+   "choices": {
+    "A": "the example managers set for employees.",
+    "B": "the reason you do the things you do.",
+    "C": "communication between employees.",
+    "D": "developing a team spirit."
+   },
+   "answer": "B",
+   "rationale": "The reason you do the things you do. Motivation is the process of getting employees to strive to achieve management's objectives because they want to achieve them. Your motivation is the reason you do the things you do, in your personal life and in the workplace. Motivation is not necessarily developing a team spirit, communication between employees, or the example managers set for employees.",
+   "pi": {
+    "code": "SM:066",
+    "area": "SM",
+    "text": "Discuss managerial considerations in directing"
+   },
+   "sources": [
+    "LAP-SM-066—Take Action (Managerial Directing)"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "A ceramics artisan creates a variety of decorative vases, plates, and bowls to accommodate specific requests. In this situation, product quality is affected by",
+   "choices": {
+    "A": "safety.",
+    "B": "mass production.",
+    "C": "customization.",
+    "D": "durability."
+   },
+   "answer": "C",
+   "rationale": "Customization. Product quality is affected by many factors. Customization involves making a product to meet a customer's specific needs and wants. Because each item is unique, the perception of quality differs. In the example, a customer may request that the artisan make a plate in a specific size using specific colors. Mass production is the rapid production of large quantities of goods. The example does not provide enough information to determine if the artisan has the production equipment to mass produce customized ceramic items or if the items are durable and safe.",
+   "pi": {
+    "code": "QM:001",
+    "area": "QM",
+    "text": "Explain the nature of quality management"
+   },
+   "sources": [
+    "LAP-QM-001—Keep It Quality (Nature of Quality Management)"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "Liam wrote and submitted a report to management describing relationships between actions and the probable results of those actions. What type of research report has Liam written?",
+   "choices": {
+    "A": "Cause and effect",
+    "B": "Interpretive",
+    "C": "Jury of executive opinion",
+    "D": "Argumentative"
+   },
+   "answer": "A",
+   "rationale": "Cause and effect. Cause-and-effect reports provide information about a variety of scenarios under different circumstances—if action A and B happens, then the probable result will be X. By developing a cause-and-effect report, a business can analyze different situations and probable outcomes. The business can consider the pros and cons of each scenario to determine which action will be best for the business. An interpretive report provides the writer's perception of a specific topic. Individuals working in the humanities and social science fields often develop interpretive reports to clarify or interpret ancient texts and complex cognitive concepts. Jury of executive opinion is a qualitative forecasting method that gathers opinions from company executives. An argumentative report provides facts and data about two sides of a controversial issue.",
+   "pi": {
+    "code": "CO:186",
+    "area": "CO",
+    "text": "Write research reports"
+   },
+   "sources": [
+    "Kramer, L. (2023, April 25). A guide to writing a cause and effect essay. Retrieved October 9, 2025, from https://www.grammarly.com/blog/academic-writing/cause-and-effect-essay/"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "Wendy, a project manager, needs to determine when and how her team members will be acquired, as well as how long they will be needed. Wendy should consult the",
+   "choices": {
+    "A": "roles and responsibilities document.",
+    "B": "multi-criteria decision analysis.",
+    "C": "project organization charts.",
+    "D": "staffing management plan."
+   },
+   "answer": "D",
+   "rationale": "Staffing management plan. The staffing management plan is a part of the human resource management plan that includes information about how human resource needs will be met. This includes when and how team members will be acquired and how long they will be assigned to work on the project. Project organization charts are also a part of the human resource management plan, but they represent the project team members and their reporting relationships, rather than the ways in which the team will be assembled. The roles and responsibilities section of the human resource management plan details the roles, authority, responsibility, and competency needed for a project. It does not include staffing details. Finally, a multi-criteria decision analysis is a tool used to make selections for a project team, rather than a plan for how to assemble the team.",
+   "pi": {
+    "code": "PJ:007",
+    "area": "PJ",
+    "text": "Manage project team"
+   },
+   "sources": [
+    "Angeline, M. (2023, April 17). Creating a staffing management plan in project management. Retrieved October 9, 2025, from https://www.runn.io/blog/staffing-management-plan"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "Change management occurs in a cycle because",
+   "choices": {
+    "A": "change is difficult to implement.",
+    "B": "organizations push for unnecessary change.",
+    "C": "organizations always need to change.",
+    "D": "change is harmful for most companies."
+   },
+   "answer": "C",
+   "rationale": "Organizations always need to change. Change management occurs in a cycle because change is a constant need for organizations. It is not unnecessary or harmful. Change management may be difficult to implement sometimes, but this does not explain why it occurs in a cycle.",
+   "pi": {
+    "code": "SM:096",
+    "area": "SM",
+    "text": "Explain the change-management lifecycle"
+   },
+   "sources": [
+    "Enaohwo, O.M. (2025, February 27). Change management process: Benefits, types, and steps. Retrieved October 9, 2025, from https://www.sweetprocess.com/change-management- process/"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "The codification process helps transform __________ knowledge into __________ knowledge.",
+   "choices": {
+    "A": "explicit; internal",
+    "B": "tacit; explicit",
+    "C": "tacit; implicit",
+    "D": "internal; tacit"
+   },
+   "answer": "B",
+   "rationale": "Tacit; explicit. The knowledge codification process helps transform tacit (or implicit) knowledge into explicit (or formalized) knowledge. Tacit knowledge is gained through personal experience. The codification process transforms tacit knowledge into accessible and shareable explicit knowledge. Internal knowledge is not a widely recognized term.",
+   "pi": {
+    "code": "KM:005",
+    "area": "KM",
+    "text": "Identify techniques that can be used to capture and transfer knowledge in an organization"
+   },
+   "sources": [
+    "LinkedIn. (2025). What are the best practices and principles for knowledge codification and categorization? Retrieved October 9, 2025, from https://www.linkedin.com/advice/0/what-best- practices-principles-knowledge-codification"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "What is required of businesses to maintain positive, long-term relationships with their suppliers?",
+   "choices": {
+    "A": "Flexible lead times",
+    "B": "Autocratic management",
+    "C": "Ongoing communication",
+    "D": "Rigid policies"
+   },
+   "answer": "C",
+   "rationale": "Ongoing communication. Ongoing communication is necessary to build trust, respect, and a mutually beneficial partnership which, in turn, helps build a long-term business relationship. The amount of lead time depends on the nature of the product and cannot always be flexible. Policies that are too rigid may have negative effects on the relationship rather than positive effects. Autocratic management involves a dictatorial leadership style in which the leader determines all policies, maintains close control, and lets employees know only what they need to know to do the job.",
+   "pi": {
+    "code": "OP:241",
+    "area": "OP",
+    "text": "Maintain vendor/supplier relationships"
+   },
+   "sources": [
+    "Gutierrez, A., Kothari, A., Mazuera C., & Schonherr, T. (2020, July 7). Taking supplier collaboration to the next level. Retrieved October 9, 2025, from https://www.mckinsey.com/business-functions/operations/our-insights/taking-supplier- collaboration-to-the-next-level"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "Which of the following is a potential benefit of implementing continuous quality improvement processes:",
+   "choices": {
+    "A": "Higher costs",
+    "B": "Decreased demand",
+    "C": "Lower productivity",
+    "D": "Increased revenue"
+   },
+   "answer": "D",
+   "rationale": "Increased revenue. Continuous improvement is an ongoing process that looks for ways to increase the levels of excellence in relation to a process, good, or service. Potential benefits of improved processes often increase productivity, which lowers costs and increases revenue. When quality improves, customer satisfaction levels often increase, which often results in a higher demand for the business's goods and services.",
+   "pi": {
+    "code": "QM:003",
+    "area": "QM",
+    "text": "Discuss the need for continuous improvement of the quality process"
+   },
+   "sources": [
+    "Weedmark, D. (2019, September 4). Benefits of continuous quality improvement (CQI). Retrieved October 9, 2025, from https://bizfluent.com/facts-5317408-benefits-continuous-quality- improvement-cqi.html"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "If a business wants to identify its strengths and weaknesses, which business analysis technique should it employ?",
+   "choices": {
+    "A": "MoSCoW",
+    "B": "SWOT",
+    "C": "MOST",
+    "D": "PESTLE"
+   },
+   "answer": "B",
+   "rationale": "SWOT. SWOT (Strengths, Weaknesses, Opportunities, and Threats) is a business analysis technique that investigates a business's strengths, weaknesses, opportunities, and threats in an organized fashion. This technique can help in determining the proper allocation of resources. MOST (Mission, Objectives, Strategies, Tactics) allows business analysts to conduct an in-depth internal analysis of a business to analyze its goals and how it aims to achieve them. PESTLE (Political, Economic, Sociological, Technological, Legal, and Environmental) helps business analysts evaluate several external factors that may impact a company and determine how to address them. MoSCoW (Must or Should, Could or Would) is a process that allows for prioritization of requirements by presenting a framework where all individual requirements can be elevated relative to the others.",
+   "pi": {
+    "code": "OP:327",
+    "area": "OP",
+    "text": "Discuss the nature of business analysis"
+   },
+   "sources": [
+    "Kenton, W. (2025, August 27). SWOT: What is it, how it works, and how to perform an analysis. Retrieved October 9, 2025, from https://www.investopedia.com/terms/s/swot.asp"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "A business risks losing its good reputation if it",
+   "choices": {
+    "A": "encourages employees to report questionable behavior.",
+    "B": "provides accurate information to stockholders.",
+    "C": "uses questionable tactics to achieve profitability.",
+    "D": "requires new suppliers to provide credit information."
+   },
+   "answer": "C",
+   "rationale": "Uses questionable tactics to achieve profitability. A business that continuously pushes the limit by using questionable tactics to earn or show profits may get a poor reputation. Customers may become distrustful of the business and decide to purchase elsewhere. Providing accurate information to stockholders, encouraging employees to report questionable or potentially unethical behavior, and requiring new suppliers to provide credit information are ethical actions and are less likely to damage a business's reputation than the use of questionable tactics.",
+   "pi": {
+    "code": "RM:041",
+    "area": "RM",
+    "text": "Explain the role of ethics in risk management"
+   },
+   "sources": [
+    "Zeiger, S. (2019, March 12). Effects of a lack of ethics on a business environment. Retrieved October 9, 2025, from https://smallbusiness.chron.com/effects-lack-ethics-business-environment- 23332.html"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "If an accounting firm deliberately conceals information about a client's financial status, the government may charge the business with",
+   "choices": {
+    "A": "substantiation.",
+    "B": "expropriation.",
+    "C": "breach of contract.",
+    "D": "obstruction of justice."
+   },
+   "answer": "D",
+   "rationale": "Obstruction of justice. Obstruction of justice is a legal penalty that applies to individuals or businesses that hide important information from law enforcement agencies, such as an accounting firm concealing a client's questionable financial data. If evidence indicates that unethical or illegal business practices have obstructed a criminal investigation, the business could be fined, and the employees concealing the information could face imprisonment. A public scandal could severely tarnish a business's reputation, as in the case of the Arthur Andersen accounting firm and its affiliation with Enron. Expropriation is the act of the government taking over private property. Breach of contract involves breaking the terms of a legal agreement. Substantiate means to provide proof or evidence of something.",
+   "pi": {
+    "code": "RM:043",
+    "area": "RM",
+    "text": "Discuss legal considerations affecting risk management"
+   },
+   "sources": [
+    "Mascolo, J. (2023, October 24). Obstruction of justice. Retrieved October 9, 2025, from https://www.findlaw.com/criminal/criminal-charges/obstruction-of-justice.html"
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "Which of the following statements about the impact of law on business is accurate:",
+   "choices": {
+    "A": "Businesses are not governed by criminal law, because it only applies to individuals.",
+    "B": "Businesses should focus on ethical rather than legal issues required by national law.",
+    "C": "Businesses are governed by law at the local, national, and international levels.",
+    "D": "Businesses should focus on corporate laws enacted and enforced by their local government."
+   },
+   "answer": "C",
+   "rationale": "Businesses are governed by law at the local, national, and international levels. Businesses have to be aware of many laws that affect the individuals they conduct business with, as well as the communities they conduct business in. Businesses do have to concern themselves with criminal law; they can be held accountable for criminal acts committed by employees while conducting business. Corporate laws are just one type of law that businesses need to be concerned with; there are many others. Companies should concern themselves with ethical behavior as well as legal issues.",
+   "pi": {
+    "code": "BL:161",
+    "area": "BL",
+    "text": "Discuss the arbitration/mediation process"
+   },
+   "sources": [
+    "Upcounsel. (2025, September 30). Understanding business laws and their impact on companies. Retrieved October 9, 2025, from https://www.upcounsel.com/business-laws-and-legislations"
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "Which of the following continuous improvement methods is known for using highly structured statistical analysis tools to eliminate defects and improve both predictability and efficiency in business processes:",
+   "choices": {
+    "A": "Kaizen",
+    "B": "Lean",
+    "C": "Six Sigma",
+    "D": "Total Quality Management"
+   },
+   "answer": "C",
+   "rationale": "Six Sigma. Six Sigma is a continuous improvement method known for using highly structured statistical analysis tools to eliminate defects and improve both predictability and efficiency in business processes. Kaizen is a Japanese philosophy that means “change for the better.” It emphasizes working together as a team to improve all aspects of business. Lean focuses mainly on eliminating waste in business processes to improve overall efficiency. In Total Quality Management, customer satisfaction is the ultimate measure of quality.",
+   "pi": {
+    "code": "QM:003",
+    "area": "QM",
+    "text": "Discuss the need for continuous improvement of the quality process"
+   },
+   "sources": [
+    "Cousins, M. (2023, January 30). Six Sigma, Lean or Kaizen business improvement methodology? Retrieved October 9, 2025, from https://blog.triaster.co.uk/blog/lean-six-sigma- continuous-improvement"
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "Ian is starting a project and makes sure to set an easily trackable goal so he knows when he has been successful. Ian is setting a __________ goal.",
+   "choices": {
+    "A": "time-bound",
+    "B": "relevant",
+    "C": "specific",
+    "D": "measurable"
+   },
+   "answer": "D",
+   "rationale": "Measurable. A measurable goal is trackable and indicates if and when you've been successful. Specific goals name what you are trying to achieve. Relevant goals align with an overarching strategy. Time-bound goals give you a deadline to keep you on track. Goals should be specific, relevant, and time-bound, but those qualities are not demonstrated in this example.",
+   "pi": {
+    "code": "PJ:005",
+    "area": "PJ",
+    "text": "Initiate project"
+   },
+   "sources": [
+    "Landau, P. (2023, August 25). How to write SMART goals: SMART goal examples. Retrieved October 9, 2025, from https://www.projectmanager.com/blog/how-to-create-smart-goals"
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "When the TCC Corporation constructed a large warehouse on its property, it had to ensure the warehouse met certain structural standards. In this situation, the corporation had to ensure the warehouse was in compliance with",
+   "choices": {
+    "A": "health ordinances.",
+    "B": "environmental regulations.",
+    "C": "building codes.",
+    "D": "residential zoning laws."
+   },
+   "answer": "C",
+   "rationale": "Building codes. Established by the government, building codes are the minimum acceptable standards of safety for the construction of buildings, homes, bridges, etc. Businesses often expand by constructing new facilities (e.g., warehouses) and need to work with architects, construction companies, and government agencies to ensure that the facilities meet the necessary structural standards. Health ordinances or codes are laws pertaining to issues that affect public health such as food service, sanitation, and communicable diseases. Zoning laws are laws that regulate the use of property such as commercial or residential use. Environmental regulations are statutes that protect the natural environment from air and water pollution, waste disposal, etc.",
+   "pi": {
+    "code": "OP:339",
+    "area": "OP",
+    "text": "Discuss legal considerations in operations"
+   },
+   "sources": [
+    "Crystal, G. (2024, May 16). What are building codes? Retrieved October 9, 2025, from https://www.homequestionsanswered.com/what-are-building-codes.htm"
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "Controls that monitor performance after it has already occurred are called __________ controls.",
+   "choices": {
+    "A": "concurrent",
+    "B": "feedforward",
+    "C": "simultaneous",
+    "D": "feedback"
+   },
+   "answer": "D",
+   "rationale": "Feedback. Feedback controls are those that monitor and control performance after it has already occurred. Let’s say a company wants to know whether a promotional campaign was worthwhile. Managers can examine sales data to see whether sales increased from the promotion, allowing them to measure the overall success of the campaign after it is over. Concurrent controls are those that monitor and control performance while it is occurring. Feedforward controls are those that attempt to monitor and control performance before it occurs. There is no such thing as simultaneous control.",
+   "pi": {
+    "code": "SM:004",
+    "area": "SM",
+    "text": "Describe the nature of managerial control (control process, types of control, what is controlled)"
+   },
+   "sources": [
+    "LAP-SM-004—Measure Up! (Managerial Control)"
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "Which of the following is a major consideration when selecting project-management software:",
+   "choices": {
+    "A": "Vendor technical support",
+    "B": "Budgeting method",
+    "C": "Team members' preferences",
+    "D": "Legal business structure"
+   },
+   "answer": "A",
+   "rationale": "Vendor technical support. Comprehensive project-management software can help the project manager allocate resources—human, financial, material, capital—in the most efficient ways. When selecting software for complex, large-scale projects, it is important to consider the type of service support that the software distributor is willing to provide. If problems occur, project managers and team members may need to contact a technical support person to answer questions or to help solve technical problems. Team members who have experience with different types of project-management software may offer opinions, but the type of project, available resources, and constraints are likely to have a greater impact on the project manager's selection decision. Legal business structure and budgeting methods are not major considerations when selecting project-management software.",
+   "pi": {
+    "code": "NF:130",
+    "area": "NF",
+    "text": "Utilize project-management software"
+   },
+   "sources": [
+    "Thai, J. (2025, May 10). How to choose the best project management software. Retrieved October 9, 2025, from https://asana.com/resources/project-management-software-buyers-guide"
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "Which of the following is a goal of a supply chain network design:",
+   "choices": {
+    "A": "To identify opportunities for spending",
+    "B": "To increase the length of deliveries",
+    "C": "To optimize inventory and working capital",
+    "D": "To increase potential risks"
+   },
+   "answer": "C",
+   "rationale": "To optimize inventory and working capital. Supply chain network design is a model that outlines the overall framework of a supply chain to assess the costs and time required to bring goods to the market. It helps businesses spot inefficiencies and potential risks throughout the supply chain. The main goal of supply chain design is to optimize inventory, working capital, and logistics costs. Supply chain design also identifies opportunities for cost savings (not spending) and reduces (not increases) potential risks. It also ensures that products and services are delivered on time and in a cost-effective manner.",
+   "pi": {
+    "code": "OP:479",
+    "area": "OP",
+    "text": "Describe supply chain networks"
+   },
+   "sources": [
+    "GEP. (2022, June 14). Supply chain network design: Importance, benefits, types, & contributing factors. Retrieved October 9, 2025, from https://www.gep.com/blog/strategy/supply-chain-network- design-explained"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "In a detailed document, Hasmukh explains the possible implications of implementing a cooperative advertising program for his employer's major customers. In this situation, Hasmukh developed a",
+   "choices": {
+    "A": "feasibility report.",
+    "B": "troubleshooting proposal.",
+    "C": "request for proposal.",
+    "D": "sales analysis."
+   },
+   "answer": "A",
+   "rationale": "Feasibility report. A feasibility report summarizes the positive and negative consequences or implications of taking a certain course of action. Troubleshooting reports address specific problems, such as a problem with a process. A sales analysis is an examination of a company's sales for a certain period of time. A request for proposal is an invitation that a business extends to suppliers to bid on a particular project or program.",
+   "pi": {
+    "code": "CO:185",
+    "area": "CO",
+    "text": "Write analytical reports (i.e., reports that examine a problem/issue and recommend an action)"
+   },
+   "sources": [
+    "Investopedia. (2025, May 1). Feasibility study: What it is, benefits, and examples. Retrieved October 9, 2025, from https://www.investopedia.com/terms/f/feasibility-study.asp"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "When Traci left her position, her replacement was able to quickly learn the processes she used to be successful in her role. One likely reason why this is the case is that Traci's company",
+   "choices": {
+    "A": "replaced her with someone more talented and intelligent.",
+    "B": "implemented strong knowledge management practices.",
+    "C": "reduced the position's responsibilities after Traci left.",
+    "D": "obtained and saved Traci's personal files."
+   },
+   "answer": "B",
+   "rationale": "Implemented strong knowledge management practices. Knowledge management is the process of creating, identifying, collecting, organizing, sharing, and using knowledge and knowledge sources for the benefit of the organization or business. Knowledge management is useful to organizations when they experience turnover. All of the knowledge that Traci had obtained for her position could have been lost when she left. However, because her company implemented knowledge management, her replacement was able to use her knowledge to benefit the company. There is no indication that Traci was replaced by someone more talented and intelligent, nor is there any indication that the company reduced the position's responsibilities. Obtaining and saving Traci's personal files would not help her replacement in a professional context, and it also could be considered unethical.",
+   "pi": {
+    "code": "KM:001",
+    "area": "KM",
+    "text": "Explain the nature of knowledge management"
+   },
+   "sources": [
+    "LAP-KM-001—Know Go (The Nature of Knowledge Management)"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "None of the other managerial functions can be carried out effectively without staffing because",
+   "choices": {
+    "A": "staffing supplies the human resources needed for management.",
+    "B": "businesses are legally required to set up staffing first.",
+    "C": "all of an organization's communications are created during staffing.",
+    "D": "staffing lays the foundation for organizing."
+   },
+   "answer": "A",
+   "rationale": "Staffing supplies the human resources needed for management. None of the other managerial functions— planning, organizing, directing, and controlling—can be carried out effectively without staffing. This is because staffing supplies the human resources (people) needed to fulfill the tasks involved in these functions. Organizational communications are not a staffing task. Organizing lays the foundation for staffing, not the other way around. Businesses are not legally required to perform the management functions in a certain order.",
+   "pi": {
+    "code": "SM:065",
+    "area": "SM",
+    "text": "Describe managerial considerations in staffing"
+   },
+   "sources": [
+    "LAP-SM-065—Dream Team Maker (Staffing)"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "Which of the following demonstrates business innovation:",
+   "choices": {
+    "A": "Luis reviews marketing campaign results.",
+    "B": "Baraka introduces more sustainable packaging.",
+    "C": "Myesha attends a creative design conference.",
+    "D": "Xavi listens to a startup business podcast."
+   },
+   "answer": "B",
+   "rationale": "Baraka introduces more sustainable packaging. Businesses must innovate to stay competitive, which includes creating new products or services, improving existing processes, and implementing other methods to increase efficiency and improve the company's bottom line. Baraka is contributing to business innovation by introducing more sustainable packaging. While listening to a podcast, reviewing campaign results, and attending a conference may spark new ideas, they are not direct examples of innovation.",
+   "pi": {
+    "code": "SM:094",
+    "area": "SM",
+    "text": "Describe relationship among innovation, learning, and change"
+   },
+   "sources": [
+    "Green, N. (2019, October 11). What is business innovation and why is it important? Retrieved October 9, 2025, from https://www.wework.com/ideas/professional-development/creativity- culture/what-is-business-innovation"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "Which of the following is a good method for a business to protect customers' digital data:",
+   "choices": {
+    "A": "Storing credit card information for repeat customers",
+    "B": "Destroying all physical documents",
+    "C": "Using strong passwords for company databases",
+    "D": "Using identical passwords for all customers"
+   },
+   "answer": "C",
+   "rationale": "Using strong passwords for company databases. Using stronger passwords makes it harder for someone to hack into a computer database containing customer data. Rather than destroying all of their physical documents, businesses should keep documents in accordance with company and government record retention policies. Identical passwords are a major digital data security risk. Storing credit card information may be helpful for its customers, but doing so could be an unnecessary risk for a business to take on.",
+   "pi": {
+    "code": "OP:518",
+    "area": "OP",
+    "text": "Comply with strategies to protect digital customer data (e.g., information about customers, customers' credit-card numbers, passwords, customer transactions)"
+   },
+   "sources": [
+    "American Family Insurance. (2024, June 17). 14 ways to secure customer data. Retrieved October 9, 2025, from https://www.amfam.com/resources/articles/your-business/ways-to-protect-customer- information"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "Technology impacts just-in-time inventory management by",
+   "choices": {
+    "A": "allowing inventory to be monitored regularly.",
+    "B": "eliminating the need for supplier relationships.",
+    "C": "causing disruptions in the supply chain.",
+    "D": "increasing warehouse storage costs."
+   },
+   "answer": "A",
+   "rationale": "Allowing inventory to be monitored regularly. Technology such as enterprise resource systems allows inventory to be constantly monitored and automatically alerts businesses when levels are running low. Technology does not eliminate the need for supplier relationships, cause disruptions in the supply chain, or increase warehouse storage costs.",
+   "pi": {
+    "code": "OP:478",
+    "area": "OP",
+    "text": "Describe the impact of technology on supply chain management"
+   },
+   "sources": [
+    "Business Development Bank of Canada. (2022, October 4). How to implement just-in-time inventory management. Retrieved October 9, 2025, from https://www.bdc.ca/en/articles- tools/operations/inventory-management/inventory-management-build-smoother-supply-chain"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "When it comes to supply chain management, environmental sustainability is all about",
+   "choices": {
+    "A": "thinking long-term.",
+    "B": "maximizing profits.",
+    "C": "ignoring the short term.",
+    "D": "saving as much money as possible."
+   },
+   "answer": "A",
+   "rationale": "Thinking long-term. Environmental sustainability is all about thinking long-term. It can be difficult to see the consequences of overlooking environmental impacts because they are rarely immediate. As long as SCM professionals think in the long term as well as in the short term, they will benefit their supply chain and the environment. While maximizing profits and saving money is important to businesses, it is not a key focus of long-term thinking in regard to environmental sustainability.",
+   "pi": {
+    "code": "OP:677",
+    "area": "OP",
+    "text": "Discuss ethical considerations in supply chain management"
+   },
+   "sources": [
+    "LAP-OP-677—The Supply Chain Standard (Ethics in Supply Chain Management)"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "Because raw materials are sometimes delayed in delivery, many companies keep __________ inventory on hand.",
+   "choices": {
+    "A": "intangible",
+    "B": "MRO goods",
+    "C": "anticipatory",
+    "D": "buffer"
+   },
+   "answer": "D",
+   "rationale": "Buffer. Buffer inventory is inventory kept on hand in case there are issues with material supply, such as delayed delivery times or poor-quality items. This extra inventory acts as a buffer for these issues by making sure there are no issues with meeting demand. Anticipatory inventory is inventory built up for expected increases in demand, such as around the holidays. MRO goods are maintenance, repair, and operations items that are important for manufacturing (e.g., gloves or computers) but usually don't appear in the finished product. Intangible inventory is inventory that is not physical in nature. Anticipatory inventory, MRO goods inventory, and intangible inventory are all important, but they are not affected directly by delayed delivery of raw materials.",
+   "pi": {
+    "code": "OP:336",
+    "area": "OP",
+    "text": "Discuss types of inventory"
+   },
+   "sources": [
+    "Lopienski, K. (2025, September 26). Buffer inventory: How it can make or break a business. Retrieved October 9, 2025, from https://www.shipbob.com/blog/buffer-inventory/"
+   ]
+  }
+ ]
+}

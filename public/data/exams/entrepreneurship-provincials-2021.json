@@ -1,0 +1,2013 @@
+{
+ "id": "entrepreneurship-provincials-2021",
+ "cluster": "Entrepreneurship",
+ "level": "Provincials",
+ "stage": "Provincials",
+ "year": 2021,
+ "variant": 1,
+ "title": "Provincials 2021",
+ "sourcePdf": "Entrepreneurship-20261203T162152Z-1-001/Entrepreneurship/Provincials/Provincials_2021.pdf",
+ "testNumber": "1237",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "When filing a tort against a business, the plaintiff must establish that the defendant",
+   "choices": {
+    "A": "breached the duty of care.",
+    "B": "damaged property intentionally.",
+    "C": "conspired with a competitor.",
+    "D": "violated the doctrine of sovereign immunity."
+   },
+   "answer": "A",
+   "rationale": "Breached the duty of care. The duty of care is the basic principle that expects all individuals and businesses to exhibit socially responsible behavior by using caution to prevent harm and by watching out for one another. A tort is a private wrongdoing that potentially harms another person or entity. If a business or one of its employees breaches the duty of care, the business may be held liable for the tort. However, the plaintiff must have grounds or proof that establishes that the business or its employee (defendant) has committed a wrongful act, thereby breaching the duty of care. Intentional damage and conspiring with a competitor (collusion) are types of torts. The doctrine of sovereign immunity is the universally accepted principle that each nation has the right to manage its own government and develop its own laws.",
+   "pi": {
+    "code": "BL:069",
+    "area": "BL",
+    "text": "Identify the basic torts relating to business enterprises"
+   },
+   "sources": [
+    "The Business Professor. (2015, January 9). Breach of duty of care—Negligence. Retrieved October 15, 2020, from https://thebusinessprofessor.com/lesson/breach-of-duty-of-care/"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Before a business and a customer can enter into a valid contract, the offer to do something in return for payment must be",
+   "choices": {
+    "A": "implied.",
+    "B": "in writing.",
+    "C": "accepted.",
+    "D": "expressed."
+   },
+   "answer": "C",
+   "rationale": "Accepted. Contracts are agreements between two or more parties stating that one party is to do something in return for something provided by another party. Several elements must be present for a contract to be valid. First, one party must make an offer to do something, such as sell a product for a certain price and deliver it on a certain date. Then, the other party must accept that offer. A valid contract cannot be formed unless the offer is accepted. The offer may be made verbally or in writing. Express and implied are types of contracts that may be formed once the offer is accepted.",
+   "pi": {
+    "code": "BL:002",
+    "area": "BL",
+    "text": "Describe the nature of legally binding contracts"
+   },
+   "sources": [
+    "Laurence, B. (2020). Contracts 101: Make a legally valid contract. Retrieved October 15, 2020, from https://www.nolo.com/legal-encyclopedia/contracts-101-make-legally-valid- 30247.html"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Which of the following is an example of a business making a reasonable accommodation for an employee in accordance with the Americans with Disabilities Act:",
+   "choices": {
+    "A": "Changing required skills",
+    "B": "Modifying work schedules",
+    "C": "Eliminating necessary training",
+    "D": "Reducing educational requirements"
+   },
+   "answer": "B",
+   "rationale": "Modifying work schedules. The Americans with Disabilities Act protects workers with physical and/or mental disabilities from discrimination. The law also states that businesses must make reasonable accommodations for disabled workers unless that puts an undue burden on the business. Reasonable accommodation involves making adjustments so that qualified individuals can perform the necessary job activities. For example, reasonable accommodation might include modifying work schedules so disabled employees can arrive and depart at different times if they rely on a special bus service to transport them to and from work. Businesses are not expected to change the required skills, eliminate training, or reduce educational requirements because the disabled person(s) must be qualified to do the work.",
+   "pi": {
+    "code": "BL:008",
+    "area": "BL",
+    "text": "Explain the nature of workplace regulations (including OSHA, ADA)"
+   },
+   "sources": [
+    "ADA National Network. (2018). Reasonable accommodations in the workplace. Retrieved October 15, 2020, from https://adata.org/factsheet/reasonable-accommodations-workplace"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "One of the characteristics of a corporation is that it issues shares of stock. The advantage that results is that it",
+   "choices": {
+    "A": "has limited financial power.",
+    "B": "has more complex requirements.",
+    "C": "is easy to transfer ownership.",
+    "D": "is easy to form and operate."
+   },
+   "answer": "C",
+   "rationale": "Is easy to transfer ownership. Ownership in a corporation can be transferred simply by selling the stock to another person and transferring the stock certificate to that person. A disadvantage of corporations is that there are more complex requirements that the corporation must fulfill in order to do business. Corporations have extensive financial power, but they are difficult to form and operate.",
+   "pi": {
+    "code": "BL:006",
+    "area": "BL",
+    "text": "Select form of business ownership"
+   },
+   "sources": [
+    "LAP-BL-006—Taking Care of Business (Selecting Forms of Business Ownership)"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Channels of distribution benefit consumers by",
+   "choices": {
+    "A": "increasing profits for businesses.",
+    "B": "lowering the prices of all consumer products.",
+    "C": "raising the quality of all consumer products.",
+    "D": "making a variety of products available to them."
+   },
+   "answer": "D",
+   "rationale": "Making a variety of products available to them. Channels of distribution benefit consumers by making a variety of products available to them. Without these channels, consumers could only buy products directly from producers, which would be impractical. Channels may lower some but not all consumer product prices. They may raise the quality of some but not all consumer products. Increased profits for businesses are not a benefit for consumers.",
+   "pi": {
+    "code": "CM:001",
+    "area": "CM",
+    "text": "Explain the nature and scope of channel management"
+   },
+   "sources": [
+    "LAP-CM-002—Chart Your Channels (Channel Management)"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "The Parnell Company buys a variety of similar goods and sells them to specialty shops for resale. What type of intermediary is the Parnell Company?",
+   "choices": {
+    "A": "Agent",
+    "B": "Wholesaler",
+    "C": "Industrial user",
+    "D": "Ultimate consumer"
+   },
+   "answer": "B",
+   "rationale": "Wholesaler. A wholesaler is an intermediary who helps move goods between producers and retailers by buying goods from producers and selling them to retailers (e.g., specialty shops). The retailers then sell the goods to the end users, or ultimate consumers. Agents are intermediaries who assist in the sale and/or promotion of goods and services but do not take title to them. An industrial user is a business that buys materials, services, or goods, which it uses to make other goods or uses for company operations.",
+   "pi": {
+    "code": "CM:003",
+    "area": "CM",
+    "text": "Explain the nature of channels of distribution"
+   },
+   "sources": [
+    "LAP-CM-003—Channel It (Channels of Distribution)"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "Before a business can effectively evaluate members in its distribution channel, it must first",
+   "choices": {
+    "A": "identify potential vendors.",
+    "B": "conduct a location feasibility study.",
+    "C": "assess its logistics needs.",
+    "D": "develop a strategic alliance."
+   },
+   "answer": "C",
+   "rationale": "Assess its logistics needs. As a company grows and changes, its needs and objectives often change, too. Before a business can determine if channel members meet its needs, it must first determine its own needs. By assessing logistics needs such as customer requirements, industry trends, environmental issues, technological developments, and current distribution inefficiencies, it can establish criteria to evaluate channel-member performance. Identification of potential vendors and the development of a strategic alliance are factors that are considered after the logistics needs assessment is complete. A location feasibility study is conducted when a company wants to evaluate property for business operations.",
+   "pi": {
+    "code": "CM:011",
+    "area": "CM",
+    "text": "Evaluate channel members"
+   },
+   "sources": [
+    "Kenton, W. (2020, July 1). Distribution channel. Retrieved October 19, 2020, from https://www.investopedia.com/terms/d/distribution-channel.asp"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "A business's brand promise is what the business intends to",
+   "choices": {
+    "A": "use as a trademark.",
+    "B": "sell to the target market.",
+    "C": "name its product.",
+    "D": "provide the customer."
+   },
+   "answer": "D",
+   "rationale": "Provide the customer. A brand promise is similar to a guarantee. It is what the business intends to provide the customer. A brand promise differs from business to business, depending on the type of business. For some businesses, the brand promise might be quality at a low price, dependable service, or reliability. Whatever the promise, that is what customers expect from the business. A business's brand promise is not what the business intends to sell to the target market, name its product, or use as a trademark.",
+   "pi": {
+    "code": "CR:001",
+    "area": "CR",
+    "text": "Identify company's brand promise"
+   },
+   "sources": [
+    "LAP-CR-006—Share the Promise (Identifying Brand Promise)"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Which of the following is a way in which business profits benefit society:",
+   "choices": {
+    "A": "Profits provide an incentive to entrepreneurs.",
+    "B": "Profits indicate trends in consumer preferences.",
+    "C": "Profits encourage business owners to conserve resources.",
+    "D": "Profits enable businesses to compete with other businesses."
+   },
+   "answer": "C",
+   "rationale": "Profits encourage business owners to conserve resources. Profits encourage business owners to make their businesses more efficient so that they will make even more profits. Conserving resources is one way of being more efficient. Conservation of resources benefits society because it means more resources will be available for future consumers. All of the other alternatives are ways in which profits benefit businesses.",
+   "pi": {
+    "code": "EC:010",
+    "area": "EC",
+    "text": "Identify factors affecting a business's profit"
+   },
+   "sources": [
+    "LAP-EC-002—Risk Rewarded (Factors Affecting Profit)"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "One way for businesses to transfer some kinds of business risk is through the purchase of",
+   "choices": {
+    "A": "insurance policies.",
+    "B": "mutual funds.",
+    "C": "insurance premiums.",
+    "D": "stock dividends."
+   },
+   "answer": "A",
+   "rationale": "Insurance policies. Insurance is a contractual agreement in which one company (insurer) will pay for specified losses incurred by the other company (insured) in return for installment payments (premiums). Insurance policies outline both the insurer's and insured's rights and responsibilities. Stock dividends are percentages of profits paid to stockholders. Mutual funds are an example of securities.",
+   "pi": {
+    "code": "EC:011",
+    "area": "EC",
+    "text": "Determine factors affecting business risk"
+   },
+   "sources": [
+    "LAP-EC-003—Lose, Win, or Draw (Business Risk)"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "What is the economic condition in which there is only one supplier of a certain good or service and no competing products exist?",
+   "choices": {
+    "A": "Price discrimination",
+    "B": "Inflation",
+    "C": "False advertising",
+    "D": "Monopoly"
+   },
+   "answer": "D",
+   "rationale": "Monopoly. A monopoly exists when there is only one source for a given product and no substitute products are readily available. In these situations, the seller can control the price of that product. Price discrimination occurs when a manufacturer sets different prices for different customers who are buying the same goods. False advertising is any form of advertising that is misleading. Inflation occurs when an inadequate supply of goods/services causes prices to rise rapidly.",
+   "pi": {
+    "code": "EC:012",
+    "area": "EC",
+    "text": "Explain the concept of competition"
+   },
+   "sources": [
+    "LAP-EC-008—Ready, Set, Compete! (Competition)"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "Leaning toward people to show your interest is an effective way to use",
+   "choices": {
+    "A": "listening skills.",
+    "B": "persuasive words.",
+    "C": "body language.",
+    "D": "facial expression."
+   },
+   "answer": "C",
+   "rationale": "Body language. Body language includes gestures, facial expressions, and any other way of communicating without words. Leaning toward people to show your interest is an example of using body language. The effective use of appropriate body language can help you be persuasive because it encourages others to listen and pay attention to you. The use of persuasive words and listening skills does not involve leaning toward people to show your interest. Facial expression is a form of body language.",
+   "pi": {
+    "code": "EI:012",
+    "area": "EI",
+    "text": "Persuade others"
+   },
+   "sources": [
+    "LAP-EI-121—Win Them Over (Persuading Others)"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "The manager of a large home-improvement store has decided to use a work team to help the company improve customer service. Members of the team have been asked to develop goals and objectives for the project. Having team members agree on the purpose of their project is a way to build __________ the team and its work.",
+   "choices": {
+    "A": "creativity in",
+    "B": "communication with",
+    "C": "conflict between",
+    "D": "commitment to"
+   },
+   "answer": "D",
+   "rationale": "Commitment to. Asking team members to develop team goals, a mission, and values is one method for enhancing employees' commitment to the team. It helps team members understand how their work contributes to the team and overall company objectives. Communication and creativity are important components of successful teams. Conflict is a team issue that may develop and require conflict resolution measures.",
+   "pi": {
+    "code": "EI:044",
+    "area": "EI",
+    "text": "Encourage team building"
+   },
+   "sources": [
+    "Eikenberry, K. (2020). Three ways to build greater commitment with team members. Retrieved October 15, 2020, from https://blog.kevineikenberry.com/leadership-supervisory- skills/build-greater-team-member-commitment/"
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "How does a mission statement differ from a vision?",
+   "choices": {
+    "A": "There is no difference—the two are the same.",
+    "B": "A mission statement refers to the future.",
+    "C": "A mission statement never changes.",
+    "D": "A mission statement refers to the present."
+   },
+   "answer": "D",
+   "rationale": "A mission statement refers to the present. A mission statement and a vision are two different things. A mission statement refers to the present, whereas a vision refers to the future. A mission statement might be revised over time, but your vision is timeless.",
+   "pi": {
+    "code": "EI:063",
+    "area": "EI",
+    "text": "Determine personal vision"
+   },
+   "sources": [
+    "LAP-EI-063—Picture This! (Determining Personal Vision)"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "Because Emma wants to excel in her job, she talks with her manager to get suggestions for ways in which she can improve her efficiency and work quality. Emma is exhibiting an achievement orientation by",
+   "choices": {
+    "A": "taking risks.",
+    "B": "soliciting feedback.",
+    "C": "being patient.",
+    "D": "setting goals."
+   },
+   "answer": "B",
+   "rationale": "Soliciting feedback. Achievement orientation is a drive to accomplish one's goals and to meet or exceed a high standard of success. Achievement-oriented people often want to do things better or more efficiently than they have been done in the past. To find better ways to do things, achievement-oriented people solicit feedback from others—coworkers, managers, etc. Emma is not setting goals, taking risks, or being patient.",
+   "pi": {
+    "code": "EI:027",
+    "area": "EI",
+    "text": "Develop an achievement orientation"
+   },
+   "sources": [
+    "LAP-EI-027—High Hopes (Developing an Achievement Orientation)"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Which of the following is an example of informal recognition:",
+   "choices": {
+    "A": "A wage bonus given to exemplary employees",
+    "B": "An awards ceremony for scholarship winners",
+    "C": "A trophy given to the championship swim team",
+    "D": "A pat on the back from a supervisor at work"
+   },
+   "answer": "D",
+   "rationale": "A pat on the back from a supervisor at work. Informal recognition is praise given outside of formal systems and is often spontaneous, such as a positive comment, a pat on the back, or a high five. An awards ceremony, a trophy given to championship winners, and a wage bonus given to exemplary employees are all examples of formal recognition systems, which are usually planned and well thought out.",
+   "pi": {
+    "code": "EI:014",
+    "area": "EI",
+    "text": "Recognize/Reward others for their efforts and contributions"
+   },
+   "sources": [
+    "LAP-EI-141—Gimme Five! (Recognizing/Rewarding Others)"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Anthony has worked as an IT professional at his company for three years. This year, he hopes to be moved to the social media department so that he can learn new skills and expand his professional network. After doing some research, he finds an employee within the department that he thinks he could learn a lot from. In return, he figures, he can help the employee clean up her computer and teach her the new company software. He decides to contact the employee to set up a lunch meeting. In other words, Anthony is trying to initiate a",
+   "choices": {
+    "A": "private partnership.",
+    "B": "mentorship program.",
+    "C": "relational analysis.",
+    "D": "strategic relationship."
+   },
+   "answer": "D",
+   "rationale": "Strategic relationship. A strategic relationship is a relationship that is formed because it is beneficial for all parties involved. In this example, Anthony has identified an individual who he thinks could help him learn about working in the social media department. In return, Anthony will provide the employee with technical assistance. This is an example of a strategic relationship, not a mentorship program, relational analysis, or private partnership. A mentorship program generally involves an older and/or more experienced person helping a younger and/or less experienced person learn about his/her field. The difference between a strategic relationship and mentoring, however, is that mentees generally have nothing to provide in return for the mentoring. Relational analysis and private partnership are not terms used to describe this type of relationship.",
+   "pi": {
+    "code": "EI:114",
+    "area": "EI",
+    "text": "Establish strategic relationships with others"
+   },
+   "sources": [
+    "Boettge, E. (2016, June 13). 6 steps to building strategic relationships. Retrieved October 19, 2020, from https://www.bizlibrary.com/article/6-steps-strategic-relationships/"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "Which of the following is a global trend that might encourage an entrepreneur to consider international business opportunities:",
+   "choices": {
+    "A": "Flexible currency rates",
+    "B": "Higher allowances",
+    "C": "Enforceable trade agreements",
+    "D": "Lower tariffs"
+   },
+   "answer": "D",
+   "rationale": "Lower tariffs. A business opportunity is a circumstance that presents itself to provide a good or service. Entrepreneurs often find business opportunities by monitoring trends, or the direction in which society is moving. One trend that positively affects international business is the lowering of trade barriers, including tariffs, which are taxes on import and export products. International trade is becoming more affordable and profitable because businesses do not pay as much in tariffs. Extreme changes in currency rates may influence a businessperson's decision to trade internationally, but currency rates always fluctuate somewhat, which indicates that fluctuations are not a trend. Trade agreements are not enforceable when a country does not want to participate. The reference to higher allowances is too general in nature to consider it a trend.",
+   "pi": {
+    "code": "EN:003",
+    "area": "EN",
+    "text": "Assess global trends and opportunities for business ventures"
+   },
+   "sources": [
+    "Dabla-Norris, E., & Duval, R. (2016, June 20). How lowering trade barriers can revive global productivity and growth. Retrieved October 19, 2020, from https://blogs.imf.org/2016/06/20/how-lowering-trade-barriers-can-revive-global-productivity- and-growth/"
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "Owners/Managers should not conduct a feasibility study if they are",
+   "choices": {
+    "A": "certain the idea is feasible.",
+    "B": "not ready to start the venture.",
+    "C": "considering a business expansion.",
+    "D": "unsure about the idea."
+   },
+   "answer": "A",
+   "rationale": "Certain the idea is feasible. Owners/Managers should not conduct a feasibility study if they are certain the idea is feasible. This certainty may come from a previous study or from observing another business using the idea successfully. Considering a business expansion is a great reason to conduct a feasibility study. Even if owners/managers aren't ready to start a venture or are unsure about an idea, it's still beneficial to conduct a feasibility study to find out more.",
+   "pi": {
+    "code": "EN:038",
+    "area": "EN",
+    "text": "Determine feasibility of venture ideas"
+   },
+   "sources": [
+    "LAP-EN-038—Explore the Possibilities (Conducting Feasibility Studies)"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Which of the following is a tool that an entrepreneur develops to project sales for a new business venture:",
+   "choices": {
+    "A": "Inventory report",
+    "B": "Marketing objectives",
+    "C": "Promotional budget",
+    "D": "Sales forecast"
+   },
+   "answer": "D",
+   "rationale": "Sales forecast. An entrepreneur uses many tools to plan a new venture. These tools help an entrepreneur develop a comprehensive business plan, which includes information about sales. Banks usually require an entrepreneur to provide them with a business plan when applying for a loan. A sales forecast is a prediction of sales over a specific time, usually on a monthly, quarterly, and annual basis. It is important to forecast sales so that the entrepreneur can meet product demand. Marketing objectives are the goals that a firm seeks to reach with its marketing plan. A promotional budget is the amount of money a business plans to spend on promoting its goods and services during a certain time. An inventory report provides information about the company's stock on hand.",
+   "pi": {
+    "code": "EN:008",
+    "area": "EN",
+    "text": "Explain tools used by entrepreneurs for venture planning"
+   },
+   "sources": [
+    "Ward, S. (2020, April 8). How to create a sales forecast. Retrieved October 19, 2020, from https://www.thebalancesmb.com/sales-forecasting-2948317"
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Costs of sales for a new manufacturing venture typically include",
+   "choices": {
+    "A": "raw materials, equipment, and product inventory.",
+    "B": "trade show attendance, raw materials, and equipment.",
+    "C": "trade show attendance, product inventory, and Internet access.",
+    "D": "internet access, attorney fees, and sales lead lists."
+   },
+   "answer": "A",
+   "rationale": "Raw materials, equipment, and product inventory. Costs of sales for a new manufacturing venture typically include raw materials, equipment, product inventory, warehousing, shipping, and packaging. Trade show attendance and sales lead lists fall in the sales and marketing costs category. Attorney fees are a professional expense. Internet access is a technology cost.",
+   "pi": {
+    "code": "EN:009",
+    "area": "EN",
+    "text": "Assess start-up requirements"
+   },
+   "sources": [
+    "Murray, J. (2020, September 17). Understanding cost of goods sold (cost of sales). Retrieved October 19, 2020, from https://www.thebalancesmb.com/cost-of-goods-sold- 398161"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Why is it important for entrepreneurs to talk with industry experts when developing new business concepts?",
+   "choices": {
+    "A": "The industry experts typically provide useful information.",
+    "B": "The industry experts usually improve your management skills.",
+    "C": "The industry experts commonly enhance your confidence.",
+    "D": "The industry experts frequently offer financial support."
+   },
+   "answer": "A",
+   "rationale": "The industry experts typically provide useful information. Industry experts have in-depth knowledge about a specific field. Experts often know about the trends, processes, new products, and new technologies that affect the industry. These experts often provide entrepreneurs with useful information as they develop the ideas for their new ventures. Talking with industry experts doesn't always improve your management skills or enhance your confidence. Industry experts might know where you can obtain financial support, but they do not always offer it themselves.",
+   "pi": {
+    "code": "EN:012",
+    "area": "EN",
+    "text": "Assess the need to use external resources for concept development"
+   },
+   "sources": [
+    "SingleComm. (2017, July 26). Top 3 benefits of working with an industry expert. Retrieved October 19, 2020, from https://singlecomm.com/2017/07/26/top-3-benefits-of-working-with- an-industry- expert/#:~:text=Knowledge%20of%20Your%20Business,proven%20track%20record%20of% 20success.&text=They%20can%20explain%20how%20early,as%20your%20overall%20busi ness%20goals"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "To determine their human resource needs, new business owners often find it helpful to",
+   "choices": {
+    "A": "allocate funds for additional payroll taxes.",
+    "B": "ask a technical recruiter for advice.",
+    "C": "hire consultants or freelancers.",
+    "D": "list all the tasks involved in operating the business."
+   },
+   "answer": "D",
+   "rationale": "List all the tasks involved in operating the business. Often, it helps business owners to write down every task that the business must perform in order to operate. After listing all tasks, the owners can categorize tasks by function (e.g., sales, bookkeeping) and determine in which areas they need the help or expertise of others. In most situations, asking a technical recruiter for advice, hiring consultants or freelancers, or allocating funds for payroll taxes does not help business owners determine their human resource needs.",
+   "pi": {
+    "code": "EN:017",
+    "area": "EN",
+    "text": "Explain factors to consider in determining a venture's human-resources needs"
+   },
+   "sources": [
+    "CliffsNotes. (2020). Determining human resource needs. Retrieved October 19, 2020, from https://www.cliffsnotes.com/study-guides/principles-of-management/staffing-and-human- resource-management/determining-human-resource-needs"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "What important factors should a small-business owner consider when deciding if s/he should hire an additional employee?",
+   "choices": {
+    "A": "Property taxes and benefits",
+    "B": "Necessary skills and affordability",
+    "C": "Screening process and skill set",
+    "D": "Training needs and attitude"
+   },
+   "answer": "B",
+   "rationale": "Necessary skills and affordability. A business owner considers many factors when determining if s/he should hire an employee. An important consideration is the nature of the work that the owner needs to have done. For example, if the owner needs someone to pay bills and mail invoices, s/he would likely hire a person who has bookkeeping skills. The owner must also consider if s/he can afford to pay a full- time or a part-time employee. Hiring a full-time employee is more costly because the person works longer hours, which increases payroll expenses. Benefits are usually not offered to part-time employees, which makes part-time employees less costly to the business. Training needs are important but depend on the skills the owner needs for the business. Property taxes, the screening process, and attitude are not factors that small-business owners consider when deciding to hire additional employees.",
+   "pi": {
+    "code": "EN:018",
+    "area": "EN",
+    "text": "Explain considerations in making the decision to hire staff"
+   },
+   "sources": [
+    "Business News Daily. (2018, January 12). How you know when it's time to hire. Retrieved October 19, 2020, from http://www.businessnewsdaily.com/1279-how-to-know-when-to- hire.html"
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Because Connor does not know how to prepare his startup company's tax return, he decides to outsource the activity by contracting a(n)",
+   "choices": {
+    "A": "insurance agent.",
+    "B": "probate attorney.",
+    "C": "trusted colleague.",
+    "D": "licensed accountant."
+   },
+   "answer": "D",
+   "rationale": "Licensed accountant. Outsourcing is acquiring assistance from individual consultants or outside organizations to obtain goods and services to perform primary business activities. Because business owners are rarely experts in every area of business, they often rely on outside experts to help them. And because a licensed accountant is knowledgeable about tax laws and tax incentives, s/he is the appropriate person to prepare Connor's tax return. Although a probate attorney, a trusted colleague, and an insurance agent may have some knowledge about tax preparation, they probably do not have the expertise that a licensed accountant has.",
+   "pi": {
+    "code": "EN:022",
+    "area": "EN",
+    "text": "Use external resources to supplement entrepreneur's expertise"
+   },
+   "sources": [
+    "Patel, N. (2015, November 11). How to know when it's time to hire your first employee. Retrieved October 19, 2020, from https://www.entrepreneur.com/article/251736"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Which of the following is true regarding risk-taking:",
+   "choices": {
+    "A": "Financial risks primarily affect new businesses.",
+    "B": "Smart businesspeople avoid risk.",
+    "C": "All entrepreneurs must take risks.",
+    "D": "Risk related to staffing can be largely controlled."
+   },
+   "answer": "C",
+   "rationale": "All entrepreneurs must take risks. Risk-taking is an essential aspect of entrepreneurship. If you want to become a successful entrepreneur, you must learn to take risks and seek out risk-taking opportunities. Smart businesspeople do not necessarily avoid risks. Financial risks affect all businesses, not just new ones. Finally, risks related to staffing cannot necessarily be largely controlled.",
+   "pi": {
+    "code": "EN:024",
+    "area": "EN",
+    "text": "Evaluate risk-taking opportunities"
+   },
+   "sources": [
+    "Entrepreneur. (2014, October 13). 7 risks every entrepreneur must take. Retrieved October 19, 2020, from https://www.entrepreneur.com/article/238319"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "The ABC Company organized its workflow so that specific departments perform certain tasks. This is an example of workflow organized by",
+   "choices": {
+    "A": "function.",
+    "B": "product.",
+    "C": "rotation.",
+    "D": "region."
+   },
+   "answer": "A",
+   "rationale": "Function. Workflow is the order in which information is shared, tasks are performed, and decisions are made in relation to activities that keep a business running. A business organizes its workflow in a manner that best suits the nature of the business and its goals. One way to organize workflow is by function. An example of workflow by function is when a business's human resources department performs tasks that involve hiring staff and maintaining employee relations, while the business's purchasing department orders and buys the business's goods for resale. A business that sells different types of goods might organize its workflow by product, such as perishable goods and dry goods. A business that organizes its workflow by region is dividing workflow by geographic location. Rotation is not a method to organize workflow.",
+   "pi": {
+    "code": "EN:027",
+    "area": "EN",
+    "text": "Explain methods/processes for organizing workflow"
+   },
+   "sources": [
+    "Smartsheet. (2020). A guide to workflow planning and planners. Retrieved October 19, 2020, from https://www.smartsheet.com/guide-workflow-planning-and-planners"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "One way for a startup business owner to determine opportunities to expand the business's product line is by",
+   "choices": {
+    "A": "talking with customers.",
+    "B": "observing vendors.",
+    "C": "creating a need.",
+    "D": "consistently meeting goals."
+   },
+   "answer": "A",
+   "rationale": "Talking with customers. After a startup business is up and running, the owner often looks for opportunities that will enhance the business. In fact, many business owners create a systematic way to continuously look for these types of opportunities. Talking with customers on a regular basis can help the owner determine what the customers need and want so that the owner and his/her employees can create new products to satisfy those needs and wants. Businesses do not create needs. Observing vendors and meeting business goals do not usually help an owner decide how to expand the business's product line.",
+   "pi": {
+    "code": "EN:031",
+    "area": "EN",
+    "text": "Create processes for ongoing opportunity recognition"
+   },
+   "sources": [
+    "Jackson, J.B. (2017, September 8). Are you talking to your customers? Retrieved October 19, 2020, from https://www.theinsightadvantage.com/are-you-talking-to-your-customers/"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "Which of the following venture-harvesting methods usually supports a venture's future growth and facilitates the business owner's exit:",
+   "choices": {
+    "A": "Ceasing business operations",
+    "B": "Initiating a public stock offering",
+    "C": "Setting up a public trust fund",
+    "D": "Developing a licensing plan"
+   },
+   "answer": "B",
+   "rationale": "Initiating a public stock offering. Venture harvesting is the stage in the entrepreneurial process in which the entrepreneur exits the business and collects (harvests) his/her share of the venture investment. There are many ways to harvest a venture, including closing the business entirely, selling the business to another person or company, keeping the business intact and releasing cash flows, and taking the company \"public\" through an IPO (initial public offering). IPO means that the entrepreneur is selling stock to the public and giving up control of some or all of the business; over time, the venture becomes a public corporation. By incorporating the business, the owner is selling stock, which generates money so the company can continue and grow. Ceasing business operations means that the business cannot grow, because it is closed. Setting up a public trust fund or developing a licensing program does not help the owner exit the business, nor does it ensure the business's growth.",
+   "pi": {
+    "code": "EN:035",
+    "area": "EN",
+    "text": "Describe methods of venture harvesting"
+   },
+   "sources": [
+    "Kenton, W. (2020, August 6). Harvest strategy. Retrieved October 19, 2020, from https://www.investopedia.com/terms/h/harvest-strategy.asp"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "Which of the following is a true statement regarding the relationship between a business's supply chain management and its performance:",
+   "choices": {
+    "A": "Good supply chain management leads to decreased value for the customer.",
+    "B": "Poor supply chain management can result in customer dissatisfaction.",
+    "C": "Poor supply chain management can result in customer satisfaction.",
+    "D": "Good supply chain management leads to unsustainable business practices."
+   },
+   "answer": "B",
+   "rationale": "Poor supply chain management can result in customer dissatisfaction. Poor supply chain management would likely lead to many problems for all members of a supply chain, such as order fulfillment delays and product quality issues. These issues would most likely result in customer dissatisfaction, not customer satisfaction. Good supply chain management would lead to increased value for customers since product issues would be less likely. Good supply chain management is likely to result in sustainable business practices, not unsustainable business practices.",
+   "pi": {
+    "code": "OP:477",
+    "area": "OP",
+    "text": "Explain the impact of supply chain on business performance"
+   },
+   "sources": [
+    "Ingram, D. (2020). How does supply chain management affect manufacturing companies? Retrieved October 19, 2020, from http://smallbusiness.chron.com/supply-chain- management-affect-manufacturing-companies-75841.html"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "When preparing a cash flow statement, you need to eliminate the effects of accrual accounting. If you failed to do that, the cash flow statement would",
+   "choices": {
+    "A": "understate cash receipts and overstate cash payments.",
+    "B": "overstate cash receipts and overstate cash payments.",
+    "C": "overstate cash receipts and understate cash payments.",
+    "D": "understate cash payments and understate cash receipts."
+   },
+   "answer": "B",
+   "rationale": "Overstate cash receipts and overstate cash payments. In accrual accounting, income is reported when products are sold rather than when they're paid for; therefore, the cash a business actually has would be overstated. Expenses (i.e., cash payments) are reported when they are incurred; therefore, failing to account for accrued expenses would overstate cash payments. With the cash basis of accounting, income is reported when it is received, and expenses are reported when they are paid.",
+   "pi": {
+    "code": "FI:092",
+    "area": "FI",
+    "text": "Prepare cash flow statements"
+   },
+   "sources": [
+    "BizFluent. (2017, September 26). How to prepare a cash flow statement. Retrieved October 19, 2020, from https://bizfluent.com/how-4452440-prepare-cash-flow-statement.html"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "A disadvantage of commercial finance companies as a main source of credit for businesses is that they are often",
+   "choices": {
+    "A": "independent.",
+    "B": "conservative.",
+    "C": "cautious.",
+    "D": "expensive."
+   },
+   "answer": "D",
+   "rationale": "Expensive. Businesses that obtain credit from commercial finance companies should know that they are often expensive. Commercial finance companies usually are willing to take risks and extend credit to businesses, but they tend to charge high interest rates on the borrowed money to compensate for the possibility of not collecting on the debt. Commercial finance companies tend not to be as conservative and cautious as commercial banks when it comes to extending credit. Whether the finance company is independent or part of a chain would not be a factor.",
+   "pi": {
+    "code": "FI:023",
+    "area": "FI",
+    "text": "Explain the purposes and importance of obtaining business credit"
+   },
+   "sources": [
+    "Corporate Finance Institute. (2020). Commercial credit. Retrieved October 19, 2020, from https://corporatefinanceinstitute.com/resources/knowledge/credit/commercial-credit/"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "What is an example of a fee-based service provided by a bank?",
+   "choices": {
+    "A": "Loaning money",
+    "B": "Selling certificates of deposit",
+    "C": "Selling annuities",
+    "D": "Credit card processing"
+   },
+   "answer": "D",
+   "rationale": "Credit card processing. Because margins on loans are quite small, your banker will be more willing to loan money if you use the bank's fee-based services, including payroll accounts, wire transfers, and credit card processing. Certificates of deposit and annuities are means by which the bank pays you for the use of your money.",
+   "pi": {
+    "code": "FI:039",
+    "area": "FI",
+    "text": "Analyze critical banking relationships"
+   },
+   "sources": [
+    "Management Study Guide. (2020). Fee based banking services. Retrieved October 19, 2020, from https://www.managementstudyguide.com/fee-based-banking-services.htm"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "A business wants to buy a new piece of equipment that costs $146,500. A financial institution will loan the business 85% of the value of the equipment. Calculate the additional amount the business needs to obtain in order to purchase the equipment.",
+   "choices": {
+    "A": "$15,845.25",
+    "B": "$21,975.00",
+    "C": "$12,452.50",
+    "D": "$24,650.00"
+   },
+   "answer": "B",
+   "rationale": "$21,975.00. Businesses often need to obtain financing to purchase new equipment because they do not have sufficient cash on hand to pay the entire price. Financial institutions frequently loan businesses a percentage of the value of new equipment and use the equipment as collateral. Then, businesses either need to pay the remainder from their own funds or obtain additional financing. In this example, a financial institution will loan the business 85% of the $146,500 worth of equipment. To calculate the additional amount that the business needs to obtain, first determine the amount the financial institution will loan by multiplying the percentage by the value of the equipment ($146,500 X 85% [or .85] = $124,525). Then, subtract the loan amount from the total value of the equipment to determine the additional funds needed ($146,500 − $124,525 = $21,975).",
+   "pi": {
+    "code": "FI:043",
+    "area": "FI",
+    "text": "Determine financing needed for business operations"
+   },
+   "sources": [
+    "U.S. Small Business Administration. (2020). Calculate your startup costs. Retrieved October 19, 2020, from https://www.sba.gov/starting-business/business-financials/estimating-startup- costs"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "What is the primary source that banks consider when evaluating a business's capacity to repay a loan?",
+   "choices": {
+    "A": "Fixed assets",
+    "B": "Cash flow",
+    "C": "Liabilities",
+    "D": "Accounts payable"
+   },
+   "answer": "B",
+   "rationale": "Cash flow. Cash flow is the movement of funds into and out of a business. It determines the amount of cash the business has to work with at any given time. Cash flow is an important part of a business's capacity to repay a loan, which is one of the criteria that banks use when evaluating loan applications. Therefore, a business's cash flow is usually the primary source for repaying the loan. If a business has sufficient cash flow, banks usually are more willing to loan money because there are funds available to repay the debt. Fixed assets are items of value a business owns that are not expected to change, such as a building. Fixed assets might be a secondary source because they can be sold to repay a loan. However, there may not be sufficient assets to cover the amount of the loan. Liabilities are debts the business owes. Accounts payable are all monies owed by the business to others.",
+   "pi": {
+    "code": "FI:034",
+    "area": "FI",
+    "text": "Explain loan evaluation criteria used by lending institutions"
+   },
+   "sources": [
+    "New Mexico Bank & Trust. (2019, November 1). What do banks look for when lending to a business? Retrieved October 19, 2020, from https://www.bizjournals.com/albuquerque/news/2019/11/01/what-do-banks-look-for-when- lending-to-a-business.html"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Which of the following is a one-time cost:",
+   "choices": {
+    "A": "Insurance",
+    "B": "Shipping",
+    "C": "Taxes",
+    "D": "Wages"
+   },
+   "answer": "B",
+   "rationale": "Shipping. Shipping is a one-time cost. When a business buys something, it should need to be shipped only one time. Insurance, taxes, and wages are recurring costs that the business will continue to pay over time.",
+   "pi": {
+    "code": "FI:357",
+    "area": "FI",
+    "text": "Describe the nature of cost-benefit analysis"
+   },
+   "sources": [
+    "LAP-FI-357—Running the Numbers (Cost-Benefit Analysis)"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "When a business's output is sufficient to cover expenses, each additional unit of output generates",
+   "choices": {
+    "A": "revenue.",
+    "B": "income.",
+    "C": "interest.",
+    "D": "profit."
+   },
+   "answer": "D",
+   "rationale": "Profit. Profit is the income left once all expenses are paid. By calculating marginal revenue, the revenue received from producing and selling one additional unit of output, a business can decide if output is generating the desired amount of profit. For example, once output is sufficient to cover expenses, each additional unit of output generates profit. Income is revenue, the total amount of money earned by a business. Interest is the reward or cost of lending or borrowing money, respectively.",
+   "pi": {
+    "code": "FI:358",
+    "area": "FI",
+    "text": "Determine relationships among total revenue, marginal revenue, output, and profit"
+   },
+   "sources": [
+    "Amadeo, K. (2020, June 10). Profit, the catalyst for capitalism. Retrieved October 19, 2020, from https://www.thebalance.com/what-is-profit-and-how-does-it-work-3305878"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Ethan is developing common-size financial statements so that he can compare financial performance across several different companies. Ethan is conducting __________ analysis.",
+   "choices": {
+    "A": "trend",
+    "B": "horizontal",
+    "C": "ratio",
+    "D": "vertical"
+   },
+   "answer": "D",
+   "rationale": "Vertical. Three common types of financial statement analysis are vertical analysis, horizontal analysis, and ratio analysis. When conducting vertical analysis, an individual calculates each individual item on a financial statement as a percentage of the total. After doing so, the analyst can develop common-size financial statements that allow him/her to compare performance across several years for a single company or across several different companies. Horizontal analysis, which is sometimes known as trend analysis, involves analyzing dollar amounts on financial statements for a single company across several years. Horizontal analysis does not involve the development of common-size financial statements. Ratio analysis involves the calculation of ratios based on a company's financial data. It allows analysts to compare numbers within a financial statement and determine the relationships among numbers on different financial statements. It can also be used to compare the performance of multiple companies. Ethan is not conducting trend or ratio analysis.",
+   "pi": {
+    "code": "FI:334",
+    "area": "FI",
+    "text": "Describe types of financial statement analysis (e.g., ratio analysis, trend analysis)"
+   },
+   "sources": [
+    "Grant, M. (2020, July 27). Vertical analysis. Retrieved October 19, 2020, from https://www.investopedia.com/terms/v/vertical_analysis.asp"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "One procedure for determining future hiring needs involves analyzing",
+   "choices": {
+    "A": "formal training.",
+    "B": "merit pay.",
+    "C": "job security.",
+    "D": "sales volume."
+   },
+   "answer": "D",
+   "rationale": "Sales volume. Sales volume is the amount of a business's sales. Businesses often analyze sales volume over a period of time when determining future hiring needs. For example, if a business's sales have increased steadily over a period of time, the business might decide that hiring additional salespeople will help increase sales even more. The increased sales might also indicate that the business needs to hire additional support staff to fill orders and provide customer service. Merit pay is a salary increase based on performance. Job security is the assurance that employees will keep their jobs. Determining future hiring needs does not involve analyzing formal training.",
+   "pi": {
+    "code": "HR:353",
+    "area": "HR",
+    "text": "Determine hiring needs"
+   },
+   "sources": [
+    "Wicks, D. (2020). How to forecast a firm's demand for employees. Retrieved October 15, 2020, from https://bizfluent.com/13310839/how-to-forecast-a-firms-demand-for-employees"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Which of the following is the most widely used selection tool to determine who will be hired:",
+   "choices": {
+    "A": "Credit record",
+    "B": "Interview",
+    "C": "Training",
+    "D": "Aptitude test"
+   },
+   "answer": "B",
+   "rationale": "Interview. The interview is the actual dialogue between the prospect and the interviewer. It is the most widely used selection tool and gives the interviewer the opportunity to observe applicants personally. Some businesses administer aptitude tests and check credit records, but these are not the most widely used techniques. Training takes place after an applicant is hired.",
+   "pi": {
+    "code": "HR:356",
+    "area": "HR",
+    "text": "Select and hire new employees"
+   },
+   "sources": [
+    "Indeed. (2020, September 14). What to expect in an interview and 10 steps to prepare. Retrieved October 15, 2020, from https://www.indeed.com/career-advice/interviewing/what- to-expect-in-an-interview"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "One of the advantages to businesses of training staff is that it tends to increase",
+   "choices": {
+    "A": "feedback.",
+    "B": "operating expense.",
+    "C": "compensation.",
+    "D": "employee satisfaction."
+   },
+   "answer": "D",
+   "rationale": "Employee satisfaction. An advantage of training staff is that it tends to increase employee satisfaction. Employees who have the training to do their jobs correctly usually perform well on the job and are satisfied with their situation. If employees do not have the necessary training, they may become discouraged and unmotivated. Dissatisfied employees often are not productive because it is difficult for them to work effectively. Training may increase operating expenses which is a disadvantage of training. Training does not necessarily increase compensation or feedback.",
+   "pi": {
+    "code": "HR:392",
+    "area": "HR",
+    "text": "Train staff"
+   },
+   "sources": [
+    "McNamara, C. (n.d.). Employee training and development: Reasons and benefits. Retrieved October 15, 2020, from http://managementhelp.org/training/basics/reasons-for-training.htm"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "The two approaches supervisors may take toward disciplinary problems are",
+   "choices": {
+    "A": "peer counseling and supervisory discipline.",
+    "B": "preventive discipline and corrective discipline.",
+    "C": "remediation and disciplinary suspension.",
+    "D": "preventive discipline and corrective counseling."
+   },
+   "answer": "B",
+   "rationale": "Preventive discipline and corrective discipline. Preventive discipline involves managing people in a certain way so that behaviors which would require discipline are prevented. Corrective discipline is used to discourage further violations after infractions have already occurred. Remediation is the umbrella term which includes both forms of disciplinary action. Corrective counseling is a discussion of an infraction and may be used as part of the corrective discipline process. Peer counseling involves persons on an equal level. It may also be used to change negative behaviors. Supervisory discipline refers to the level of the employee being disciplined.",
+   "pi": {
+    "code": "HR:369",
+    "area": "HR",
+    "text": "Explain the nature of remedial action"
+   },
+   "sources": [
+    "iTeach. (2016). Three kinds of discipline. Retrieved October 15, 2020, from http://www.bilalmunawar.com/heather/5100/three_kinds_of_discipline.php"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "Why is marketing research important for companies that sell consumer products like clothing or laundry detergent?",
+   "choices": {
+    "A": "It provides consumer feedback and allows marketers to assess the level of demand for products.",
+    "B": "It allows companies to get proprietary information from competitors.",
+    "C": "It eliminates the need for other marketing activities such as sales promotions and store displays.",
+    "D": "It provides companies with clear, specific steps to improve sales."
+   },
+   "answer": "A",
+   "rationale": "It provides consumer feedback and allows marketers to assess the level of demand for products. Consumer preferences and behaviors change constantly. Marketing research gives companies insight into what consumers want and what trends are occurring so that they can create products that are popular and in-demand. While marketing research does give companies some information about competitors, it cannot reveal proprietary (secret) data or practices. Marketing research is meant to inform and guide all other marketing practices, not replace them. An effective marketing strategy involves both research and other practices such as sales promotions and store displays. Finally, research itself can only reveal problems and trends; it does not prescribe solutions or recommend courses of action. It is up to the marketers themselves to translate their findings into actionable solutions.",
+   "pi": {
+    "code": "IM:012",
+    "area": "IM",
+    "text": "Describe the need for marketing data"
+   },
+   "sources": [
+    "Business Case Studies. (2019, November 20). Using market research to support decision making. Retrieved on October 19, 2020, from https://businesscasestudies.co.uk/using- market-research-to-support-decision-making-2/#axzz34XKF3D00"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "One of the ways marketing research is used by businesses is to",
+   "choices": {
+    "A": "solve businesses' problems quickly.",
+    "B": "implement the marketing concept.",
+    "C": "create an exclusive image.",
+    "D": "obtain information in a timely fashion."
+   },
+   "answer": "B",
+   "rationale": "Implement the marketing concept. The marketing concept is a philosophy of conducting business that is based on the belief that all business activities should be aimed toward satisfying consumers' wants and needs while achieving company goals. Marketing research helps businesses implement the marketing concept by identifying consumers' wants and needs. An exclusive image is not necessarily a result of marketing research and may not be an objective of the business. Marketing research is a tool used to solve problems, which cannot usually be done quickly. Marketing research also cannot always provide information at the time the business needs it.",
+   "pi": {
+    "code": "IM:010",
+    "area": "IM",
+    "text": "Explain the nature of marketing research"
+   },
+   "sources": [
+    "LAP-IM-010—Seek and Find (Marketing Research)"
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "What kind of marketing research is being carried out when a business has someone count the cars in the shopping mall's parking lot?",
+   "choices": {
+    "A": "Informal",
+    "B": "Formal",
+    "C": "Causal",
+    "D": "Internal"
+   },
+   "answer": "A",
+   "rationale": "Informal. Marketing research can be done informally or formally. When a business pays someone to count cars, that is a form of informal research. Formal research would include not only counting the cars but questioning consumers and analyzing their responses. Causal research is marketing research that focuses on cause and effect and tests \"what if\" theories. Internal research is research carried out within the business itself.",
+   "pi": {
+    "code": "IM:010",
+    "area": "IM",
+    "text": "Explain the nature of marketing research"
+   },
+   "sources": [
+    "LAP-IM-010—Seek and Find (Marketing Research)"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "The first social group a consumer belongs to is her/his",
+   "choices": {
+    "A": "neighborhood.",
+    "B": "circle of friends.",
+    "C": "kindergarten class.",
+    "D": "family."
+   },
+   "answer": "D",
+   "rationale": "Family. The first social group a consumer belongs to is her/his family. The family has a strong influence on consumer behavior and serves as a filter for other important influences such as culture. Friends, classmates, and neighborhood circles are also social groups that affect buying behavior, but the family is the very first group a person belongs to.",
+   "pi": {
+    "code": "MK:014",
+    "area": "MK",
+    "text": "Explain factors that influence customer/client/business buying behavior"
+   },
+   "sources": [
+    "LAP-MK-014—Cause and Effect (Buying Behavior)"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "Determining the terms of a warranty is an activity associated with the __________ element of the marketing mix.",
+   "choices": {
+    "A": "promotion",
+    "B": "place",
+    "C": "price",
+    "D": "product"
+   },
+   "answer": "D",
+   "rationale": "Product. Determining the terms of a product's warranty refers to the way in which a company promises to handle product problems after the sale. The place, or distribution, element of marketing focuses on considerations in getting the selected product to the right place at the right time. The price element requires marketers to determine and adjust prices to maximize return and meet customers' perceptions of value. The promotion element of marketing involves communicating information about goods, services, images, and/or ideas to achieve a desired outcome.",
+   "pi": {
+    "code": "MP:001",
+    "area": "MP",
+    "text": "Explain the concept of marketing strategies"
+   },
+   "sources": [
+    "LAP-MP-002—Pick the Mix (Nature of Marketing Strategies)"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "Which of the following are types of products for which producers are most likely to use mass marketing:",
+   "choices": {
+    "A": "Chewing gum, local tax services, and soda",
+    "B": "Soda, personal computers, and toothpaste",
+    "C": "Toothpaste, designer handbags, and textbooks",
+    "D": "Textbooks, chewing gum, and farm equipment"
+   },
+   "answer": "B",
+   "rationale": "Soda, personal computers, and toothpaste. Mass marketing involves designing products and directing marketing activities to appeal to the whole market. Soda, personal computers, toothpaste, and chewing gum are examples of items that are mass marketed. Farm equipment, textbooks, designer handbags, and local tax services are products sold to niche markets, or very specific market segments.",
+   "pi": {
+    "code": "MP:003",
+    "area": "MP",
+    "text": "Explain the concept of market and market identification"
+   },
+   "sources": [
+    "LAP-MP-003—Have We Met? (Market Identification)"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "What is the demand for our products in this region? This is a question that a business wants to answer when it",
+   "choices": {
+    "A": "conducts a market analysis.",
+    "B": "establishes orientation programs.",
+    "C": "evaluates technology needs.",
+    "D": "develops financial standards."
+   },
+   "answer": "A",
+   "rationale": "Conducts a market analysis. A market analysis is a systematic study of the market. It is important for business to know how many members of the market want or need the business's product before it spends the money to market the product in that area. If there is little or no demand for the product in a specific geographical area or region, then it is not practical to spend money to offer and promote the product. A business does not use a market analysis to evaluate the business's technology needs or to develop financial standards. The purpose of an orientation program is to introduce new employees to their coworkers and orient them to their new work environment.",
+   "pi": {
+    "code": "MP:009",
+    "area": "MP",
+    "text": "Conduct market analysis (market size, area, potential, etc.)"
+   },
+   "sources": [
+    "Kappel, M. (2019, August 15). How to conduct a market analysis the right way. Retrieved October 19, 2020, from https://www.patriotsoftware.com/blog/accounting/how-to-conduct-a- market-analysis/"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "Gary works for a computer software company. He always keeps up on the technological advances in his industry, and he also makes sure he knows what products his competitors are developing. When Gary gathers this external information, he is participating in",
+   "choices": {
+    "A": "environmental scanning.",
+    "B": "threat appraisal.",
+    "C": "competition assessment.",
+    "D": "information collecting."
+   },
+   "answer": "A",
+   "rationale": "Environmental scanning. When Gary collects information about the environment surrounding his business, he is participating in environmental scanning. This process of gathering external information is an important part of SWOT analysis and the strategic planning process. External information can include technological advances, competitors' developments, the needs of customers, economic trends, and new laws or policies. Threat appraisal, competition assessment, and information collecting are not terms that apply to gathering external information.",
+   "pi": {
+    "code": "MP:010",
+    "area": "MP",
+    "text": "Conduct SWOT analysis for use in the marketing planning process"
+   },
+   "sources": [
+    "LAP-MP-010—Analyze This! (SWOT Analysis)"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Considering past sales and economic conditions, a firm forecasts next year's sales will decrease 6% from this year's sales. Calculate next year's sales forecast if this year's sales were $1,565,435.",
+   "choices": {
+    "A": "$1,471,508.90",
+    "B": "$1,468,580.90",
+    "C": "$1,485,905.90",
+    "D": "$1,479,850.90"
+   },
+   "answer": "A",
+   "rationale": "$1,471,508.90. A sales forecast is a prediction of future sales over a specific time frame. A firm develops a sales forecast to help owners and managers make important decisions about the business. The sales forecast affects many areas of the firm including sales, promotion, purchasing, and human resources. To calculate next year's sales forecast, first multiply this year's sales by the anticipated percentage decrease to obtain the anticipated dollar decrease ($1,565,435 X 6% [or .06] = $93,926.10). Then, subtract the anticipated dollar decrease from this year's sales to obtain next year's sales forecast ($1,565,435 − $93,926.10 = $1,471,508.90). An alternative method is to subtract the percentage decrease from 100% and multiply the answer by last year's sales (100% − 6% = 94%; $1,565,435 X 94% [or .94] = $1,471,508.90).",
+   "pi": {
+    "code": "MP:014",
+    "area": "MP",
+    "text": "Forecast sales for marketing plan"
+   },
+   "sources": [
+    "Roos, D. (2020). How sales forecasting works. Retrieved October 19, 2020, from http://money.howstuffworks.com/sales-forecasting2.htm"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "What information about customers do brokerage companies need to obtain to develop an accurate client profile?",
+   "choices": {
+    "A": "Political preference",
+    "B": "Product knowledge",
+    "C": "Social background",
+    "D": "Intelligence level"
+   },
+   "answer": "B",
+   "rationale": "Product knowledge. To develop an accurate client profile, brokerage houses need to determine if their clients are well-informed about financial products or if they are new buyers. This is important because the way brokerage houses market their products will depend on the knowledge level of their clients. If clients are unfamiliar with stocks and bonds, brokerage houses will need to spend more time educating their clients in order to make a sale. On the other hand, knowledgeable clients who understand the products might need a different type of assistance. Information about a customer's social background, political preference, and intelligence level would be difficult to obtain and not necessarily helpful in developing a profile.",
+   "pi": {
+    "code": "MP:031",
+    "area": "MP",
+    "text": "Develop customer profile"
+   },
+   "sources": [
+    "Hayes, A. (2020, March 31). Brokerage companies. Retrieved October 20, 2020, from https://www.investopedia.com/terms/b/brokerage-company.asp"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "Which of the following software is required for a computer system to be able to access web data:",
+   "choices": {
+    "A": "Video",
+    "B": "Modem",
+    "C": "Filter",
+    "D": "Browser"
+   },
+   "answer": "D",
+   "rationale": "Browser. A browser is a type of software application that allows a user to access web data. This is an important type of software for businesses that want to access the web or create their own web pages. There are several browsers available, but the most popular is Google Chrome. A modem is an internal or external computer communications device that is used to transmit information over a particular medium, such as telephone lines or television cables. Filters are computer programs that block out unwanted information. Video software is not required for a computer system to be able to access web data.",
+   "pi": {
+    "code": "NF:012",
+    "area": "NF",
+    "text": "Determine venture's information technology needs"
+   },
+   "sources": [
+    "Orgera, S. (2020, February 18). What is a web browser? Retrieved October 19, 2020, from https://www.lifewire.com/what-is-a-browser-446234"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "Companies obtain internal information about their various business activities to operate effectively by monitoring",
+   "choices": {
+    "A": "industry trends.",
+    "B": "trade publications.",
+    "C": "internal records.",
+    "D": "government statistics."
+   },
+   "answer": "C",
+   "rationale": "Internal records. Companies keep many types of internal records about their various business activities. These records might contain information about sales, agreements with vendors, financial status, etc. Management and employees use the records to make decisions about day-to-day and future actions. For example, records that indicate that sales are increasing and the company is profitable might encourage the business to decide to expand. Businesses monitor their activities on an internal basis. Trade publications, industry trends, and government statistics are examples of external data.",
+   "pi": {
+    "code": "NF:014",
+    "area": "NF",
+    "text": "Monitor internal records for business information"
+   },
+   "sources": [
+    "IRS. (n.d.). Why should I keep records? Retrieved October 15, 2020, from https://www.irs.gov/businesses/small-businesses-self-employed/why-should-i-keep-records"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "James needs to hire a bookkeeper for his growing business. To determine the new employee's salary, James obtained pay data from five companies in his industry that are similar in size. The research indicated the following: Company A pays $31,205; Company B pays $29,995; Company C pays $34,800; Company D pays $42,500; and Company E pays $36,500. James decided to set his bookkeeper's salary at $35,000. What measure of central tendency did James use to set his new employee's salary?",
+   "choices": {
+    "A": "Median",
+    "B": "Mode",
+    "C": "Range",
+    "D": "Mean"
+   },
+   "answer": "D",
+   "rationale": "Mean. The mean is a measure of central tendency. Mean is a mathematical average, which involves adding together the raw data and dividing the sum by the number of individual data. In the example, James added together all of the salaries of the companies that he researched ($31,205 + $29,995 + $34,800 + $42,500 + $36,500 = $175,000). Then, Jack divided the sum by the number of individual salaries in the set of data ($175,000 / 5 = $35,000). The mode of a set of numbers is the value that appears most often in the set. The range is the difference between the largest and the smallest number in the data set. The median is the exact middle of a data set. In the example, $34,800 is the median of the data set.",
+   "pi": {
+    "code": "NF:093",
+    "area": "NF",
+    "text": "Interpret statistical findings"
+   },
+   "sources": [
+    "Russell, D. (2020, January 23). How to calculate the mean, median, and mode. Retrieved October 15, 2020, from https://www.thoughtco.com/the-mean-median-and-mode-2312604"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "What do many businesses look for in their workplaces before establishing safety policies and procedures?",
+   "choices": {
+    "A": "Sprinkler systems",
+    "B": "Hazardous areas",
+    "C": "Surveillance cameras",
+    "D": "Electronic alarms"
+   },
+   "answer": "B",
+   "rationale": "Hazardous areas. Before establishing safety policies and procedures, it is important to survey the workplace to locate hazardous areas. Businesses need to know what areas might present a danger or hazard to employees and customers in order to develop the appropriate safety policies and procedures. Depending on the type of business, these policies and procedures might require the use of safety goggles, special clothing, etc. Once businesses have identified hazardous areas, they might decide to install sprinkler systems, surveillance cameras, or electronic alarms.",
+   "pi": {
+    "code": "OP:012",
+    "area": "OP",
+    "text": "Establish safety policies and procedures"
+   },
+   "sources": [
+    "OSHA. (n.d.). Hazard identification and assessment. Retrieved October 19, 2020, from https://www.osha.gov/shpguidelines/hazard-Identification.html"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "Which of the following is a type of intangible property that businesses often establish policies to protect:",
+   "choices": {
+    "A": "Inventory methods",
+    "B": "Production systems",
+    "C": "Trade secrets",
+    "D": "Delivery routes"
+   },
+   "answer": "C",
+   "rationale": "Trade secrets. A trade secret is undisclosed information within a particular business or industry. Since a trade secret is information, it is a type of intangible property. Businesses often establish policies to protect trade secrets because the use of those secrets sets the businesses apart from competitors. For example, a secret ingredient is a trade secret. Production systems usually are made up of tangible items such as equipment. Inventory methods and delivery routes are not types of intangible property that businesses establish policies to protect.",
+   "pi": {
+    "code": "OP:155",
+    "area": "OP",
+    "text": "Establish policies to protect company information and intangibles"
+   },
+   "sources": [
+    "Frankenfield, J. (2019, August 21). Trade secret. Retrieved October 19, 2020, from https://www.investopedia.com/terms/t/trade- secret.asp#:~:text=A%20trade%20secret%20is%20any,of%20internal%20research%20and %20development"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "Which of the following words best describes the relationship of the purchasing department to other departments in a company:",
+   "choices": {
+    "A": "Unrelated",
+    "B": "Independent",
+    "C": "Interrelated",
+    "D": "Unsupportive"
+   },
+   "answer": "C",
+   "rationale": "Interrelated. When purchasing does its job well, other departments can function properly. Purchasing, in turn, depends on other departments for information and expertise so it can do its job well. Therefore, the firm's departments can be viewed as interdependent, or interrelated.",
+   "pi": {
+    "code": "OP:015",
+    "area": "OP",
+    "text": "Explain the nature and scope of purchasing"
+   },
+   "sources": [
+    "LAP-OP-002—Buy Right (Purchasing)"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Reviewing business procedures helps a company determine if it is __________ its most important resources.",
+   "choices": {
+    "A": "presenting",
+    "B": "producing",
+    "C": "customizing",
+    "D": "maximizing"
+   },
+   "answer": "D",
+   "rationale": "Maximizing. Resources are the items or people that a company uses to make products or accomplish a goal. A company that does not use its resources wisely risks losing customers and profits, which may ultimately result in business failure. To make sure that the company is maximizing its resources, the company should periodically review its procedures and operating systems. Sometimes, procedures and systems should be changed to increase the company's efficiency. A company uses resources to produce goods and services, and it does not review procedures to make sure that it is customizing or presenting resources.",
+   "pi": {
+    "code": "OP:022",
+    "area": "OP",
+    "text": "Establish efficient operating systems"
+   },
+   "sources": [
+    "Ascolese, G. (2017, December 14). Keys to maximizing your company's resources. Retrieved October 19, 2020, from https://www.wearemarketing.com/blog/keys-to-maximizing- your-companys-resources.html"
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "Calculate a business's net profit for last year if it had income from sales of $675,500, operating expenses of $210,000, and cost of goods sold was $305,200.",
+   "choices": {
+    "A": "$370,300",
+    "B": "$255,500",
+    "C": "$160,300",
+    "D": "$465,500"
+   },
+   "answer": "C",
+   "rationale": "$160,300. Net profit is calculated by subtracting operating expenses and cost of goods sold from income. To determine net profit, first calculate gross profit by subtracting cost of goods sold from income ($675,500 − $305,200 = $370,300). Then, subtract operating expenses from the gross profit figure to calculate net profit ($370,300 − $210,000 = $160,300).",
+   "pi": {
+    "code": "OP:024",
+    "area": "OP",
+    "text": "Explain the nature of overhead/operating costs"
+   },
+   "sources": [
+    "Kokemuller, N. (2017, September 26). How do I calculate net profit? Retrieved October 15, 2020, from https://bizfluent.com/how-does-5667878-do-calculate-net-profit-.html"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "In which of the following situations might a business lose money from bad debts by failing to monitor information in its budget and make necessary adjustments:",
+   "choices": {
+    "A": "Total cash receipts are higher than usual.",
+    "B": "A large amount of accounts receivable are past due.",
+    "C": "Many customers are paying with personal checks.",
+    "D": "Credit card sales are growing in number."
+   },
+   "answer": "B",
+   "rationale": "A large amount of accounts receivable are past due. A business's budget lists projected sales figures as well as actual numbers. A business monitors this information in order to identify problem areas and make necessary adjustments. If the budget figures indicate that a large amount of accounts receivable are past due, the business knows that it has a collection problem and must take steps to obtain payment. A business that fails to monitor this type of information may lose money from bad debts because it is difficult to collect old accounts. Businesses that accept credit cards and personal checks receive cash quickly and do not lose money from bad debts. If cash receipts are high, the business is not losing money.",
+   "pi": {
+    "code": "OP:030",
+    "area": "OP",
+    "text": "Use budgets to control operations"
+   },
+   "sources": [
+    "Ward, S. (2020, July 12). What is a business budget? Retrieved October 19, 2020, from https://www.thebalancesmb.com/business-budget- 2948312#:~:text=Key%20Takeaways,and%20drives%20important%20business%20decision s.&text=Budgets%20help%20companies%20understand%20start,and%20variable%20incom e%20and%20expenses"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "Supply chain management attempts to control which of the following business activities:",
+   "choices": {
+    "A": "The buying and selling of stocks",
+    "B": "Production, shipment, and distribution of products",
+    "C": "Human resources and communications",
+    "D": "Financial planning and managerial accounting"
+   },
+   "answer": "B",
+   "rationale": "Production, shipment, and distribution of products. Supply chain management is a career area in which employees supervise the complete process of getting products into the marketplace—including the production, shipment, and distribution of products. Supply chain management does not specifically oversee the buying and selling of stocks, human resources, communications, financial planning, or managerial accounting; however, each of these business practices influences supply chain management in its own unique way.",
+   "pi": {
+    "code": "OP:303",
+    "area": "OP",
+    "text": "Discuss the nature of supply chain management"
+   },
+   "sources": [
+    "Hayes, A. (2020, July 1). Supply chain management. Retrieved October 19, 2020, from https://www.investopedia.com/terms/s/scm.asp"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "When employees review and analyze financial reports and income data from different time frames, they are",
+   "choices": {
+    "A": "influencing others' opinions.",
+    "B": "informing customers.",
+    "C": "submitting evidence.",
+    "D": "comparing data."
+   },
+   "answer": "D",
+   "rationale": "Comparing data. Business analysis is the process of investigating and evaluating a business issue, problem, process, or approach. Companies analyze different types of business activities including finances, marketing trends, sales, and production. One aspect of effective analysis involves comparing data. In many situations, comparing data from one period with similar data from another period will help a company determine if it is accomplishing its goals or if it needs to make adjustments to accomplish its goals. When employees are reviewing and analyzing financial reports and income data, they are not informing customers, submitting evidence, or influencing others' opinions.",
+   "pi": {
+    "code": "OP:327",
+    "area": "OP",
+    "text": "Discuss the nature of business analysis"
+   },
+   "sources": [
+    "Netmind. (2020). Essential skills for business analysis. Retrieved October 19, 2020, from https://netmind.net/product/essential-skills-for-business-analysis/"
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "To remain competitive in the marketplace, a company implements processes to identify its internal strengths and weaknesses and its external opportunities and threats. What type of business analysis is the company conducting?",
+   "choices": {
+    "A": "Financial leverage",
+    "B": "SWOT",
+    "C": "PERT",
+    "D": "Resource allocation"
+   },
+   "answer": "B",
+   "rationale": "SWOT. A SWOT analysis is a marketing tool that systematically investigates a business's strengths, weaknesses, opportunities, and threats. Conducting a SWOT analysis can help a company determine what it needs to do to act on opportunities, build on its existing strengths, reduce threats, and improve or correct weaknesses. This, in turn, will help the business remain competitive in the marketplace. PERT is the acronym for program evaluation and review technique, which is a method (flowchart) that businesses often use to coordinate product development activities. Financial leverage refers to the tools that a business has to increase its wealth or assets. Resource allocation is the ways in which a business uses its employees' skills, funds, supplies, and equipment.",
+   "pi": {
+    "code": "OP:327",
+    "area": "OP",
+    "text": "Discuss the nature of business analysis"
+   },
+   "sources": [
+    "Vitez, O. (2020, October 8). What are the different types of business analysis tools? Retrieved October 19, 2020, from http://www.wisegeek.com/what-are-the-different-types-of- business-analysis-tools.htm"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "When a company uses process thinking to design a process, it should make sure that the process has",
+   "choices": {
+    "A": "a deadline.",
+    "B": "a goal.",
+    "C": "multiple process owners.",
+    "D": "an unlimited scope."
+   },
+   "answer": "B",
+   "rationale": "A goal. Businesses use process thinking to define and develop a system to accomplish a specific goal or task. Every process should have a goal, and its outputs should be measured against that goal. Each individual process should also support the overall goals of an organization. A process doesn't have a specific deadline, since it is a technique used to achieve goals and meet deadlines. Each business process should have a single owner who is responsible for the output and functionality of the process. A business process should have a clearly defined, limited scope.",
+   "pi": {
+    "code": "OP:474",
+    "area": "OP",
+    "text": "Discuss business process thinking and its impact"
+   },
+   "sources": [
+    "Pearson, S. (2020). Importance of process thinking in business management. Retrieved October 19, 2020, from https://tallyfy.com/process-thinking/"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "A complicated, labor-intensive manufacturing process is limited by the number of hours that an employee can work without becoming fatigued. This is an example of how __________ factors influence process design.",
+   "choices": {
+    "A": "human",
+    "B": "technology",
+    "C": "regulatory",
+    "D": "environmental"
+   },
+   "answer": "A",
+   "rationale": "Human. People have a big impact on business processes. Stress, fatigue, and morale all influence how successful a process will be. When designing a business process, therefore, companies should consider how human factors will affect the process. Technology, regulations, and the environment surrounding the company or employee also impact business processes; however, this example best demonstrates how human factors impact process design.",
+   "pi": {
+    "code": "OP:475",
+    "area": "OP",
+    "text": "Describe the factors that influence business process design"
+   },
+   "sources": [
+    "Taylor, H. (2017, September 26). Factors that affect process design. Retrieved October 19, 2020, from https://bizfluent.com/list-7444011-factors-affect-process-design.html"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "For 15 years, Larson Recruiting has operated the same database of potential employees for temporary employment positions nationwide. When company management realized that the database software had become slow and ineffective, however, the company decided to change its process for recording recruitment data. This example demonstrates which of the following reasons for business process change:",
+   "choices": {
+    "A": "To satisfy employee demands",
+    "B": "To reduce costs",
+    "C": "To increase profitability",
+    "D": "To improve performance"
+   },
+   "answer": "D",
+   "rationale": "To improve performance. There are several reasons why a business may choose to change its business processes, including to improve performance, reduce costs, increase profitability, or even satisfy employee demands. However, this example best demonstrates a company changing a process to improve the overall performance of its recruitment strategy.",
+   "pi": {
+    "code": "OP:476",
+    "area": "OP",
+    "text": "Explain the causes of business process changes"
+   },
+   "sources": [
+    "The Hackett Group. (2020). Enabling business process change. Retrieved October 19, 2020, from https://www.thehackettgroup.com/business-process-change/"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "A business owner who plans to exit his/her business venture by selling it to another company needs to develop the business in a way that",
+   "choices": {
+    "A": "creates value for potential buyers.",
+    "B": "allows her/him to maintain control after the purchase.",
+    "C": "appeals to a specific company.",
+    "D": "will generate regular income for him/her after the purchase."
+   },
+   "answer": "A",
+   "rationale": "Creates value for potential buyers. A business owner who plans to sell his/her company should develop products, employees, and business strategies that will appeal to future buyers. When a business owner sells his/her business to another company, s/he typically gives up control and no longer earns personal income from it. Developing a business to appeal to one specific company is an ill-advised business strategy because it severely limits the number of potential buyers.",
+   "pi": {
+    "code": "EN:037",
+    "area": "EN",
+    "text": "Develop exit strategies"
+   },
+   "sources": [
+    "Robbins, S. (2020). Exit strategies for your business. Retrieved October 19, 2020, from https://www.entrepreneur.com/article/78512"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "What is a proactive strategy a company can use to help prevent its customers' private information from being exposed to the dangers of a data breach?",
+   "choices": {
+    "A": "Deal with data breaches immediately",
+    "B": "Maintain personal data forever",
+    "C": "Avoid collecting unnecessary data",
+    "D": "Train employees how to handle data breaches"
+   },
+   "answer": "C",
+   "rationale": "Avoid collecting unnecessary data. Avoiding the collection of unnecessary data is a proactive strategy that a company can use to prevent customers' private information from being exposed to the dangers of a data breach. Personal data should be destroyed when they are no longer needed in order to eliminate the risk of exposure or loss. Dealing with data breaches immediately and training employees on how to handle them do not prevent data breaches from occurring.",
+   "pi": {
+    "code": "OP:473",
+    "area": "OP",
+    "text": "Evaluate strategies for protecting business' digital assets (e.g., website, social media, email, etc.), customer data, and other protected information"
+   },
+   "sources": [
+    "National Cyber Security Alliance. (2015, October 5). Small and midsized businesses learn to protect their digital assets during national cyber security awareness month. Retrieved October 19, 2020, from https://staysafeonline.org/press-release/small-midsized-businesses- protect-digital-assets/"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "When the LXT Audio-Book Company was founded 15 years ago, its target market was blind and visually impaired individuals who enjoyed listening to nonfiction audiobooks. Recently, though, the company has begun marketing these same audiobooks as \"learning solutions\" for individuals with dyslexia and other learning disabilities. This is an example of __________ innovation.",
+   "choices": {
+    "A": "product",
+    "B": "positioning",
+    "C": "process",
+    "D": "paradigm"
+   },
+   "answer": "B",
+   "rationale": "Positioning. Innovation is the lifeblood of business, helping firms to stay competitive and to move forward. There are four specific types of innovation: product, process, positioning, and paradigm. Product innovation involves the development of totally new or improved products. Process innovation involves improving some aspect of a process (e.g., manufacturing process). Positioning innovation involves identifying new, different ways to position a product or a company. LXT capitalized on positioning innovation by finding a different way to position its audiobooks in the marketplace. Paradigm innovation is a shift in the way of thinking that causes change.",
+   "pi": {
+    "code": "PD:126",
+    "area": "PD",
+    "text": "Explain the need for innovation skills"
+   },
+   "sources": [
+    "LAP-PD-126—Ideas in Action (Innovation Skills)"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "Which of the following best describes the purpose of corporate governance:",
+   "choices": {
+    "A": "To make hiring and firing decisions for entry-level employees",
+    "B": "To create a favorable image for the company",
+    "C": "To ensure that companies are held to high ethical standards",
+    "D": "To improve relations with company stockholders"
+   },
+   "answer": "C",
+   "rationale": "To ensure that companies are held to high ethical standards. Corporate governance is important because it holds companies accountable for their behavior and helps organizations avoid financial, legal, and ethical pitfalls. The purpose of corporate governance is not to create a favorable image for the company, to make hiring and firing decisions for entry-level employees, or to improve relations with company stockholders.",
+   "pi": {
+    "code": "PD:213",
+    "area": "PD",
+    "text": "Discuss the importance of corporate governance in business"
+   },
+   "sources": [
+    "Reference. (2020, April 13). Why is corporate governance important? Retrieved October 19, 2020, from https://www.reference.com/business-finance/corporate-governance-important- 6f7173fe92e0b495#"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "Internal audits are used by __________, while external audits are used by __________.",
+   "choices": {
+    "A": "creditors; management",
+    "B": "stakeholders; employees",
+    "C": "management; stakeholders",
+    "D": "employees; competitors"
+   },
+   "answer": "C",
+   "rationale": "Management; stakeholders. Internal audits are performed for management within a company to analyze practices and examine risks. External audits are done by outside firms and are used by stakeholders such as investors, creditors, and lenders. External audits are generally not used by employees, management, or competitors. Internal audits are not used by stakeholders or creditors.",
+   "pi": {
+    "code": "PD:214",
+    "area": "PD",
+    "text": "Describe the components of a well-governed company (e.g., board of directors, reporting, transparency, internal and external audit functions)"
+   },
+   "sources": [
+    "Bragg, S. (2019, July 9). The difference between internal and external audits. Retrieved October 19, 2020, from http://www.accountingtools.com/questions-and-answers/the- difference-between-internal-and-external-audits.html"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "Which of the following situations is an example of a public relations activity:",
+   "choices": {
+    "A": "Colleen calls a prospective customer to try to schedule a product demonstration.",
+    "B": "Evan coordinates an upcoming sales promotion with the company's purchasing manager.",
+    "C": "Jana prepares a press release about her firm's new licensing agreement with a large company.",
+    "D": "Eli reviews a report to determine which clients have overdue payments due on their accounts."
+   },
+   "answer": "C",
+   "rationale": "Jana prepares a press release about her firm's new licensing agreement with a large company. The public relations department is the area of the business that is responsible for establishing good relations between the business and the public. Public relations staff members are responsible for developing and distributing press releases. Press releases include newsworthy information about the business and are provided to the media to obtain publicity. Businesses often distribute press releases to announce new products, employee promotions, mergers, awards, licensing agreements, etc. Sales promotion is a product-promotion activity. Calling on prospective customers to schedule product demonstrations is a sales activity. Reviewing an overdue-accounts report is an accounting activity.",
+   "pi": {
+    "code": "PR:252",
+    "area": "PR",
+    "text": "Identify types of public-relations activities"
+   },
+   "sources": [
+    "Agility PR Solutions. (2020). Public relations activities. Retrieved October 19, 2020, from https://www.agilitypr.com/resources/pr-glossary/public-relations-activities/"
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "When monitoring progress in achieving organizational goals, it's important to evaluate objectives that are",
+   "choices": {
+    "A": "measurable.",
+    "B": "vague.",
+    "C": "flexible.",
+    "D": "implied."
+   },
+   "answer": "A",
+   "rationale": "Measurable. When monitoring progress in achieving organizational goals, it's important to evaluate objectives that are measurable. In business, what gets measured gets managed. Objectives that are vague, flexible, or implied will make it difficult to monitor and measure progress.",
+   "pi": {
+    "code": "PD:257",
+    "area": "PD",
+    "text": "Monitor progress in achieving organizational goals"
+   },
+   "sources": [
+    "Robbins, S. (2019, December 17). How to measure progress and achieve goals. Retrieved October 19, 2020, from https://www.quickanddirtytips.com/productivity/project- management/how-to-measure-progress-achieve-goals"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "After considering all the factors that affect the pricing of a product, a company is ready to set its __________ price.",
+   "choices": {
+    "A": "discount",
+    "B": "exchange",
+    "C": "wholesale",
+    "D": "equilibrium"
+   },
+   "answer": "B",
+   "rationale": "Exchange. Exchange price is the amount of money that the buyer is willing to pay and the seller is willing to accept for a good or service. In other words, exchange price is the selling price. Exchange prices should be realistic, flexible, and competitive. Whether these prices are discount or wholesale prices would depend upon the type of company. Equilibrium price is the price at which the quantity of a good that buyers want to buy and the quantity that sellers are willing to sell at a certain price are exactly equal. This price seldom exists in the marketplace.",
+   "pi": {
+    "code": "PI:001",
+    "area": "PI",
+    "text": "Explain the nature and scope of the pricing function"
+   },
+   "sources": [
+    "LAP-PI-001—The Price Is Right (Nature of Pricing)"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "A business's fixed expenses are best described as expenses that are not",
+   "choices": {
+    "A": "included in the operating budget.",
+    "B": "required to operate a business.",
+    "C": "incurred on a regular basis.",
+    "D": "affected by changes in sales volume."
+   },
+   "answer": "D",
+   "rationale": "Affected by changes in sales volume. Fixed expenses are operating expenses that do not go up or down with changes in sales volume but remain the same over time. They are required to run the business, incurred on a regular basis, and would be included in the operating budget.",
+   "pi": {
+    "code": "PI:002",
+    "area": "PI",
+    "text": "Explain factors affecting pricing decisions"
+   },
+   "sources": [
+    "Averkamp, H. (2020). What is a fixed expense? Retrieved October 19, 2020, from https://www.accountingcoach.com/blog/what-is-a-fixed-expense"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "What is the purpose of sales-oriented pricing objectives?",
+   "choices": {
+    "A": "To guarantee the survival of the business",
+    "B": "To create profits for the business",
+    "C": "To increase the return on investment",
+    "D": "To increase the total amount of sales income"
+   },
+   "answer": "D",
+   "rationale": "To increase the total amount of sales income. The purpose of sales-oriented pricing objectives is to increase the total amount of income from sales. There are two ways a business can do this. One way is to charge low prices in an effort to increase the volume of sales. The alternative is to charge high prices in an effort to increase the dollar value of its sales. The purpose of profit-oriented pricing objectives is focused on creating profits for the business. Some of the objectives a business might achieve through profit-oriented pricing include survival of the business and return on investment.",
+   "pi": {
+    "code": "PI:002",
+    "area": "PI",
+    "text": "Explain factors affecting pricing decisions"
+   },
+   "sources": [
+    "McCormick, M. (2017, August 3). Why pricing objectives are fundamental to business success. Retrieved October 19, 2020, from https://blog.blackcurve.com/why-pricing- objectives-are-fundamental"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "What might decrease if a business adds an inappropriate item to the product mix?",
+   "choices": {
+    "A": "Profits",
+    "B": "Expenses",
+    "C": "Prices",
+    "D": "Salaries"
+   },
+   "answer": "A",
+   "rationale": "Profits. A business might experience a decrease in profits if it adds an inappropriate item to the product mix. An inappropriate item might compete with the original goods, which would cause sales of the original goods to decline and sales for the new item to be less than expected. Businesses should make sure that their product mix is appropriate in order to increase sales and profits. Expenses are the monies that a business spends. Prices are the amounts of money paid for a good, service, or resource. Salaries are money payments for labor.",
+   "pi": {
+    "code": "PM:003",
+    "area": "PM",
+    "text": "Explain the concept of product mix"
+   },
+   "sources": [
+    "LAP-PM-003—Mix and Match (The Nature of the Product Mix)"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "A law office might provide which of the following extra services to its clients:",
+   "choices": {
+    "A": "Advice",
+    "B": "Counsel",
+    "C": "Credit",
+    "D": "Advocacy"
+   },
+   "answer": "C",
+   "rationale": "Credit. Many businesses offer their clients (customers) extended credit or payment plans. Credit is an extra service that businesses offer rather than a service that a business might sell. For example, a law office sells legal services but may allow its clients to pay for those services over a period of time. Advice, counsel, and advocacy are types of legal services for which law offices charge their clients rather than extra services.",
+   "pi": {
+    "code": "PM:036",
+    "area": "PM",
+    "text": "Determine services to provide customers"
+   },
+   "sources": [
+    "Diffactory. (2016, November 30). Grow your business by offering additional products and services. Retrieved October 19, 2020, from https://www.diffactory.com/grow-business- offering-additional-products-services/"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "Can a lack of customer service cost a business money?",
+   "choices": {
+    "A": "No, because customer service is obsolete and unnecessary.",
+    "B": "Yes, because people who want good customer service often become loyal customers.",
+    "C": "Yes, because costly sales personnel can be replaced by good customer service.",
+    "D": "No, because customer service has little effect on patronage."
+   },
+   "answer": "B",
+   "rationale": "Yes, because people who want good customer service often become loyal customers. Loyal customers are repeat customers, which leads to stable or increased sales. By not offering certain services, the business runs the risk of losing customers to the competition. Customer service cannot replace sales personnel and is not obsolete. It is necessary to maintain patronage and build new customer relationships.",
+   "pi": {
+    "code": "PM:013",
+    "area": "PM",
+    "text": "Explain the role of customer service in positioning/image"
+   },
+   "sources": [
+    "LAP-PM-001—Customer Service Supersized (The Role of Customer Service in Positioning/Image)"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "“Our product works great!” is an example of a USP that is not __________ enough.",
+   "choices": {
+    "A": "desirable",
+    "B": "urgent",
+    "C": "fulfillable",
+    "D": "specific"
+   },
+   "answer": "D",
+   "rationale": "Specific. “Our product works great!” is an example of a USP that is not specific enough. Vague unique selling propositions cannot work. You must communicate the specific benefit customers will receive from giving you their business. This USP may be considered urgent, fulfillable, and desirable, but it needs to be more specific to work successfully.",
+   "pi": {
+    "code": "PM:272",
+    "area": "PM",
+    "text": "Identify company's unique selling proposition"
+   },
+   "sources": [
+    "LAP-PM-272—Stand Out (Unique Selling Proposition)"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "Why is it a good idea to use different components—advertising, publicity, sales promotion, and personal selling—in a promotional campaign?",
+   "choices": {
+    "A": "Some components are more effective in communicating than others, so using several will help the balance.",
+    "B": "Some promotional elements are easier to implement than others and will generate a higher return.",
+    "C": "Each different component plays a distinct role, whether informing, persuading, or reminding.",
+    "D": "Consumers will usually respond only to certain promotional components, so using a mix will help the overall response."
+   },
+   "answer": "C",
+   "rationale": "Each different component plays a distinct role, whether informing, persuading, or reminding. No one promotional component can communicate with all audience segments in all ways. Each type of promotional element communicates in a different fashion and complements the other elements. One promotional component is not more effective across the board than the others. Instead, in certain situations some are more effective. That's why a promotional mix will maximize communications efforts. Different consumers respond in different ways to different messages and different promotional components—another reason a mix of promotional elements will help get the best response possible. While some elements can be easier to implement in some situations, it is not a general rule of thumb. Nor do some elements generate a higher \"return\" than others, especially since the effectiveness of each promotional element is evaluated differently.",
+   "pi": {
+    "code": "PR:001",
+    "area": "PR",
+    "text": "Explain the role of promotion as a marketing function"
+   },
+   "sources": [
+    "Roth, L. (2020). Promotional mix elements and examples: An actionable guide. Retrieved October 19, 2020, from https://blog.alexa.com/promotional-mix-elements/"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "A local pizza place gives you a magnet that includes its logo, website, and phone number. This is an example of",
+   "choices": {
+    "A": "directory advertising.",
+    "B": "specialty media.",
+    "C": "product placement.",
+    "D": "a spectacular."
+   },
+   "answer": "B",
+   "rationale": "Specialty media. Specialty media is a type of \"other\" media that features a business's logo, is useful, and is given away freely. A magnet featuring a business's logo, website, and phone number is considered specialty media. Directory advertising includes promotional messages found in directories of a general nature such as the Yellow Pages or in specialized listings of companies in an industry. Product placement is a type of \"other\" media that uses products as props in movies, television shows, and video games. A spectacular is a type of out-of-home advertisement built to order and often designed with neon lights or moving parts.",
+   "pi": {
+    "code": "PR:007",
+    "area": "PR",
+    "text": "Explain types of advertising media"
+   },
+   "sources": [
+    "LAP-PR-003—Ad-quipping Your Business (Types of Advertising Media)"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "Alexandria has been using Look-So-Good cosmetics for several years and would not consider changing brands. In fact, Alexandria likes the cosmetics so much that she has become an advocate for the cosmetic company. She tells everyone about the features and benefits of Look-So-Good products and encourages them to try the cosmetics. What type of word-of-mouth marketing is Alexandria using?",
+   "choices": {
+    "A": "Organic marketing",
+    "B": "Mobile marketing",
+    "C": "Shill marketing",
+    "D": "Virtual marketing"
+   },
+   "answer": "A",
+   "rationale": "Organic marketing. Word-of-mouth promotion occurs when customers tell others about their satisfaction with the business. Organic word-of-mouth promotion occurs naturally. Because customers are satisfied with the business and its products, they enthusiastically tell others about their satisfaction in the course of normal conversation. In some situations, customers trust and like the product so much that they become product advocates—putting in a good word whenever and wherever they can. Virtual marketing involves communicating product information via the internet. Mobile marketing involves communicating information via mobile devices and networks (e.g., smartphones). Shill marketing involves employing people to pose as customers who are satisfied with a business's product using word-of-mouth techniques. Shill marketing is unethical behavior, and in some jurisdictions, it is an illegal practice.",
+   "pi": {
+    "code": "PR:247",
+    "area": "PR",
+    "text": "Describe word-of-mouth channels used to communicate with targeted audiences"
+   },
+   "sources": [
+    "Warren, M. (2020). Word of mouth marketing in 2020: How to create a strategy for social media buzz & skyrocket referral sales. Retrieved October 19, 2020, from https://www.bigcommerce.com/blog/word-of-mouth-marketing/#what-is-word-of-mouth- marketing"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "Postcards, catalogs, and sales letters are forms of",
+   "choices": {
+    "A": "mass communication.",
+    "B": "publicity.",
+    "C": "direct mail.",
+    "D": "public relations."
+   },
+   "answer": "C",
+   "rationale": "Direct mail. Direct mail is a promotional medium that comes to consumers' homes and businesses in the form of letters, catalogs, postcards, faxes, and folders. Publicity is any nonpersonal presentation of ideas, goods, or services that is not paid for by the company or individual that benefits from or is harmed by it. Television and radio commercials and newspaper and magazine advertisements are examples of mass communication, which consists of nonpersonal promotional messages. The function of business designed to establish good relations between the business and the public is public relations.",
+   "pi": {
+    "code": "PR:089",
+    "area": "PR",
+    "text": "Explain the nature of direct marketing channels"
+   },
+   "sources": [
+    "Lesko, B. (2019, April 16). What is direct mail marketing? Retrieved October 19, 2020, from https://www.themailshark.com/resources/articles/what-is-direct-mail-marketing/"
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "Which of the following are communication channels that businesses often use when engaging in the push promotion strategy:",
+   "choices": {
+    "A": "Mass advertising and coupons",
+    "B": "Mass advertising and trade shows",
+    "C": "Trade advertising and pricing",
+    "D": "Trade advertising and trade shows"
+   },
+   "answer": "D",
+   "rationale": "Trade advertising and trade shows. Sales promotion encompasses promotional activities other than advertising, personal selling, and publicity. Depending on their target markets, businesses use different types of sales-promotion strategies to stimulate sales. When a business uses the push sales-promotion strategy, it is attempting to move or push the product through the distribution channel to the end user. To do this, businesses use sales-promotion techniques (e.g., discount coupons and rebates) to provide channel members with incentives to sell the products to their customers, who are often the end users. Businesses often use trade advertising and trade shows to inform channel members about their products and sales promotions. If a business uses a pull strategy, it is likely to use mass advertising communication channels (e.g., national television commercials) to reach the target market. Pricing is a marketing function that involves determining and adjusting prices to maximize returns and to meet customers' perceptions of value.",
+   "pi": {
+    "code": "PR:249",
+    "area": "PR",
+    "text": "Identify communications channels used in sales promotion"
+   },
+   "sources": [
+    "QuickBooks. (2019). What are push & pull promotional strategies? Retrieved October 19, 2020, from https://quickbooks.intuit.com/ca/resources/marketing/push-and-pull-promotional- strategy/"
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "A food manufacturer just released a new product. The company's public relations department writes an article about the health benefits of the product and includes recipes and photos. A cooking magazine prints the article in its pages for a cost. What PR tool is this company using?",
+   "choices": {
+    "A": "A podcast",
+    "B": "A matte release",
+    "C": "Philanthropy",
+    "D": "Crisis management"
+   },
+   "answer": "B",
+   "rationale": "A matte release. Matte releases are articles PR teams generate for placement in print or online publications. A food manufacturer might submit an article that features recipes involving their product. Podcasts are digital audio files that can be used for public relations activities. Crisis management is the process PR departments use to deal with a sudden negative emergency. A matte release of this type would likely not be considered philanthropy.",
+   "pi": {
+    "code": "PR:250",
+    "area": "PR",
+    "text": "Explain communications channels used in public-relations activities"
+   },
+   "sources": [
+    "Turgeon, V. (2020, July 29). What is a MAT release? Retrieved October 19, 2020, from https://www.brandpoint.com/blog/what-is-a-mat-release/"
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "Internal and external controls, policies, and guidelines for reaching goals while meeting stakeholders' needs are all common elements of",
+   "choices": {
+    "A": "public relations strategies.",
+    "B": "corporate governance structures.",
+    "C": "legal regulations for businesses.",
+    "D": "nondisclosure agreements."
+   },
+   "answer": "B",
+   "rationale": "Corporate governance structures. An effective corporate governance strategy combines controls, policies, and guidelines to ensure that the organization is reaching its objectives while meeting its stakeholders' needs. Common examples of controls, policies, and guidelines include performance measurement systems, audits, separation of power within the governance structure, and clearly defined communication lines. Controls and policies can also be external, such as legal regulations for business. Policies and guidelines are also important for driving an organization toward its goals. Controls, policies, and guidelines are not necessarily the primary elements of public relations strategies, legal regulations for businesses, or nondisclosure agreements.",
+   "pi": {
+    "code": "PD:302",
+    "area": "PD",
+    "text": "Identify the factors that impact governance structures"
+   },
+   "sources": [
+    "Davoren, J. (2020). Three types of corporate governance mechanisms. Retrieved October 19, 2020, from https://smallbusiness.chron.com/three-types-corporate-governance- mechanisms-66711.html"
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "A proofreader making sure every word in a document is spelled correctly is an example of quality management at which of the following levels:",
+   "choices": {
+    "A": "Departmental",
+    "B": "Executive",
+    "C": "Managerial",
+    "D": "Job/Performance"
+   },
+   "answer": "D",
+   "rationale": "Job/Performance. A proofreader making sure that every word in a document is spelled correctly is an example of quality management at the job/performance level. Proofreading is this employee's job, and s/he is creating a quality product. The leadership (or managerial) level refers to top management and the company's overall goals and plans, which includes the executive level. The departmental level refers to the company's departments serving each other as internal customers.",
+   "pi": {
+    "code": "QM:001",
+    "area": "QM",
+    "text": "Explain the nature of quality management"
+   },
+   "sources": [
+    "LAP-QM-001—Keep It Quality (Nature of Quality Management)"
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "Why does a company need to have clearly stated business objectives to accurately identify risk?",
+   "choices": {
+    "A": "Having clearly stated business objectives makes it easier to identify the actual importance of specific risks.",
+    "B": "Clearly stated business objectives determine whether the company will achieve the desired amount of profit.",
+    "C": "Developing clearly stated business objectives is the main activity of designing an overall risk management strategy.",
+    "D": "Clearly stated business objectives can effectively eliminate all identified business risks."
+   },
+   "answer": "A",
+   "rationale": "Having clearly stated business objectives makes it easier to identify the actual importance of specific risks. Risk management involves identifying, analyzing, and evaluating potential risks so they can be effectively managed. When a company's business objectives are clearly stated, it is easier to identify how important a specific risk is. Achieving a desired amount of profit is dependent on many factors and is not achieved solely by identifying risk or developing clearly stated business objectives. Developing clearly stated business objectives is just one activity involved in designing an overall risk management strategy. An overall risk management strategy is a complex and strategic business management tool that has many important components (e.g., risk assessment matrix analysis and formal contingency plans) to reduce actual risks. Since business risks are an inherent part of conducting business, it is impossible to eliminate them—no matter how clearly stated the company's business objectives are.",
+   "pi": {
+    "code": "RM:044",
+    "area": "RM",
+    "text": "Discuss the relationship between risk and business objectives"
+   },
+   "sources": [
+    "Moore, A. (2016, November 16). Risk management: Alignment to the business objectives. Retrieved October 19, 2020, from https://www.linkedin.com/pulse/risk-management- alignment-business-objectives-andrew-moore"
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "Because __________ measures of risk can be too general, it is also useful to perform __________ assessments of risk.",
+   "choices": {
+    "A": "quantitative; qualitative",
+    "B": "qualitative; quantitative",
+    "C": "preventative; responsive",
+    "D": "responsive; preventative"
+   },
+   "answer": "B",
+   "rationale": "Qualitative; quantitative. Qualitative analysis of risks measures the probability of a risk occurring. Quantitative risk analysis is more precise and assigns numbers to risks based on data reported. Qualitative risk analysis is more general, whereas quantitative risk assessment helps go more in depth and offer a more valid way to make decisions. Risk assessments are generally not categorized as preventative or responsive.",
+   "pi": {
+    "code": "RM:059",
+    "area": "RM",
+    "text": "Explain ways to assess risk"
+   },
+   "sources": [
+    "Hillestad, B. (2018, January 4). Risk assessment: Qualitative vs quantitative. Retrieved October 19, 2020, from https://sbscyber.com/resources/risk-assessment-qualitative-vs- quantitative#:~:text=A%20quantitative%20risk%20assessment%20focuses,the%20knowledg e%20of%20the%20assessor.&text=In%20many%20cases%2C%20you%20can,enhance%2 0an%20existing%20risk%20assessment"
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "Which of the following is a benefit of implementing enterprise risk management (ERM):",
+   "choices": {
+    "A": "Improved sales in previously sluggish categories",
+    "B": "Increased confidence from company stakeholders",
+    "C": "Fewer expenses related to public relations",
+    "D": "Increased performance variability"
+   },
+   "answer": "B",
+   "rationale": "Increased confidence from company stakeholders. Companies that implement enterprise risk management (ERM) are more likely to enjoy confidence from their shareholders and other stakeholders. ERM sends a strong signal to shareholders that the organization is taking risk management seriously. ERM can provide assurance to management, the board of directors, and shareholders that all possible steps are being taken to manage and prevent risk. Improved sales and decreased expenses in public relations are not guaranteed when implementing ERM. Ideally, ERM would result in less performance variability—meaning that the organization's performance would remain consistently high.",
+   "pi": {
+    "code": "RM:062",
+    "area": "RM",
+    "text": "Discuss the nature of enterprise risk management (ERM)"
+   },
+   "sources": [
+    "Kenton, W. (2020, September 17). Enterprise risk management (ERM). Retrieved October 19, 2020, from https://www.investopedia.com/terms/e/enterprise-risk- management.asp#:~:text=Enterprise%20risk%20management%20(ERM)%20is,an%20organ ization's%20operations%20and%20objectives"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "Sara works as a salesperson at a local car dealership. She knows first impressions matter, so she always comes to work well dressed and groomed. This shows that Sara believes in maintaining her",
+   "choices": {
+    "A": "communication skills.",
+    "B": "self-confidence.",
+    "C": "creativity.",
+    "D": "personal appearance."
+   },
+   "answer": "D",
+   "rationale": "Personal appearance. First impressions are important: A well-dressed and groomed salesperson can make a good first impression. By developing self-confidence, a salesperson can help customers have faith in the business. Communication skills involve expressing yourself clearly, and creativity is used in finding new and improved ways to sell your products.",
+   "pi": {
+    "code": "SE:017",
+    "area": "SE",
+    "text": "Explain the nature and scope of the selling function"
+   },
+   "sources": [
+    "LAP-SE-017—Sell Away (The Nature and Scope of Selling)"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "Which of the following terms best describes an ethical manager who makes decisions about employees by considering only their performance:",
+   "choices": {
+    "A": "Cooperative",
+    "B": "Prejudiced",
+    "C": "Inferior",
+    "D": "Fair"
+   },
+   "answer": "D",
+   "rationale": "Fair. Ethics are the basic principles that govern a person's behavior. A manager who shows impartiality and has the ability to make judgments without showing favoritism or demonstrating self-interest is exhibiting fair behavior. A person is prejudiced when s/he has an opinion or makes a judgment based on feeling or hearsay. An inferior attitude is an outlook of people who believe that they are less worthy than the people around them. Being cooperative means being able to get along with another person.",
+   "pi": {
+    "code": "SM:002",
+    "area": "SM",
+    "text": "Explain the nature of managerial ethics"
+   },
+   "sources": [
+    "Imani, F. (2020). How to treat employees fairly in the workplace. Retrieved October 19, 2020, from http://work.chron.com/treat-employees-fairly-workplace-3070.html"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "Which of the following is a price-related question that a business might ask in order to adjust its marketing mix in response to environmental changes:",
+   "choices": {
+    "A": "What credit terms should we offer customers?",
+    "B": "How will technology affect our choice of media?",
+    "C": "What channels of distribution do competitors use?",
+    "D": "Should we consider the lifestyles of the target market?"
+   },
+   "answer": "A",
+   "rationale": "What credit terms should we offer customers? This is a price-related question because it is related to the options to be offered customers in paying for their purchases. Environmental changes such as downturns in the economy that leave consumers short of cash may make offering credit necessary to the continued operation of the business. Asking how technology will affect the choice of media is a promotion-related question. Asking whether the lifestyles of the target market should be considered is a product-related question. Asking what channels of distribution competitors use is a place-related question.",
+   "pi": {
+    "code": "SM:011",
+    "area": "SM",
+    "text": "Explain external planning considerations"
+   },
+   "sources": [
+    "Sherman, F. (2019, February 12). The effects of a change in business environment on strategic planning. Retrieved October 19, 2020, from https://smallbusiness.chron.com/effects-change-business-environment-strategic-planning- 4708.html"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "One of William's business goals is to increase customer satisfaction by 15%. What is one measure that William could use to assess his progress toward that goal?",
+   "choices": {
+    "A": "Number of product returns",
+    "B": "Level of employee turnover",
+    "C": "Cost of marketing efforts",
+    "D": "Number of touchpoints"
+   },
+   "answer": "A",
+   "rationale": "Number of product returns. An organization's balanced scorecard should include multiple business goals and measures that can be used to assess progress toward those goals. If one of those goals is to increase customer satisfaction by 15%, an effective measure of progress toward that goal is the number of product returns. As the business increases its customers' satisfaction with its goods and services, the number of product returns should decrease—because satisfied customers are happy with their purchases and less likely to return or exchange the items. Although increased marketing efforts, more touchpoints, and less employee turnover may increase customer satisfaction, they are not effective measures of the resulting customer satisfaction.",
+   "pi": {
+    "code": "SM:027",
+    "area": "SM",
+    "text": "Identify and benchmark key performance indicators (e.g., dashboards, scorecards)"
+   },
+   "sources": [
+    "Twin, A. (2020, August 15). Key performance indicators (KPIs). Retrieved October 19, 2020, from https://www.investopedia.com/terms/k/kpi.asp#:~:text=Key%20performance%20indicators% 20(KPIs)%20refer,businesses%20within%20the%20same%20sector"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "Before Allison opened her bakery two years ago, she wanted to ensure that the baked goods would always have consistent quality, so she documented all of the recipes, steps, and processes needed to produce each baked good. What did Allison develop to help her business run smoothly?",
+   "choices": {
+    "A": "A sampling plan",
+    "B": "A distribution schedule",
+    "C": "An action plan",
+    "D": "An employee schedule"
+   },
+   "answer": "C",
+   "rationale": "An action plan. An action plan contains the specific tactics a business will use to carry out an activity. In this situation, Allison developed an operations action plan because she documented the specific steps that need to be performed to produce the baked goods that she sells. A distribution schedule is a timeline for distributing goods and services. A sampling plan is an outline for the sampling process to ensure that a truly representative sample of the population can be drawn in the most efficient way possible with the lowest potential for error. An employee schedule is a timeline that details the shifts that employees work for a specific time frame.",
+   "pi": {
+    "code": "SM:012",
+    "area": "SM",
+    "text": "Develop action plans"
+   },
+   "sources": [
+    "McNamara, C. (n.d.). Basics of action planning (as part of strategic planning). Retrieved October 19, 2020, from https://managementhelp.org/strategicplanning/actionplanning.htm"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "When tracking the performance of your company's business plan, you should share your results with",
+   "choices": {
+    "A": "the management team only.",
+    "B": "no one—results are confidential.",
+    "C": "everyone in the company.",
+    "D": "customers."
+   },
+   "answer": "C",
+   "rationale": "Everyone in the company. It's important for everyone in the company, from employees to mangers, to know how the business plan is performing. Employees must know how they are doing if they want to improve. Also, sharing performance tracking with everyone can encourage employees to share suggestions for improvement. Customers do not need to know the performance of the business plan.",
+   "pi": {
+    "code": "SM:006",
+    "area": "SM",
+    "text": "Track performance of business plan"
+   },
+   "sources": [
+    "Reh, F.J. (2019, January 8). Using metrics to measure business performance. Retrieved October 19, 2020, from https://www.thebalancecareers.com/you-can-t-manage-what-you- dont-measure-2275996"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "Which of the following employees would most likely be described as “innovative” by his/her supervisor:",
+   "choices": {
+    "A": "Jake, because he is always willing to adapt to changes during a project",
+    "B": "Madison, because she prefers to stick to traditional ideas and processes",
+    "C": "Elizabeth, because she gets frustrated when she needs to learn new skills",
+    "D": "Anthony, because he is usually quiet during brainstorming sessions"
+   },
+   "answer": "A",
+   "rationale": "Jake, because he is always willing to adapt to changes during a project. To innovate new ideas and processes, employees must be willing to adapt to unforeseen circumstances. This flexibility is essential to successfully innovate. Sticking to traditional ideas and processes, getting frustrated when learning new skills, and staying quiet during brainstorming sessions are all indications that these employees are not likely to be called innovative by their supervisors.",
+   "pi": {
+    "code": "SM:094",
+    "area": "SM",
+    "text": "Describe relationship among innovation, learning, and change"
+   },
+   "sources": [
+    "Bagley, R. (2014, January 15). The 10 traits of great innovators. Retrieved October 19, 2020, from http://www.forbes.com/sites/rebeccabagley/2014/01/15/the-10-traits-of-great- innovators/#5429e812ed50"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "Change management is important because it helps organizations",
+   "choices": {
+    "A": "satisfy the wants and needs of their most valuable employees.",
+    "B": "make immediate changes to things that employees dislike.",
+    "C": "improve their operations and logistics management practices.",
+    "D": "implement and adjust to new processes and procedures."
+   },
+   "answer": "D",
+   "rationale": "Implement and adjust to new processes and procedures. Change management is a set of strategies designed to ensure that changes in an organization are smoothly and thoroughly implemented. Change management does not enable organizations to make immediate changes to things that employees dislike, and it is not intended to satisfy only the wants and needs of the most valuable employees. Change management is not intended to improve an organization's operations and logistics management practices.",
+   "pi": {
+    "code": "SM:095",
+    "area": "SM",
+    "text": "Explain the nature of change management"
+   },
+   "sources": [
+    "Mind Tools. (2020). Change management. Retrieved October 19, 2020, from https://www.mindtools.com/pages/article/newPPM_87.htm"
+   ]
+  }
+ ]
+}

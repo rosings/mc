@@ -1,0 +1,2013 @@
+{
+ "id": "marketing-provincials-2023-v2",
+ "cluster": "Marketing",
+ "level": "Provincials",
+ "stage": "Provincials",
+ "year": 2023,
+ "variant": 2,
+ "title": "Provincials 2023 (Set 2)",
+ "sourcePdf": "Marketing-20261203T162157Z-1-001/Marketing/Provincials/Provincials_2023(1).pdf",
+ "testNumber": "1278",
+ "questions": [
+  {
+   "n": 1,
+   "stem": "What is the primary disadvantage in using the hybrid (e.g., LLC, LLP) business ownership option?",
+   "choices": {
+    "A": "The lack of universal guidelines among states",
+    "B": "The ability to transfer ownership to another person",
+    "C": "The level of difficulty to form and operate",
+    "D": "The lack of resources available to members"
+   },
+   "answer": "A",
+   "rationale": "The lack of universal guidelines among states. The requirements and laws to establish and operate hybrids vary from state to state in the United States. This can be problematic for businesses that operate in more than one state. Until all states agree to universal guidelines, this will continue to be a concern for business owners. If business owners choose to establish their businesses as hybrids, they will need to follow the statutes in each state in which they do business. Verification of each state's statutes can be costly in time and money. Hybrids are fairly easy to form and operate and have a fairly simple process to transfer ownership to another person, which are both advantages. Since hybrids generally have more than one member, the structure has more resources available than other business ownership structures, such as sole proprietorships.",
+   "pi": {
+    "code": "BL:006",
+    "area": "BL",
+    "text": "Select form of business ownership"
+   },
+   "sources": [
+    "LAP-BL-006—Taking Care of Business (Selecting Forms of Business Ownership)"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "A pharmaceutical company accidentally included a mildly poisonous substance in a popular over-the-counter drug. As a result, many users got sick and the company was faced with a lawsuit. Which of the following torts was most likely cited as a reason for the lawsuit:",
+   "choices": {
+    "A": "Defamation",
+    "B": "Strict liability",
+    "C": "Invasion of privacy",
+    "D": "Negligence"
+   },
+   "answer": "D",
+   "rationale": "Negligence. Negligence is conduct that drops below a reasonable standard of care and causes harm to another person or persons. When a pharmaceutical company accidentally includes a poisonous substance in a drug, it is an example of negligence, not invasion of privacy, defamation, or strict liability. The company did not invade its consumers' privacy or harm its users' reputations (defamation). The company would not likely be held in strict liability, because strict liability implies that the tortfeasor (the company) was engaged in an inherently dangerous activity. Making and selling over-the-counter drugs is not generally an inherently dangerous activity to the public.",
+   "pi": {
+    "code": "BL:069",
+    "area": "BL",
+    "text": "Identify the basic torts relating to business enterprises"
+   },
+   "sources": [
+    "Gordon, J. (2021, June 29). Tort law (Intro). Retrieved September 26, 2022, from https://thebusinessprofessor.com/en_US/criminal-civil-law/tort-law-intro-"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "Environmental regulations are often developed to encourage businesses to participate in",
+   "choices": {
+    "A": "ethical contracts.",
+    "B": "recycling programs.",
+    "C": "law enforcement.",
+    "D": "resource identification."
+   },
+   "answer": "B",
+   "rationale": "Recycling programs. Environmental regulations set pollution standards that businesses must meet, establish rules for disposing of waste, encourage recycling, and monitor illegal dumping. The goal is to protect the environment. By encouraging businesses to participate in recycling programs, environmental regulations help to conserve natural resources and control waste. Agencies that oversee environmental regulations are the ones that enforce the laws. Environmental regulations do not encourage businesses to participate in resource identification or ethical contracts.",
+   "pi": {
+    "code": "BL:073",
+    "area": "BL",
+    "text": "Discuss the nature of environmental law"
+   },
+   "sources": [
+    "Laws.com. (2019, December 23). Know the purpose of environmental law. Retrieved September 26, 2022, from https://environmental.laws.com/environmental-law/purpose-of-environmental-law"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "The total number of members in a channel is called",
+   "choices": {
+    "A": "distribution pattern.",
+    "B": "distribution intensity.",
+    "C": "channel length.",
+    "D": "channel width."
+   },
+   "answer": "C",
+   "rationale": "Channel length. The total number of members in a channel is called channel length. Channel length may be long or short, depending on what makes the most economic sense. Distribution intensity and patterns have to do with intensive, selective, or exclusive distribution. Channel width refers to the number of middlemen available at the same level of a channel.",
+   "pi": {
+    "code": "CM:001",
+    "area": "CM",
+    "text": "Explain the nature and scope of channel management"
+   },
+   "sources": [
+    "LAP-CM-001—Chart Your Channels (Channel Management)"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "Which of the following would probably use a longer channel of distribution than the others:",
+   "choices": {
+    "A": "A printing press",
+    "B": "A bottle of shampoo",
+    "C": "A bag of oranges",
+    "D": "An airplane"
+   },
+   "answer": "B",
+   "rationale": "A bottle of shampoo. Shampoo is a low-cost, standard product that would probably use a longer channel of distribution than the other alternatives. A bag of oranges is perishable and needs to use short channels. A printing press is highly technical, requires installation, and is quite heavy; therefore, it would rely on short channels. An airplane is technical and quite heavy and would probably use a direct route from the producer to the industrial user.",
+   "pi": {
+    "code": "CM:003",
+    "area": "CM",
+    "text": "Explain the nature of channels of distribution"
+   },
+   "sources": [
+    "LAP-CM-003—Channel It (Channels of Distribution)"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "When a big manufacturer holds a large share of the market, and it prohibits all of its dealers from carrying its competitors' products, the manufacturer is engaging in an illegal activity called",
+   "choices": {
+    "A": "selective distribution.",
+    "B": "exclusive dealing.",
+    "C": "tying agreements.",
+    "D": "channel control."
+   },
+   "answer": "B",
+   "rationale": "Exclusive dealing. Exclusive dealing is illegal when it hinders a competitive environment. In the example, the manufacturer holds a big part of the market and is attempting to keep its dealers from selling competing products. This keeps other businesses from entering or competing in the marketplace, which is unfair, particularly to small businesses. Tying agreements are illegal agreements that require a customer to buy other products to obtain the desired goods and services. Selective distribution is a business strategy in which a producer sells products through several, but not all, wholesalers and/or retailers. Channel control refers to the level of authority that each member has in the distribution channel.",
+   "pi": {
+    "code": "CM:005",
+    "area": "CM",
+    "text": "Explain legal considerations in channel management"
+   },
+   "sources": [
+    "Federal Trade Commission. (n.d.). Exclusive dealing or requirements contracts. Retrieved September 26, 2022, from https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust- laws/dealings-supply-chain/exclusive-dealing-or-requirements-contracts"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "A foreign business legally obtains a license to make products, and then sells the items for low prices to businesses in the country where the license originated. This is an example of",
+   "choices": {
+    "A": "the gray market.",
+    "B": "social responsibility.",
+    "C": "a strategic alliance.",
+    "D": "equitable competition."
+   },
+   "answer": "A",
+   "rationale": "The gray market. Gray-market goods are foreign-made products that are imported into countries by suppliers that are not authorized by the manufacturers. Sometimes, manufacturers issue licenses to the foreign businesses to produce the items, but do not give them permission to distribute them in the country of origin. In some countries, laws do not specifically prohibit the distribution of these types of foreign-made items. The manufacturers' authorized dealers feel this is unfair (and socially irresponsible) because they lose sales when consumers pay lower prices for the foreign-made items. This practice often creates unfair competition. A strategic alliance is a partnership between two businesses that is mutually beneficial.",
+   "pi": {
+    "code": "CM:006",
+    "area": "CM",
+    "text": "Describe ethical considerations in channel management"
+   },
+   "sources": [
+    "Wallace, O. (2022, September 15). What is the gray market? Retrieved September 26, 2022, from https://www.smartcapitalmind.com/what-is-the-gray-market.htm"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "Herb's Ketchup supplies grocery stores all over America, but sales are declining. How might the company get better placement on the shelves of grocery stores?",
+   "choices": {
+    "A": "Create an email campaign",
+    "B": "Design its products differently",
+    "C": "Pay slotting allowances",
+    "D": "Change its ketchup recipe"
+   },
+   "answer": "C",
+   "rationale": "Pay slotting allowances. Slotting allowances are fees paid to distributors for preferential treatment, such as better product placement. Better product design, changing the ketchup recipe, and creating an email campaign could all possibly boost sales but will not ensure better placement.",
+   "pi": {
+    "code": "CM:006",
+    "area": "CM",
+    "text": "Describe ethical considerations in channel management"
+   },
+   "sources": [
+    "Dye, F. (2022, September 14). What are slotting allowances? Retrieved October 17, 2022, from https://www.wise-geek.com/what-are-slotting-allowances.htm"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "What information should a business provide its suppliers to ensure that products will be available to meet demand?",
+   "choices": {
+    "A": "Cash flow analysis",
+    "B": "Sales forecast",
+    "C": "Media schedule",
+    "D": "Annual report"
+   },
+   "answer": "B",
+   "rationale": "Sales forecast. A sales forecast is a prediction of future sales over a specific period of time. When a business shares its sales forecast with its vendors, they have time to plan and make sure that they have the products available when and where the products are needed. An annual report, a cash flow analysis, and a media schedule do not provide the information that vendors need to plan their inventory and delivery strategies.",
+   "pi": {
+    "code": "CM:007",
+    "area": "CM",
+    "text": "Coordinate channel management with other marketing activities"
+   },
+   "sources": [
+    "Anaplan. (2022). Beginner’s guide to sales forecasting methodology. Retrieved September 26, 2022, from https://www.anaplan.com/blog/sales-forecasting-guide"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "What might result if a manufacturer begins to sell directly to large businesses rather than through traditional wholesalers?",
+   "choices": {
+    "A": "Horizontal channel conflict",
+    "B": "Exclusive distribution",
+    "C": "Reverse distribution",
+    "D": "Vertical channel conflict"
+   },
+   "answer": "D",
+   "rationale": "Vertical channel conflict. Vertical conflict may occur among members who are on different levels of the same channel of distribution. For example, a manufacturer traditionally sells products to wholesalers who sell the products to a business. If the manufacturer starts to sell directly to the business, the wholesalers are eliminated from the channel of distribution, which might create conflict because the wholesalers are losing customers and revenue. Reverse distribution involves recycling an existing product. Horizontal conflict may occur among members who are on the same level in a channel of distribution. Exclusive distribution involves selling to only one distributor.",
+   "pi": {
+    "code": "CM:008",
+    "area": "CM",
+    "text": "Explain the nature of channel-member relationships"
+   },
+   "sources": [
+    "Herrera, A. (2014, January 15). Channel conflict in marketing. Retrieved September 26, 2022, from https://www.slideshare.net/iamALECXZ/channel-conflict-in-marketing"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "Which of the following is a good practice for using visual aids during an oral presentation:",
+   "choices": {
+    "A": "Presentation slides should contain the bulk of your text.",
+    "B": "You should avoid using any type of visual aid for a speech.",
+    "C": "Visual aids should be uncluttered and easy to understand.",
+    "D": "You should read the text directly off of your visual aids."
+   },
+   "answer": "C",
+   "rationale": "Visual aids should be uncluttered and easy to understand. Visual aids should complement your oral presentation—not dominate it. They should be free of clutter and easy to read and understand. Text should be limited to the basic points; graphic aids should not contain the majority of your text. It is considered unprofessional to read text directly off of your visual aids. Instead, use them to supplement your presentation without directly quoting them. It is not true that you should avoid using any type of visual aid for a speech. Visual aids, when used properly, can be extremely effective.",
+   "pi": {
+    "code": "CO:025",
+    "area": "CO",
+    "text": "Make oral presentations"
+   },
+   "sources": [
+    "Center for Innovation in Research and Teaching. (n.d.). Effective oral presentations. Retrieved October 17, 2022, from https://cirt.gcu.edu/research/develop/tutorials/oralpresent"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "Which of the following is typically the primary purpose of an introduction during a presentation:",
+   "choices": {
+    "A": "To gain the audience's attention",
+    "B": "To share a funny story",
+    "C": "To provide supporting details",
+    "D": "To summarize the talk"
+   },
+   "answer": "A",
+   "rationale": "To gain the audience's attention. Effective introductions gain the audience's attention. Supporting details are usually provided in the middle of a presentation. A speaker might outline the main points to be discussed in their opening remarks, but summarizing the talk would occur at the end. An effective introduction might include a funny story to gain the audience's attention, but there are many other methods that could be used to capture the audience's attention as well.",
+   "pi": {
+    "code": "CO:025",
+    "area": "CO",
+    "text": "Make oral presentations"
+   },
+   "sources": [
+    "LAP-CO-025—Well Said! (Making Oral Presentations)"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "What type of business policy is most likely to attract customers to the business?",
+   "choices": {
+    "A": "Return",
+    "B": "Credit",
+    "C": "Delivery",
+    "D": "Product"
+   },
+   "answer": "D",
+   "rationale": "Product. The product policy determines which products the business will offer. These products act as \"drawing cards\" that attract customers. Credit policies control the use of payment plans that allow customers to purchase now and pay later. Service policies provide special features to encourage customers to select one business over another. Return and delivery are types of service policies.",
+   "pi": {
+    "code": "CR:007",
+    "area": "CR",
+    "text": "Interpret business policies to customers/clients"
+   },
+   "sources": [
+    "Chand, S. (n.d.). Product policy: 6 essential components of a sound product policy. Retrieved September 26, 2022, from https://www.yourarticlelibrary.com/policies/product-policy-6-essential- components-of-a-sound-product-policy-economics/29034"
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "It's helpful to look at problems with difficult customers as",
+   "choices": {
+    "A": "unresolved opportunities.",
+    "B": "obstacles.",
+    "C": "chances to earn a raise.",
+    "D": "annoyances."
+   },
+   "answer": "A",
+   "rationale": "Unresolved opportunities. It's helpful to look at problems with difficult customers as unresolved opportunities rather than as annoyances or obstacles. If you handle the situation correctly, the experience can benefit the customer, your business, and you. It may or may not be a chance to earn a raise.",
+   "pi": {
+    "code": "CR:009",
+    "area": "CR",
+    "text": "Handle difficult customers"
+   },
+   "sources": [
+    "LAP-CR-009—Making Mad Glad (Handling Difficult Customers)"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "What type of media may include catalogs?",
+   "choices": {
+    "A": "Out-of-home media",
+    "B": "Broadcast media",
+    "C": "Transit media",
+    "D": "Direct mail"
+   },
+   "answer": "D",
+   "rationale": "Direct mail. Direct mail is a promotional medium that comes to consumers' homes in the form of letters, catalogs, postcards, and folders. Broadcast media are promotional media such as radio and television, which use radio waves to reach consumers. Out-of-home media are promotional media to which we are exposed outside our homes such as outdoor and transit media. Transit media are out-of-home media found in various modes and locations of mass transportation.",
+   "pi": {
+    "code": "PR:007",
+    "area": "PR",
+    "text": "Explain types of advertising media"
+   },
+   "sources": [
+    "LAP-PR-007—Ad-quipping Your Business (Types of Advertising Media)"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "How do supply and demand interact to influence price?",
+   "choices": {
+    "A": "When supply exceeds demand, producers will lower prices to sell excess supply.",
+    "B": "When demand exceeds supply, producers will lower prices to satisfy customers.",
+    "C": "When supply exceeds demand, producers will set a relative price.",
+    "D": "When demand exceeds supply, producers will begin a process called rationing."
+   },
+   "answer": "A",
+   "rationale": "When supply exceeds demand, producers will lower prices to sell excess supply. Demand interacts with supply to determine prices. When supply exceeds demand, producers will lower prices to satisfy customers. Producers are in business to make a profit. They are not likely to reduce prices when demand exceeds supply. Rationing determines who gets the goods and services produced and does not affect how supply and demand interact to influence price.",
+   "pi": {
+    "code": "EC:006",
+    "area": "EC",
+    "text": "Describe the functions of prices in markets"
+   },
+   "sources": [
+    "LAP-EC-906—When More Is Less (Functions of Prices)"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "One way that the gross domestic product (GDP) can be increased is by",
+   "choices": {
+    "A": "increasing labor and capital resources.",
+    "B": "creating a trade deficit.",
+    "C": "having imports exceed exports.",
+    "D": "decreasing levels of productivity."
+   },
+   "answer": "A",
+   "rationale": "Increasing labor and capital resources. Labor and capital combine to produce goods and services. If more equipment and workers are added, production should increase, which increases the gross domestic product (GDP). Importing more goods and services than are exported creates a trade deficit, which has a negative effect on GDP. Decreasing productivity would decrease the GDP.",
+   "pi": {
+    "code": "EC:017",
+    "area": "EC",
+    "text": "Explain the concept of Gross Domestic Product (GDP)"
+   },
+   "sources": [
+    "LAP-EC-917—Measure Up? (Gross Domestic Product)"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "A company is facing negative returns. Which stage of production is the company in?",
+   "choices": {
+    "A": "Third",
+    "B": "Second",
+    "C": "Fourth",
+    "D": "First"
+   },
+   "answer": "A",
+   "rationale": "Third. During the third stage of production, the company sees negative returns. The first stage of production produces increasing returns, while the second stage of production produces diminishing returns. There is no fourth stage of production.",
+   "pi": {
+    "code": "EC:023",
+    "area": "EC",
+    "text": "Explain the impact of the law of diminishing returns"
+   },
+   "sources": [
+    "LAP-EC-023—Know Your Limits (Law of Diminishing Returns)"
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "Which of the following makes globalization more difficult:",
+   "choices": {
+    "A": "New technologies",
+    "B": "Terrorist threats",
+    "C": "Stronger infrastructures",
+    "D": "Faster transportation"
+   },
+   "answer": "B",
+   "rationale": "Terrorist threats. Terrorist threats can make globalization more difficult and costly. International trade is dampened when the safety of people and operations is in question. Stronger infrastructures, new technologies, and faster transportation are all factors that aid globalization.",
+   "pi": {
+    "code": "EC:104",
+    "area": "EC",
+    "text": "Discuss the global environment in which businesses operate"
+   },
+   "sources": [
+    "LAP-EC-104—Stretch Your Boundaries (The Global Business Environment)"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Because of a major trade alliance, businesses in certain countries lower prices and offer new products to face off against businesses in other countries. This is an example of how trade alliances can lead to",
+   "choices": {
+    "A": "higher wages.",
+    "B": "lost jobs.",
+    "C": "competition.",
+    "D": "negative effects for consumers."
+   },
+   "answer": "C",
+   "rationale": "Competition. Trade alliances can lead to more competition. Because companies now face off against businesses in other countries, in addition to their own country, they have more businesses to compete against for consumer dollars. Lost jobs and higher wages are not illustrated in this example. Competition among businesses would likely lead to benefits for consumers, not downsides.",
+   "pi": {
+    "code": "EC:112",
+    "area": "EC",
+    "text": "Explain the impact of major trade alliances on business activities"
+   },
+   "sources": [
+    "Sarokin, D. (2019, April 12). The effects of free trade. Retrieved September 26, 2022, from https://smallbusiness.chron.com/effects-trade-3842.html"
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Ann has until the end of the day to collect research for a report. Now it is mid-afternoon, and three coworkers have come into her office to ask for help with work-related problems. Ann is starting to panic, wondering if she will have the research done by her deadline. In this situation, Ann's source of stress is related to",
+   "choices": {
+    "A": "an unrealistic workload.",
+    "B": "unclear business policies.",
+    "C": "difficult working relationships.",
+    "D": "work interruptions."
+   },
+   "answer": "D",
+   "rationale": "Work interruptions. Interruptions prevent employees from focusing on the task at hand. When an employee experiences several interruptions during a short time span, their work falls behind. Falling behind on a project often triggers stress, especially if a tight deadline is looming. This is what is triggering Ann's stress. She has fallen behind and doesn't know if she will meet her deadline, because her work was interrupted. There is not enough information to determine if Ann feels that her workload is unrealistic, her employer has unclear business policies, or she has difficult relationships with her coworkers.",
+   "pi": {
+    "code": "EI:028",
+    "area": "EI",
+    "text": "Explain the nature of stress management"
+   },
+   "sources": [
+    "LAP-EI-028—Keep Your Cool (Stress Management)"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "A group of classmates is giving Ian's friend Drew a hard time. Ian doesn't want to get involved, so he doesn't stand up for Drew. Failing to make a viable choice in this situation may",
+   "choices": {
+    "A": "damage Ian's personal relationships.",
+    "B": "help Ian act more ethically.",
+    "C": "prove that Ian is self-aware.",
+    "D": "create a positive change in the world."
+   },
+   "answer": "A",
+   "rationale": "Damage Ian's personal relationships. Ian's failure to defend his friend may damage the personal relationship he has with him. This can happen when people fail to assess the long-term value and impact of their actions on others. Failing to defend Drew will not help Ian act more ethically, create a positive change in the world, or prove that Ian is self-aware.",
+   "pi": {
+    "code": "EI:137",
+    "area": "EI",
+    "text": "Assess long-term value and impact of actions on others"
+   },
+   "sources": [
+    "LAP-EI-137—Choose for the Future (Assessing the Long-Term Value and Impact of Actions on Others)"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "Logan has a great idea for a new software program. However, for Logan's idea to be considered an entrepreneurial discovery, there must be",
+   "choices": {
+    "A": "limited need for research.",
+    "B": "a market of customers willing to pay for it.",
+    "C": "a team of employees ready to create it.",
+    "D": "no existing competition."
+   },
+   "answer": "B",
+   "rationale": "A market of customers willing to pay for it. Entrepreneurial discovery is the phase of the entrepreneurial process in which the entrepreneur identifies a possible new product or service to introduce to the market for profit. Not all inventions or ideas are entrepreneurial discoveries. For Logan's idea to be considered an entrepreneurial discovery, there must be a market of customers willing to pay for it. Every product, including entrepreneurial discoveries, has some sort of competition. Most entrepreneurial discoveries require research. Finally, Logan does not need to have a team of employees already in place for his idea to be considered an entrepreneurial discovery.",
+   "pi": {
+    "code": "EN:002",
+    "area": "EN",
+    "text": "Discuss entrepreneurial discovery processes"
+   },
+   "sources": [
+    "Duke University's Fuqua School of Business. (n.d.). The entrepreneurial process. Retrieved October 17, 2022, from https://sites.fuqua.duke.edu/dukeven/selected-topics/the-entrepreneurial-process/"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Javon's coffee shop has finally started to make money, and he wants to invest in product innovation. Javon should",
+   "choices": {
+    "A": "keep the cafe open an hour later.",
+    "B": "advertise on social media.",
+    "C": "hire two new baristas.",
+    "D": "begin selling pastries and baked goods."
+   },
+   "answer": "D",
+   "rationale": "Begin selling pastries and baked goods. Product innovation includes improving current products or creating new ones. Investing resources in product innovation is a great way to grow your business. Adding pastries and baked goods to the menu is a way that Javon can begin to invest resources into product innovation. Hiring two new baristas, keeping the cafe open an hour later, and advertising on social media are not examples of investing resources into product improvement or creation.",
+   "pi": {
+    "code": "EN:032",
+    "area": "EN",
+    "text": "Develop plan to invest resources into improving current products or creating new ones"
+   },
+   "sources": [
+    "Cote, C. (2022, March 24). Product innovation: What business leaders need to know. Retrieved October 17, 2022, from https://online.hbs.edu/blog/post/product-innovation"
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "An advantage to retailers of offering credit is that credit customers",
+   "choices": {
+    "A": "have little effect on store profits.",
+    "B": "spend more time deciding to buy.",
+    "C": "often buy impulse items more freely.",
+    "D": "always pay their accounts promptly."
+   },
+   "answer": "C",
+   "rationale": "Often buy impulse items more freely. Credit encourages customers to buy more freely. Credit customers like being able to buy without worrying about whether they have the cash on hand to pay for their purchases. As a result, they may buy impulse items that catch their attention. Store profit is affected by credit customers, who often spend less time making buying decisions than other customers. Credit accounts are not always paid on time, and for the retailer, collecting past-due accounts is a disadvantage of the credit system.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": "Explain the purposes and importance of credit"
+   },
+   "sources": [
+    "LAP-FI-002—Give Credit Where Credit Is Due (Credit and Its Importance)"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "When an individual invests in a mutual fund, they are",
+   "choices": {
+    "A": "taking on a high level of investing risk.",
+    "B": "pooling their money with other investors.",
+    "C": "selecting their own investment options.",
+    "D": "purchasing corporate and government bonds."
+   },
+   "answer": "B",
+   "rationale": "Pooling their money with other investors. A mutual fund is a collection of stocks and bonds. When you buy a mutual fund, you are pooling your money with other investors, allowing you to pay for a professional manager to select investments for the group. Therefore, when an individual invests in a mutual fund, they are not selecting their own investment options, nor are they solely purchasing corporate and government bonds. Investing in a mutual fund is a relatively low-risk way to invest because a professional financial manager selects appropriate securities for you.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": "Explain types of investments"
+   },
+   "sources": [
+    "Chen, J. (2020, May 28). A beginner's guide to asset classes. Retrieved September 26, 2022, from https://www.investopedia.com/articles/basics/11/3-s-simple-investing.asp"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "What is the purpose of a code of ethics?",
+   "choices": {
+    "A": "To limit the work that accountants can do",
+    "B": "To provide punishments for those who break rules",
+    "C": "To act as a framework for ethical decision-making",
+    "D": "To differentiate between different types of accounting"
+   },
+   "answer": "C",
+   "rationale": "To act as a framework for ethical decision-making. A code of ethics can supplement the rules and act as a framework for ethical decision-making. Codes of ethics help accountants figure out what ethics look like in different situations. Codes of ethics do not provide punishments for those who break rules, limit the work that accountants can do, or differentiate between different types of accounting.",
+   "pi": {
+    "code": "FI:351",
+    "area": "FI",
+    "text": "Discuss the role of ethics in accounting"
+   },
+   "sources": [
+    "LAP-FI-351—With Due Care (The Role of Ethics in Accounting)"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "What is likely to happen if a company has sunk costs associated with a poor decision?",
+   "choices": {
+    "A": "Employees' ethical practices will diminish over time.",
+    "B": "The company will forgo short-term benefits for long-term rewards.",
+    "C": "The company will look for proof to justify its decision.",
+    "D": "Employees will start seeking other employment."
+   },
+   "answer": "C",
+   "rationale": "The company will look for proof to justify its decision. Sunk costs are costs that have already been incurred and cannot be recovered. People have a tendency to try to justify those costs, even if they are associated with a poor or unethical decision. Sunk costs do not necessarily lead to employees seeking other employment or forgoing long-term rewards for short-term benefits, nor do sunk costs necessarily lead to ethical practices diminishing over time.",
+   "pi": {
+    "code": "FI:355",
+    "area": "FI",
+    "text": "Discuss the role of ethics in finance"
+   },
+   "sources": [
+    "LAP-FI-355—Money Morals (The Role of Ethics in Finance)"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "Kajal owns a small business that makes homemade candles. During the past few months, the company has been struggling to pay the bills from the suppliers the company purchases from. On top of that, Kajal recently had to let go two of her employees because she couldn't afford to pay them anymore. Which of the following actions should Kajal take to produce the most positive outcome:",
+   "choices": {
+    "A": "Coordinate her company's resources more effectively",
+    "B": "File for bankruptcy and close down her business",
+    "C": "Produce fewer candles and raise the price of each",
+    "D": "Hire more effective employees to work for her"
+   },
+   "answer": "A",
+   "rationale": "Coordinate her company's resources more effectively. Managing a business of any size requires strategic coordination of resources—human, capital, and fiscal. Based on the information provided in this example, it sounds like Kajal needs to reevaluate how she is coordinating her company's resources to meet her goals—not file for bankruptcy and close down her business, produce fewer candles and raise the price of each, or hire more effective employees. None of these actions would result in the most positive outcome—a company that is thriving because of the effective coordination of its resources.",
+   "pi": {
+    "code": "HR:508",
+    "area": "HR",
+    "text": "Coordinate human, capital, and fiscal resources to meet business priorities"
+   },
+   "sources": [
+    "Adams-Mott, A. (2019, February 12). Organizational skills in the workplace. Retrieved October 17, 2022, from https://smallbusiness.chron.com/organizational-skills-workplace-1277.html"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "One of the main reasons that companies gather marketing information is to be able to",
+   "choices": {
+    "A": "monitor inventory records.",
+    "B": "increase sales and profits.",
+    "C": "track past sales trends.",
+    "D": "answer customer complaints."
+   },
+   "answer": "B",
+   "rationale": "Increase sales and profits. A company uses marketing information in the daily operation of the business and in planning for its future. The overall goal of gathering marketing information is to be able to increase the company's profits by increasing sales and reducing losses. Past sales trends, inventory records, and customer complaints are general categories of internal marketing information and are examples of the types of information that companies gather.",
+   "pi": {
+    "code": "IM:001",
+    "area": "IM",
+    "text": "Explain the nature and scope of the marketing-information management function"
+   },
+   "sources": [
+    "LAP-IM-001—Get the Facts Straight (Marketing-Information Management)"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "A situation analysis reveals that Pullman Industries will need to increase its minimum wage to $9.30 per hour in three months or face severe government fines for noncompliance. This is an example of a _________ factor that affects businesses.",
+   "choices": {
+    "A": "secondary",
+    "B": "technological",
+    "C": "regulatory",
+    "D": "managerial"
+   },
+   "answer": "C",
+   "rationale": "Regulatory. A business conducts a situation analysis to determine the firm's current business situation and the direction in which the business is headed. A comprehensive situation analysis involves evaluating internal and external conditions. A regulation change, such as a minimum-wage increase, is an example of an external change that affects a business. The situation presented is not an example of a technological, secondary, or managerial factor that affects businesses.",
+   "pi": {
+    "code": "MP:008",
+    "area": "MP",
+    "text": "Explain the role of situation analysis in the marketing planning process"
+   },
+   "sources": [
+    "Lucidspark. (2022). What is situation analysis? Retrieved September 26, 2022, from https://lucidspark.com/blog/what-is-situation-analysis"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Marketers use data to determine that they want to create messages that appeal to a younger target market. This is part of an overall",
+   "choices": {
+    "A": "promotional strategy.",
+    "B": "place strategy.",
+    "C": "product strategy.",
+    "D": "pricing strategy."
+   },
+   "answer": "A",
+   "rationale": "Promotional strategy. Determining what target market to appeal to and what messages to send are part of a company's promotional strategy. Place strategy refers to distributing the product. Product strategy includes determining what products to offer or develop. Pricing strategy refers to determining what to charge for the product.",
+   "pi": {
+    "code": "IM:012",
+    "area": "IM",
+    "text": "Describe the need for marketing data"
+   },
+   "sources": [
+    "LAP-IM-012—Data Do It (Need for Marketing Data)"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "To be effective in developing relationships with customers, the service that salespeople provide must",
+   "choices": {
+    "A": "save money for customers.",
+    "B": "include customers' employees.",
+    "C": "meet customers' needs.",
+    "D": "be the same for all customers."
+   },
+   "answer": "C",
+   "rationale": "Meet customers' needs. One way to develop long-term relationships with customers is to provide quality service that meets customers' needs and makes them feel appreciated. In many cases, the type of service provided must be tailored to fit the needs of the customer. For example, one customer might need an order delivered overnight while another customer needs to return a defective item. Salespeople should determine what the customer needs and then provide that service. Not all services need to save money for customers, although many services do not add cost. Services need to be tailored to the customer rather than the same for all customers. Services usually do not include customers' employees unless the service involves training employees to use a new type of product.",
+   "pi": {
+    "code": "SE:076",
+    "area": "SE",
+    "text": "Explain the role of customer service as a component of selling relationships"
+   },
+   "sources": [
+    "LAP-SE-076—Go Beyond the Sale (Customer Service in Selling)"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "A marketing survey that contains questions that are to be answered on a scale of 1 to 5, with 1 being the worst and 5 being the best, is an example of",
+   "choices": {
+    "A": "sorting.",
+    "B": "coding.",
+    "C": "tabulating.",
+    "D": "marking."
+   },
+   "answer": "B",
+   "rationale": "Coding. Coding is the process of assigning a numeric value to the various responses on a marketing questionnaire or survey. Some questionnaires contain built-in codes, such as when the respondent is asked to rate agreement with a question on a scale of 1 to 5. The numbers from 1 to 5 are the numeric codes. For other types of questionnaires, researchers often establish a master code. For example, there are six possible responses to a certain question and the third answer has a numeric value of 3, but that number is not printed on the questionnaire. Tabulating the responses occurs after the surveys are completed. Sorting and marking do not assign numeric values to each response on a marketing questionnaire.",
+   "pi": {
+    "code": "IM:062",
+    "area": "IM",
+    "text": "Explain techniques for processing marketing data"
+   },
+   "sources": [
+    "Kent State University. (2022, July 7). Qualtrics tutorials: Item coding. Retrieved September 26, 2022, from https://libguides.library.kent.edu/qualtrics/howto/coding"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Businesses can retrieve external marketing data by accessing",
+   "choices": {
+    "A": "inventory management records.",
+    "B": "computer-generated sales reports.",
+    "C": "accounts receivable summaries.",
+    "D": "online-based information services."
+   },
+   "answer": "D",
+   "rationale": "Online-based information services. External marketing data is information from outside the business. The internet is a technological tool that allows a business to retrieve external marketing information quickly. Online- based information services, such as online libraries, provide a wide range of information for marketers. Sales reports, accounts receivable summaries, and inventory records are examples of internal sources of marketing information.",
+   "pi": {
+    "code": "IM:183",
+    "area": "IM",
+    "text": "Describe the use of technology in the marketing-information management function"
+   },
+   "sources": [
+    "Inc.com. (2021, January 5). Conducting online market research: Tips and tools. Retrieved September 26, 2022, from https://www.inc.com/guides/biz_online/online-market-research.html"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Which of the following is a type of report that may help a business determine why its customers are dissatisfied with its goods and services:",
+   "choices": {
+    "A": "Financial",
+    "B": "Complaint",
+    "C": "Inventory",
+    "D": "Statistical"
+   },
+   "answer": "B",
+   "rationale": "Complaint. Businesses monitor different information so they can make sound marketing decisions. Complaint reports summarize the problems that customers report to the business about its service, personnel, products, etc. By reviewing customer complaint reports, the business can determine if a lot of customers report the same type of complaint over a certain period. If the business recognizes that it has an ongoing problem, it can take steps to fix it, which can improve customer-satisfaction levels. Statistical, inventory, and financial reports are helpful to businesses in making some types of marketing decisions; however, the reports do not indicate specific reasons for the customers' dissatisfaction.",
+   "pi": {
+    "code": "IM:184",
+    "area": "IM",
+    "text": "Identify data monitored for marketing decision making"
+   },
+   "sources": [
+    "LAP-IM-184—Data Diving (Identifying Marketing Data)"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "If marketers do not have enough secondary data available to meet the company's needs, they must",
+   "choices": {
+    "A": "find a new project.",
+    "B": "conduct primary research.",
+    "C": "create data.",
+    "D": "wait until secondary data appear."
+   },
+   "answer": "B",
+   "rationale": "Conduct primary research. If marketers do not have enough secondary data available to meet the company's needs, they must conduct primary research, such as a market research study or a focus group. Marketers cannot create data—they can only identify, collect, organize, and analyze them. Identifying data for marketing decision-making is important—businesses cannot afford to wait for secondary data to appear or to find new projects.",
+   "pi": {
+    "code": "IM:184",
+    "area": "IM",
+    "text": "Identify data monitored for marketing decision making"
+   },
+   "sources": [
+    "LAP-IM-184—Data Diving (Identifying Marketing Data)"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Joseph is working on a marketing research project for his company. To gain insight into industry trends, he consults trade association reports and databases. What type of data is Joseph collecting?",
+   "choices": {
+    "A": "External data",
+    "B": "Internal data",
+    "C": "Qualitative data",
+    "D": "Primary data"
+   },
+   "answer": "A",
+   "rationale": "External data. External data are secondary data that already exist outside of the organization. Sources of data include government statistics and databases, trade association reports and databases, business directories, reports from industry experts, and general media data. Internal data are secondary data that already exist within the organization's \"in-house\" information system. Primary data are data collected for the first time through original research efforts. Qualitative data are subjective, based on thoughts, feelings, opinions, and experiences.",
+   "pi": {
+    "code": "IM:281",
+    "area": "IM",
+    "text": "Describe options businesses use to obtain marketing research data (i.e., primary and secondary research)"
+   },
+   "sources": [
+    "LAP-IM-281—What's the Source? (Obtaining Marketing-Research Data)"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "How research will be conducted depends on a business's",
+   "choices": {
+    "A": "size and industry.",
+    "B": "products and employees.",
+    "C": "industry and resources.",
+    "D": "size and resources."
+   },
+   "answer": "D",
+   "rationale": "Size and resources. How marketing research is conducted depends on a business's size and resources. Midsize and big companies are more likely to be able to afford to hire an outside marketing research firm to complete the job. Smaller businesses often complete the research themselves. A business's industry, products, and employees don't necessarily determine how it will conduct market research.",
+   "pi": {
+    "code": "IM:282",
+    "area": "IM",
+    "text": "Discuss the nature of marketing research problems/issues"
+   },
+   "sources": [
+    "LAP-IM-282—What's the Problem? (Marketing Research Problems)"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Which of the following research designs would be best suited to determine the reach of an advertisement in a particular target market:",
+   "choices": {
+    "A": "Simulation",
+    "B": "Survey",
+    "C": "Test marketing",
+    "D": "Focus group"
+   },
+   "answer": "B",
+   "rationale": "Survey. Determining the reach of an advertisement is a specific issue that involves quantitative data, which categorizes it as a descriptive research study. A survey is the most appropriate research design because surveys are in-depth, specific, and quantitative, which makes them well-suited for descriptive research. Focus groups are suitable for exploratory research because exploratory research requires a smaller scale with less structure. Test marketing and simulations are appropriate for causal research studies because they show a cause and effect relationship between independent and dependent variables.",
+   "pi": {
+    "code": "IM:284",
+    "area": "IM",
+    "text": "Describe methods used to design marketing research studies (i.e., descriptive, exploratory, and causal)"
+   },
+   "sources": [
+    "LAP-IM-284—Better by Design (Marketing Research Designs)"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "What question does establishing a sampling plan for a research project answer?",
+   "choices": {
+    "A": "Why investigate the issue",
+    "B": "How many people to survey",
+    "C": "When to conduct an interview",
+    "D": "What marketing research technique to use"
+   },
+   "answer": "B",
+   "rationale": "How many people to survey. Sampling plans are intended to identify the number of people who will be surveyed for a research project. The goal is to survey enough people to obtain an accurate representation, but not more than necessary. In many cases, the population affected by the research is very large and researchers are unable to survey all of them. Therefore, they establish a sampling plan that determines the number of people to survey. A sampling plan does not answer the question of what marketing technique to use, when to conduct an interview, or why it is necessary to investigate the issue.",
+   "pi": {
+    "code": "IM:285",
+    "area": "IM",
+    "text": "Discuss the nature of sampling plans (i.e., who, how many, how chosen)"
+   },
+   "sources": [
+    "LAP-IM-285—Take Your Pick (Nature of Sampling Plans)"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Surveys are excellent tools for data collection because they",
+   "choices": {
+    "A": "dig deep into respondents' feelings.",
+    "B": "show cause and effect.",
+    "C": "are easy to analyze.",
+    "D": "don't require human input."
+   },
+   "answer": "C",
+   "rationale": "Are easy to analyze. Surveys are excellent tools for data collection because they are simple, reliable, and easy to analyze. Unlike experiments, they do not show cause and effect. Unlike personal interviews, they do not dig deep into respondents' feelings. And, unlike tracking, they do require some amount of human input.",
+   "pi": {
+    "code": "IM:289",
+    "area": "IM",
+    "text": "Describe data-collection methods (e.g., observations, mail, diaries, telephone, Internet, discussion groups, interviews, scanners, tracking tools)"
+   },
+   "sources": [
+    "LAP-IM-289—Hunting and Gathering (Data Collection Methods)"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "When Elliot was tabulating marketing research data, he transposed some numbers as he was converting raw data into numerical values. What type of error occurred?",
+   "choices": {
+    "A": "Measurement",
+    "B": "Recording",
+    "C": "Response",
+    "D": "Sampling"
+   },
+   "answer": "B",
+   "rationale": "Recording. Errors can occur at any stage during the marketing research process. When a researcher transposes numbers while transferring information from surveys or other research documentation into a computer spreadsheet or in a written document, it is a recording error. The example does not present a measurement, sampling, or response error.",
+   "pi": {
+    "code": "IM:292",
+    "area": "IM",
+    "text": "Identify sources of error in a research project (e.g., response errors, interviewer errors, non- response errors, sample design)"
+   },
+   "sources": [
+    "Australian Bureau of Statistics. (n.d.). Errors in statistical data. Retrieved September 26, 2022, from https://www.abs.gov.au/websitedbs/d3310114.nsf/home/Basic+Survey+Design+- +Errors+in+Statistical+Data"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "What should researchers consider when evaluating the design of questionnaires?",
+   "choices": {
+    "A": "Number of participants",
+    "B": "Size of paper",
+    "C": "Types of questions",
+    "D": "Names of developers"
+   },
+   "answer": "C",
+   "rationale": "Types of questions. There are several types of questions that can be written for use in a questionnaire. These include open-ended questions that require more than a \"yes\" or \"no\" answer, simple \"yes\" or \"no\" questions, and multiple-choice questions. The type of question used has an effect on the information that will be collected. Researchers evaluate the type of question that will be used to obtain the most useful response. Researchers do not consider the size of paper, the names of developers, or the number of participants when evaluating the design of questionnaires.",
+   "pi": {
+    "code": "IM:293",
+    "area": "IM",
+    "text": "Evaluate questionnaire design (e.g., types of questions, question wording, routing, sequencing, length, layout)"
+   },
+   "sources": [
+    "Bhandari, P. (2022, August 19). Questionnaire design: Methods, question types & examples. Retrieved September 26, 2022, from https://www.scribbr.com/methodology/questionnaire"
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "Identify the problem in the following survey question: “What is your opinion on the upcoming school board election and the proposal to build a new elementary school?”",
+   "choices": {
+    "A": "The question is misleading and confusing.",
+    "B": "The question is too ambiguous.",
+    "C": "The question uses unfamiliar terminology.",
+    "D": "The question is asking two different things."
+   },
+   "answer": "D",
+   "rationale": "The question is asking two different things. Effective survey questions should have a single focus so that respondents know how to answer. This question should be separated into two questions. The question in this example is not ambiguous or misleading, nor does it use unfamiliar terminology.",
+   "pi": {
+    "code": "IM:293",
+    "area": "IM",
+    "text": "Evaluate questionnaire design (e.g., types of questions, question wording, routing, sequencing, length, layout)"
+   },
+   "sources": [
+    "Survey Monkey. (1999-2022). 5 common survey question mistakes that'll ruin your data. Retrieved October 17, 2022, from https://www.surveymonkey.com/mp/5-common-survey-mistakes-ruin-your- data/"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "Which of the following is a question that the marketing-information management function can help businesses answer:",
+   "choices": {
+    "A": "Where will products be stored?",
+    "B": "Where are customers located?",
+    "C": "What new products should be developed?",
+    "D": "What is the image of the business?"
+   },
+   "answer": "B",
+   "rationale": "Where are customers located? The marketing-information management function involves gathering, accessing, synthesizing, evaluating, and disseminating information. Accurate marketing information can help businesses answer questions such as \"Where are customers located?\" The product/service management function tries to answer questions such as \"What new products should be developed,\" and \"What is the image of the business?\" The distribution function helps businesses answer questions such as \"Where will products be stored?\"",
+   "pi": {
+    "code": "MK:002",
+    "area": "MK",
+    "text": "Describe marketing functions and related activities"
+   },
+   "sources": [
+    "LAP-MK-002—Work the Big Seven (Marketing Functions)"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "To promote its summer menu, Danielle's Cafe plans to email a $5.00-off coupon to its regular customers next Tuesday. The coupon will be valid from June 1 through June 15. What does use of the coupon represent?",
+   "choices": {
+    "A": "Strategy",
+    "B": "Goal",
+    "C": "Trend",
+    "D": "Tactic"
+   },
+   "answer": "D",
+   "rationale": "Tactic. Because emailing the coupon is a specific action to increase short-term sales, it is a marketing tactic. Marketing tactics are used to carry out the business's marketing strategies, which are broader in scope and serve as “road maps” to achieve the business's marketing goals. A trend is the general direction in which people or events are moving. Businesses evaluate trends when setting marketing objectives, determining marketing strategies, and executing marketing tactics.",
+   "pi": {
+    "code": "MP:001",
+    "area": "MP",
+    "text": "Explain the concept of marketing strategies"
+   },
+   "sources": [
+    "LAP-MP-001—Pick the Mix (Nature of Marketing Strategies)"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "Walter's Waterland Amusement Park mailed discount coupons to all the people who moved into the area during the past year. The company has targeted a market based on",
+   "choices": {
+    "A": "economics.",
+    "B": "demographics.",
+    "C": "psychographics.",
+    "D": "geographics."
+   },
+   "answer": "D",
+   "rationale": "Geographics. Geographics is the division of a market based on where consumers are located. Because our society is quite mobile, businesses need to be aware of geographic shifts in the population and target their marketing to new residents. Psychographics is the division of a market based on consumers' lifestyles and personalities. Demographics is the division of a market based on its physical and social characteristics. Economics is the study of how people satisfy unlimited, competing wants with limited resources.",
+   "pi": {
+    "code": "MP:003",
+    "area": "MP",
+    "text": "Explain the concept of market and market identification"
+   },
+   "sources": [
+    "LAP-MP-003—Have We Met? (Market Identification)"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "One of the purposes of the situational analysis component of a marketing plan is to determine a business's",
+   "choices": {
+    "A": "expansion options.",
+    "B": "operating objectives.",
+    "C": "distribution channels.",
+    "D": "current weaknesses."
+   },
+   "answer": "D",
+   "rationale": "Current weaknesses. A situational analysis is a determination of a firm's current business situation and the direction in which the business is headed. Both internal and external environmental conditions are evaluated to determine the business's current strengths, weaknesses, opportunities, and threats. It is important for a business to identify and understand its weaknesses to make adjustments in the marketing plan. If businesses fail to address their weaknesses, they may lose customers to competitors. Determining distribution channels, operating objectives, and expansion options are not the purposes of the situational analysis component of a marketing plan.",
+   "pi": {
+    "code": "MP:007",
+    "area": "MP",
+    "text": "Explain the nature of marketing plans"
+   },
+   "sources": [
+    "LAP-MP-007—A Winning Plan (Nature of Marketing Plans)"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "What is the most significant reason why marketing research is important to businesses?",
+   "choices": {
+    "A": "It helps the business base decisions on opinions.",
+    "B": "It improves financial management.",
+    "C": "It contributes to business success.",
+    "D": "It makes competitors take notice of the business."
+   },
+   "answer": "C",
+   "rationale": "It contributes to business success. Marketing research has a significant impact on business success. Businesses that obtain reliable marketing research data are better able to make good decisions because their decisions are based on fact, not opinion. Whether marketing research improves a business's financial management would depend upon the kind of problem the business is trying to solve and the data gathered. Competitors are often unaware of a business's marketing research efforts.",
+   "pi": {
+    "code": "IM:010",
+    "area": "IM",
+    "text": "Explain the nature of marketing research"
+   },
+   "sources": [
+    "LAP-IM-010—Seek and Find (Marketing Research)"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Which of the following is a factor a business should consider when determining how far into the future to forecast sales:",
+   "choices": {
+    "A": "Number of competitors",
+    "B": "Employee morale",
+    "C": "Market conditions",
+    "D": "Product's price"
+   },
+   "answer": "C",
+   "rationale": "Market conditions. When determining how far into the future to forecast sales, a business should consider market conditions. If conditions are stable, it might be feasible to forecast for a longer period of time. Employee morale, number of competitors, and the product's price typically do not have any bearing on the period of time a sales forecast covers.",
+   "pi": {
+    "code": "MP:013",
+    "area": "MP",
+    "text": "Explain the nature of sales forecasts"
+   },
+   "sources": [
+    "LAP-MP-013—Futurecast (The Nature of Sales Forecasts)"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "Why do financial services institutions compile demographic information and data on past purchase behavior of their customers?",
+   "choices": {
+    "A": "They can sell more effectively when they understand customers better.",
+    "B": "They can anticipate which customers may commit fraudulent transactions.",
+    "C": "They like to talk among themselves about customers' income and assets.",
+    "D": "They make a profit by selling customer information to other marketers."
+   },
+   "answer": "A",
+   "rationale": "They can sell more effectively when they understand customers better. Creating customer profiles helps financial institutions know their customers and anticipate their needs for additional products. Many customers who are homeowners, for example, will eventually need a home equity line of credit. A good profiling system is effective both as a customer relations tool and as a marketing tool. Financial services institutions are bound by privacy laws not to sell or share their customer information with others. Customer profiles generally do not allow financial institutions to spot possible fraudulent behavior in their customers. Privacy/Confidentiality rules also strictly forbid financial institution employees from discussing customers' incomes or assets among themselves.",
+   "pi": {
+    "code": "MP:031",
+    "area": "MP",
+    "text": "Develop customer profile"
+   },
+   "sources": [
+    "Truyo. (2021). The importance of data: The top benefits of collecting customer data. Retrieved October 17, 2022, from https://insights.truyo.com/consumer-data"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "To write text on your web page, you need to use __________ software.",
+   "choices": {
+    "A": "keylogger",
+    "B": "computer-aided design (CAD)",
+    "C": "defragmentation",
+    "D": "web-editing"
+   },
+   "answer": "D",
+   "rationale": "Web-editing. Businesses use web-editing software to develop and edit text and graphics for the web pages that are posted to websites. Computer-aided design (CAD) software is used to develop three-dimensional images. Defragmentation applications rearrange files on a computer hard drive to facilitate faster data access. Keylogger software is a computer program that tracks all of the computer user's keystrokes and clicks.",
+   "pi": {
+    "code": "NF:042",
+    "area": "NF",
+    "text": "Create and post basic web page"
+   },
+   "sources": [
+    "Kyrnin, J. (2020, January 30). How to build your first web page. Retrieved October 17, 2022, from https://www.lifewire.com/how-to-build-a-web-page-3466384"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "Which of the following could cause a legal issue associated with information management:",
+   "choices": {
+    "A": "Using a secure network to store data",
+    "B": "Accidentally emailing a client's personal information to others",
+    "C": "Shutting down your computer before leaving the office",
+    "D": "Requiring a passcode to unlock workstations"
+   },
+   "answer": "B",
+   "rationale": "Accidentally emailing a client's personal information to others. A client's personal information is confidential and should be treated as such. Requiring a passcode to unlock workstations, shutting down computers after work hours, and using a secure network to store data are all ways to prevent legal issues from occurring.",
+   "pi": {
+    "code": "NF:076",
+    "area": "NF",
+    "text": "Explain legal issues associated with information management"
+   },
+   "sources": [
+    "AIIM. (n.d.). What is information management? Retrieved October 17, 2022, from https://www.aiim.org/What-is-Information-Management#"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "Which of the following data mining activities is a customer most likely to consider unethical:",
+   "choices": {
+    "A": "Reviewing customer complaints to develop safer products",
+    "B": "Analyzing all consumer purchases to predict future market trends",
+    "C": "Monitoring a customer's spending habits to prevent fraud and identity theft",
+    "D": "Analyzing a customer's search engine inquiries to market products to them"
+   },
+   "answer": "D",
+   "rationale": "Analyzing a customer's search engine inquiries to market products to them. Many consumers (although not all) view efforts to use their shopping information or other data to target them with more products as an unethical use of data. Monitoring a customer's spending habits to prevent fraud and identity theft and reviewing complaints to develop safer products are not typically considered unethical, because these activities benefit consumers and society. Analyzing all purchases to predict future market trends is also not generally considered unethical, because it looks at data as a whole instead of using personally identifiable information.",
+   "pi": {
+    "code": "NF:150",
+    "area": "NF",
+    "text": "Discuss the importance of ethics in data mining"
+   },
+   "sources": [
+    "Doctor Erick. (2017, March 4). Ethical implications of data mining! Retrieved October 17, 2022, from https://sollers.edu/ethical-implications-of-data-mining/"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "The final deliverable of your project is choosing a name for your company's new product. Which of the following tasks is most likely outside the project's scope:",
+   "choices": {
+    "A": "Seeing how potential names look in different fonts",
+    "B": "Generating potential names for future products",
+    "C": "Conducting a focus group to test potential names",
+    "D": "Brainstorming for names with members of the project team"
+   },
+   "answer": "B",
+   "rationale": "Generating potential names for future products. Your project's goal is to name your company's new product. It would most likely be outside the project's scope to generate potential names for products other than the one you've been assigned. Conducting a focus group to test potential names, seeing how potential names look in different fonts, and brainstorming for names with members of the project team would all be appropriate tasks within the project's scope.",
+   "pi": {
+    "code": "OP:001",
+    "area": "OP",
+    "text": "Develop project plan"
+   },
+   "sources": [
+    "LAP-OP-001—Chart Your Course (Developing a Project Plan)"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "What is the first step you should take when streamlining work processes?",
+   "choices": {
+    "A": "Implement the improvements.",
+    "B": "Ask employees for input.",
+    "C": "Divide the work process into steps.",
+    "D": "Define an individual work process."
+   },
+   "answer": "D",
+   "rationale": "Define an individual work process. When streamlining work processes, the first thing you need to do is define an individual work process. You can't streamline your work if you don't know what you're streamlining. Dividing the work process into steps, asking employees for input, and implementing the improvements are steps that come later in the process.",
+   "pi": {
+    "code": "OP:355",
+    "area": "OP",
+    "text": "Streamline work processes"
+   },
+   "sources": [
+    "Leonard, K. (2017, September 11). How to streamline work process and improve workflow. Retrieved October 17, 2022, from https://smallbusiness.chron.com/streamline-work-process- improve-work-flow-3929.html"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "Akua is in charge of supervising the entire process of getting products into the marketplace, otherwise known as the flow of goods. Akua's job title is most likely",
+   "choices": {
+    "A": "inventory manager.",
+    "B": "supply chain manager.",
+    "C": "chief financial officer.",
+    "D": "line supervisor."
+   },
+   "answer": "B",
+   "rationale": "Supply chain manager. A supply chain manager is in charge of supervising the entire process of getting goods into the marketplace, including coordinating with other companies and vendors. A line supervisor supervises a given team, or line, to ensure quality and productivity. A chief financial officer, or CFO, monitors all of a company's funds and assets. An inventory manager supervises and controls the number of finished products a company has in stock.",
+   "pi": {
+    "code": "OP:443",
+    "area": "OP",
+    "text": "Explain the concept of supply chain"
+   },
+   "sources": [
+    "Hayes, A. (2020, July 1). Supply chain management (SCM): How it works and why it is important. Retrieved October 17, 2022, from https://www.investopedia.com/terms/s/scm.asp"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "Effective collaboration between supply chain partners will most likely result in",
+   "choices": {
+    "A": "higher inventory levels.",
+    "B": "longer lead times.",
+    "C": "lower warehousing costs.",
+    "D": "lower employee turnover."
+   },
+   "answer": "C",
+   "rationale": "Lower warehousing costs. Effective supply chain collaboration will likely result in lower warehousing costs, lower inventory levels, and shorter lead times. Effective supply chain collaboration will not necessarily impact employee turnover.",
+   "pi": {
+    "code": "OP:444",
+    "area": "OP",
+    "text": "Explain the benefits of supply chain collaboration"
+   },
+   "sources": [
+    "Supply Technologies. (2022). The importance of supply chain collaboration. Retrieved October 17, 2022, from http://www.supplytechnologies.com/blog/the-importance-of-supply-chain-collaboration"
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "It's important to __________ all of the corrections you make during a project.",
+   "choices": {
+    "A": "document",
+    "B": "duplicate",
+    "C": "cover up",
+    "D": "accept blame for"
+   },
+   "answer": "A",
+   "rationale": "Document. It's important to track all of the corrections you make during your project. Having a record of all of the changes will make it easy to remember the decisions you've made, and it will provide the documentation to explain what has been done and why. You should not cover up, duplicate, or accept blame for all of the corrections you make during a project.",
+   "pi": {
+    "code": "OP:520",
+    "area": "OP",
+    "text": "Monitor projects and take corrective actions"
+   },
+   "sources": [
+    "LAP-OP-520—Check Your (Project) Pulse (Monitoring Projects and Taking Corrective Actions)"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "A member of a sales team said, \"Our sales always decline this time of year. We just need to wait a few months until they pick up again.\" What barrier to creativity is the sales-team member exhibiting?",
+   "choices": {
+    "A": "Limiting code of behavior",
+    "B": "Stress",
+    "C": "Criticism",
+    "D": "Need to be right the first time"
+   },
+   "answer": "A",
+   "rationale": "Limiting code of behavior. It is easy to fall into patterns of behavior that suffocate creativity. People convinced that their problems are unavoidable won't look for solutions. Stress is due to worry and fatigue. Creativity requires people to explore alternatives and take risks; therefore, people who have to be right the first time can't take the chance of being wrong.",
+   "pi": {
+    "code": "PD:012",
+    "area": "PD",
+    "text": "Demonstrate appropriate creativity"
+   },
+   "sources": [
+    "LAP-PD-012—Imagine That (Demonstrating Creativity)"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "Which of the following statements is true about an employee's role in meeting organizational goals:",
+   "choices": {
+    "A": "An employee's performance goals should align with the organization's overall goals.",
+    "B": "The organization should base its overall goals on an employee's personal strengths.",
+    "C": "Training programs are ineffective tools for assisting employees to achieve organizational goals.",
+    "D": "An employee's attitude is more important in meeting organizational goals than their skill set."
+   },
+   "answer": "A",
+   "rationale": "An employee's performance goals should align with the organization's overall goals. Employees' goals should help the business achieve its overall goals. For example, a business hires a salesperson to sell products. If the employee meets their sales goals, they are helping the business meet its overall sales and profit goals. An individual's skills and strengths are criteria that employers usually consider when hiring employees and should align with the organization's goals. Although an employee's attitude is important, they must have the skills to perform the job. Comprehensive training programs are effective methods for educating employees and preparing them to perform the jobs. When employees are trained and educated, they are more likely to succeed in achieving their goals—goals that help the business achieve its overall goals.",
+   "pi": {
+    "code": "PD:255",
+    "area": "PD",
+    "text": "Ascertain employee's role in meeting organizational goals"
+   },
+   "sources": [
+    "Kinsey, A. (2020, July 13). How to align employees with company goals. Retrieved September 26, 2022, from https://smallbusiness.chron.com/align-employees-company-goals-11667.html"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "The Smith Company decides to ship its products by truck rather than air so it can keep its prices lower than its major competitor. This is an example of a pricing decision that is influenced by",
+   "choices": {
+    "A": "production costs.",
+    "B": "distribution channels.",
+    "C": "physical location.",
+    "D": "promotion objectives."
+   },
+   "answer": "B",
+   "rationale": "Distribution channels. Many factors affect the way a business decides to price its products. The distribution channel is the route that a product takes to get to the consumer. Some transportation methods cost more than others, which can affect the selling price of the product. When a business makes pricing decisions on the basis of physical location, it is considering geographic factors. When a business establishes goals about the way it communicates with consumers, these are promotion objectives. Production costs are pricing considerations that relate to product.",
+   "pi": {
+    "code": "PI:001",
+    "area": "PI",
+    "text": "Explain the nature and scope of the pricing function"
+   },
+   "sources": [
+    "LAP-PI-001—The Price Is Right (Nature of Pricing)"
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "Widget Industries is a new company that is coming out with a new product. A similar product is in the market but has not yet caught on with most consumers. Widget Industries should price its product __________ than its competitors in an attempt to __________.",
+   "choices": {
+    "A": "lower; create an exclusive image",
+    "B": "lower; gain as much of the market as possible",
+    "C": "higher; create a discount image",
+    "D": "higher; gain as much of the market as possible"
+   },
+   "answer": "B",
+   "rationale": "Lower; gain as much of the market as possible. Some new companies set lower prices to get as much of the market as possible right from the start. If the company was trying to create an exclusive image, it would price its products higher than the competition. If the company was trying to create a discount image, it would price its products lower than the competition.",
+   "pi": {
+    "code": "PI:002",
+    "area": "PI",
+    "text": "Explain factors affecting pricing decisions"
+   },
+   "sources": [
+    "LAP-PI-902—Make Cents (Factors Affecting Selling Price)"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "The Cole Company deliberately set its prices very low to drive its primary competitor out of business. This is an example of an unethical practice called",
+   "choices": {
+    "A": "price lining.",
+    "B": "bait-and-switch.",
+    "C": "predatory pricing.",
+    "D": "captive pricing."
+   },
+   "answer": "C",
+   "rationale": "Predatory pricing. Predatory pricing is a tactic that involves a business that prices its products very low so competitors cannot effectively compete in the marketplace. This often causes the competitors to go out of business, which can lead to a monopoly. A monopoly is a condition in which one supplier controls the market, and there are no substitute goods or services readily available. Predatory pricing is unethical and is illegal in many countries. Price lining is the practice of selling products at a limited number of predetermined price points or levels. Captive pricing is a tactic in which the business sets a low price for the primary product and sets high prices for the product's accessories. Bait-and-switch is an activity that involves promoting a low-priced item to attract customers to whom the business then tries to sell a higher-priced item.",
+   "pi": {
+    "code": "PI:015",
+    "area": "PI",
+    "text": "Describe the role of business ethics in pricing"
+   },
+   "sources": [
+    "Houston Chronicle. (2021, April 15). Ethical issues of pricing strategy. Retrieved September 26, 2022, from https://smallbusiness.chron.com/ethical-issues-pricing-strategy-17441.html"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "Bar code symbols that are scanned into computers and used to identify and total information such as the selling prices for products are also called",
+   "choices": {
+    "A": "Uniform Resource Locators.",
+    "B": "Unified Pricing Criteria.",
+    "C": "United Rating Systems.",
+    "D": "Universal Product Codes."
+   },
+   "answer": "D",
+   "rationale": "Universal Product Codes. Universal Product Codes (UPCs) are bar type symbols that provide information such as pricing, model, size, type, and color of specific items. Employees scan bar codes into their electronic cash registers. The registers translate the code into the selling price of the item. Uniform Resource Locators (URLs) are computer-based codes that locate web pages on the internet. Unified Pricing Criteria and United Rating Systems are not terms used to describe technological functions as they relate to pricing issues.",
+   "pi": {
+    "code": "PI:016",
+    "area": "PI",
+    "text": "Explain the use of technology in the pricing function"
+   },
+   "sources": [
+    "Shopify. (n.d.). Universal product code (UPC). Retrieved September 26, 2022, from https://www.shopify.com/encyclopedia/universal-product-code-upc"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Which of the following is an example of technology being used in the pricing function:",
+   "choices": {
+    "A": "A restaurant uses spreadsheets to keep track of inventory.",
+    "B": "A cruise ship operator offers a limited-time-only deal for a special rate.",
+    "C": "A restaurant uses computerized pricing models to determine meal prices.",
+    "D": "A hotel needs more bedsheets, so it emails an order to its supplier."
+   },
+   "answer": "C",
+   "rationale": "A restaurant uses computerized pricing models to determine meal prices. Some companies use technology, such as computerized pricing models, to help determine prices. A cruise ship offering a limited-time-only deal, a restaurant keeping track of inventory using a spreadsheet, and a hotel emailing an order to a supplier are not examples of technology in the pricing function.",
+   "pi": {
+    "code": "PI:016",
+    "area": "PI",
+    "text": "Explain the use of technology in the pricing function"
+   },
+   "sources": [
+    "Bass, B. (n.d.). Technological factors that impact pricing strategies. Retrieved October 17, 2022, from https://smallbusiness.chron.com/technological-factors-impact-pricing-strategies-22398.html"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "UNISYS Corporation offers training with the computer systems and software the company sells to businesses. The training is an example of",
+   "choices": {
+    "A": "a community service.",
+    "B": "a product-related service.",
+    "C": "product positioning.",
+    "D": "product screening."
+   },
+   "answer": "B",
+   "rationale": "A product-related service. A product-related service is a service that is offered with a product, such as instruction, maintenance, delivery, or repair. Product positioning is the consumer's image or impression of a product as compared to that of competitive products. Community service is performed within the community, not within the business. Product screening is the process of considering each idea for a new product and discarding those that seem unworkable.",
+   "pi": {
+    "code": "PM:001",
+    "area": "PM",
+    "text": "Explain the nature and scope of the product/service management function"
+   },
+   "sources": [
+    "LAP-PM-017—Serving Up Products (Nature of Product/Service Management)"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "The way in which a business makes changes in the amount or type of goods or services it offers is known as its",
+   "choices": {
+    "A": "promotional mix.",
+    "B": "product-mix strategy.",
+    "C": "marketing strategy.",
+    "D": "product positioning."
+   },
+   "answer": "B",
+   "rationale": "Product-mix strategy. A strategy is a plan of action. Types of product-mix strategies are expansion, contraction, alteration, trading-up, trading-down, and positioning. A marketing strategy is a plan of action for achieving marketing goals and objectives. A promotional mix is a combination, or blend, of marketing communication channels that a business uses to send its message to consumers. Product positioning is the consumer's image or impression of a product as compared to that of competitive products.",
+   "pi": {
+    "code": "PM:003",
+    "area": "PM",
+    "text": "Explain the concept of product mix"
+   },
+   "sources": [
+    "LAP-PM-003—Mix and Match (The Nature of the Product Mix)"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "Which of the following is a way that businesses can include consumer protection as part of product/service management:",
+   "choices": {
+    "A": "Creative selling",
+    "B": "Accurate labeling",
+    "C": "Precise marketing",
+    "D": "Discount pricing"
+   },
+   "answer": "B",
+   "rationale": "Accurate labeling. One way that businesses can include consumer protection as part of product/service management is by labeling products accurately. Product labels protect consumers by telling them what they need to know in order to use the product safely. The information provided should be as accurate and easy to understand as possible. Discount pricing, creative selling, and precise marketing are not forms of consumer protection.",
+   "pi": {
+    "code": "PM:017",
+    "area": "PM",
+    "text": "Identify consumer protection provisions of appropriate agencies"
+   },
+   "sources": [
+    "LAP-PM-007—Protect and Serve (Consumer Protection)"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "Why do businesses want to meet quality standards?",
+   "choices": {
+    "A": "To decrease profit",
+    "B": "To examine how long it takes to get a job done",
+    "C": "To determine how much work must be done",
+    "D": "To reduce costs"
+   },
+   "answer": "D",
+   "rationale": "To reduce costs. Businesses want to meet quality standards to reduce costs. Managers have recognized that if employees do their jobs right the first time, they can minimize costs. Time isn't wasted redoing work, and fewer products end up as scrap. Time standards relate to how long it takes to get a job done. Quantity standards specify how much work must be done. Managers use standards to increase, rather than decrease, profit.",
+   "pi": {
+    "code": "PM:019",
+    "area": "PM",
+    "text": "Describe the uses of grades and standards in marketing"
+   },
+   "sources": [
+    "LAP-PM-019—Raise the Bar (Grades and Standards)"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "Which of the following is a decision a company might make during the decline stage of the product life cycle:",
+   "choices": {
+    "A": "How to fend off the competition",
+    "B": "What production schedule to follow",
+    "C": "How to increase awareness of the product",
+    "D": "Whether to change the product"
+   },
+   "answer": "D",
+   "rationale": "Whether to change the product. Whether to change the product is one of the choices that needs to be made during the decline stage. During this stage in the product life cycle, the producer also has to decide whether to sell or license the product, recommit to the product line, discount the product, or regionalize the product. Increasing awareness occurs during the introductory stage. Fending off the competition occurs during the maturity stage. The company does not need to decide the production schedule.",
+   "pi": {
+    "code": "PM:024",
+    "area": "PM",
+    "text": "Identify the impact of product life cycles on marketing decisions"
+   },
+   "sources": [
+    "LAP-PM-024—Get a Life (Cycle) (Product Life Cycles)"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "Technology is important to the product/service management function because it helps a business",
+   "choices": {
+    "A": "finance expansions.",
+    "B": "monitor inventory.",
+    "C": "increase revenue.",
+    "D": "select advertising."
+   },
+   "answer": "B",
+   "rationale": "Monitor inventory. Product/Service management is a marketing function that involves obtaining, developing, maintaining, and improving a product or service mix in response to market opportunities. For some businesses, part of the product/service management function involves the purchase of goods for resale. Technology, such as intranet systems and electronic data interchange systems, allow businesses to monitor their inventory and reorder products in efficient ways. Monitoring inventory helps a business make sure that enough products are available for sale. The selling function is responsible for obtaining higher sales volume, which increases a business's revenue. Advertising is a component of a business's promotion function. Finance is a business function that involves obtaining funds to pay for business activities such as expansions.",
+   "pi": {
+    "code": "PM:039",
+    "area": "PM",
+    "text": "Describe the use of technology in the product/service management function"
+   },
+   "sources": [
+    "280 Group. (2022). Product management resources. Retrieved October 17, 2022, from https://280group.com/product-management-resources/"
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "When products and services are managed ethically, customers",
+   "choices": {
+    "A": "are generally free from harm and satisfied with their purchases.",
+    "B": "remain completely unaware of the company and its products.",
+    "C": "are at risk of harm and dissatisfied with their purchases.",
+    "D": "become more likely to file lawsuits against the company."
+   },
+   "answer": "A",
+   "rationale": "Are generally free from harm and satisfied with their purchases. When products and services are managed ethically, customers are safe and satisfied—which results in greater profits and a positive company reputation. Ethical product/service management does not cause customers to remain completely unaware of the company or become more likely to file lawsuits against the company.",
+   "pi": {
+    "code": "PM:040",
+    "area": "PM",
+    "text": "Explain business ethics in product/service management"
+   },
+   "sources": [
+    "LAP-PM-040—Safe and Sound (Ethics in Product/Service Management)"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "An insurance company offers customers a discount when they purchase both a homeowners policy and an automobile policy. The deal benefits customers by providing them with two needed products for less; it benefits the company by bringing in more customers and encouraging more sales. This is an example of",
+   "choices": {
+    "A": "product awareness.",
+    "B": "channel management.",
+    "C": "product bundling.",
+    "D": "sales volume analysis."
+   },
+   "answer": "C",
+   "rationale": "Product bundling. Bundling is a marketing strategy that involves offering several products for sale as one combined product. When done right, product bundling can lead to increased sales for businesses and greater customer satisfaction. An example of product bundling is a homeowners and automobile insurance package for less than the price of buying each product separately. Another example is a meal from a fast-food restaurant that combines a burger, fries, and a drink for one low price. Sales volume analysis is a breakdown of sales volume data that allows a company to measure its actual sales against a number of different criteria. Product awareness refers to the target market's knowledge and understanding of a certain brand or product. Channel management refers to processes by which marketers ensure that products are distributed to customers efficiently and effectively.",
+   "pi": {
+    "code": "PM:041",
+    "area": "PM",
+    "text": "Describe the nature of product bundling"
+   },
+   "sources": [
+    "Leonard, K. (2018, October 23). Product bundling strategy. Retrieved October 17, 2022, from https://smallbusiness.chron.com/product-bundling-strategy-41789.html"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "To gain a competitive advantage, a business carefully selects channel members and trains them to provide customers with superior expertise and service. This business is positioning its products by focusing on",
+   "choices": {
+    "A": "product attributes.",
+    "B": "customization.",
+    "C": "quality at an exceptional value.",
+    "D": "channel differentiation."
+   },
+   "answer": "D",
+   "rationale": "Channel differentiation. The positioning strategies that businesses use depend on many factors including the type of product and the business's objectives. Businesses that use selective distribution channels choose the dealers and distributors (channel members) who will best represent the brand, be willing to learn about the product, and work hard to market the product for the business. By selecting the best suited distributors, the business is differentiating itself through its channel members. Depending on the business's objectives, the dealers or channel members will be responsible for communicating product attributes, quality, and value to the end users. Customization involves creating unique or one-of-a-kind products or activities for individuals or specific groups.",
+   "pi": {
+    "code": "PM:042",
+    "area": "PM",
+    "text": "Describe factors used by marketers to position products/services"
+   },
+   "sources": [
+    "LAP-PM-042—Getting Piece of Mind (Factors Used To Position Products/Services)"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "All existing goods and services began with a(n)",
+   "choices": {
+    "A": "financial investment.",
+    "B": "solution.",
+    "C": "idea.",
+    "D": "target market."
+   },
+   "answer": "C",
+   "rationale": "Idea. The development of a product involves a process. The first step in product development is coming up with an idea. An idea is the result of mental thought processes. Once the idea for a product exists, it is possible to determine the needed financial investment and the target market for the product. A solution is an answer to a problem. Solutions to problems result from the generation of ideas.",
+   "pi": {
+    "code": "PM:127",
+    "area": "PM",
+    "text": "Identify methods/techniques to generate a product idea"
+   },
+   "sources": [
+    "LAP-PM-127—Unleash Your Mind (Techniques for Generating Product Ideas)"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "Which of the following is the type of branding that differentiates an organization from its competitors:",
+   "choices": {
+    "A": "Corporate",
+    "B": "Universal",
+    "C": "Product",
+    "D": "Loyalty"
+   },
+   "answer": "A",
+   "rationale": "Corporate. A corporate brand is all of the combined impressions, images, or experiences associated with a company or parent entity. Disney is an example of a corporate brand. The Disney theme parks and resorts, Marvel Entertainment, ABC and ESPN television networks, and consumer products are areas within the Disney corporate brand. Product brands are the combined impressions, images, and experiences associated with a particular good, service, or product line. Loyalty and universal are not types of brands.",
+   "pi": {
+    "code": "PM:206",
+    "area": "PM",
+    "text": "Explain the nature of corporate branding"
+   },
+   "sources": [
+    "LAP-PM-206—Corporate Identity (Nature of Corporate Branding)"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "To effectively position a brand in the marketplace, a company should first decide what __________ makes it stand out from the competition.",
+   "choices": {
+    "A": "marketing tactic",
+    "B": "advertising platform",
+    "C": "unique selling proposition",
+    "D": "packaging"
+   },
+   "answer": "C",
+   "rationale": "Unique selling proposition. A company's unique selling proposition is one of the most important factors for a brand's success and differentiates it from the competition. Although packaging, marketing tactics, and advertising platforms can help a brand stand out in the marketplace, these are only secondary to the unique selling proposition of a brand.",
+   "pi": {
+    "code": "PM:207",
+    "area": "PM",
+    "text": "Describe factors used by businesses to position corporate brands"
+   },
+   "sources": [
+    "Entrepreneur. (2022). Unique selling proposition (USP). Retrieved October 17, 2022, from https://www.entrepreneur.com/encyclopedia/unique-selling-proposition-usp"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "PetFast pet store is known for its low prices and great value. The store frequently advertises its weekly sales, during which customers can get bulk pet foods for discounted prices. This is an example of corporate",
+   "choices": {
+    "A": "strategizing.",
+    "B": "price fixing.",
+    "C": "modeling.",
+    "D": "positioning."
+   },
+   "answer": "D",
+   "rationale": "Positioning. Corporate positioning involves using marketing methods to convince target consumers to buy from the company instead of the competition. In this case, PetFast used its low prices as its positioning strategy to attract budget-conscious customers. Corporate modeling, price fixing, and strategizing are not terms used to describe positioning.",
+   "pi": {
+    "code": "PM:207",
+    "area": "PM",
+    "text": "Describe factors used by businesses to position corporate brands"
+   },
+   "sources": [
+    "Markgraf, B. (2017). A corporate positioning strategy. Retrieved October 17, 2022, from http://smallbusiness.chron.com/corporate-positioning-strategy-64502.html"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "“Our video will improve your golf swing in just 14 days—or your money back.” This USP is related to the",
+   "choices": {
+    "A": "product and pricing strategy.",
+    "B": "offer and guarantee.",
+    "C": "offer and placement.",
+    "D": "guarantee and placement."
+   },
+   "answer": "B",
+   "rationale": "Offer and guarantee. This unique selling proposition (USP) is related to the offer (a better golf swing in 14 days) and the guarantee (like it, or get your money back). USPs can also be related to the product itself, the pricing strategy, or placement; however, this particular example refers to offer and guarantee.",
+   "pi": {
+    "code": "PM:272",
+    "area": "PM",
+    "text": "Identify company's unique selling proposition"
+   },
+   "sources": [
+    "LAP-PM-272—Stand Out (Unique Selling Proposition)"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "One way promotional activities directly benefit businesses is",
+   "choices": {
+    "A": "increased product sales.",
+    "B": "deceptive advertising.",
+    "C": "debates over controversial issues.",
+    "D": "a reduction in costs."
+   },
+   "answer": "A",
+   "rationale": "Increased product sales. Businesses use promotion to spread the word to consumers that they offer certain products, which often results in increased product sales. Businesses may also benefit from a more favorable corporate image. Deceptive advertising and debates over controversial issues are disadvantages to the business. Promotional activities typically require additional costs, not a reduction in costs.",
+   "pi": {
+    "code": "PR:001",
+    "area": "PR",
+    "text": "Explain the role of promotion as a marketing function"
+   },
+   "sources": [
+    "LAP-PR-901—Razzle Dazzle (Nature of Promotion)"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "A business informing customers about the new, free services being offered is an example of __________ promotion.",
+   "choices": {
+    "A": "public service",
+    "B": "patronage",
+    "C": "product",
+    "D": "public relations"
+   },
+   "answer": "B",
+   "rationale": "Patronage. Patronage promotion is a type of institutional promotion designed to promote a firm's features or prestige. Presenting information about a business's features that will benefit the consumer, such as free services, is another way to sell the firm for nonproduct reasons. Public service promotion is a type of institutional promotion that informs consumers about non-controversial issues that are in the public's interest. Public relations promotion is a type of institutional promotion created to deal with controversial public issues that are related to a company or its products. Product promotion is a type of promotion that aims to persuade consumers to buy a good or service.",
+   "pi": {
+    "code": "PR:002",
+    "area": "PR",
+    "text": "Explain the types of promotion (i.e., institutional, product)"
+   },
+   "sources": [
+    "LAP-PR-902—Know Your Options (Product and Institutional Promotion)"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "What is an example of publicity?",
+   "choices": {
+    "A": "Billboard",
+    "B": "Direct mail",
+    "C": "Company television commercial",
+    "D": "Company news release"
+   },
+   "answer": "D",
+   "rationale": "Company news release. Publicity is a nonpersonal form of promotion that is not paid for by the company or individual that receives it. A news release would be prepared by the company but presented at the publisher's expense. Direct mail, a billboard, and a company television commercial are examples of advertising.",
+   "pi": {
+    "code": "PR:003",
+    "area": "PR",
+    "text": "Identify the elements of the promotional mix"
+   },
+   "sources": [
+    "LAP-PR-903—Spread the Word (Nature of the Promotional Mix)"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "In what stage of a product's life cycle would a company spend the least amount of money on promoting the product?",
+   "choices": {
+    "A": "Introductory",
+    "B": "Maturity",
+    "C": "Declining",
+    "D": "Growth"
+   },
+   "answer": "C",
+   "rationale": "Declining. In the declining stage, newer products are entering the market, taking the place of existing ones. Companies may slow or stop production, and they do not invest heavily in promotion. In the growth stage, promotions become competitive so that the company's share of the market will increase. The introductory stage is the introduction of the new product to the market. Maturity is the stage in which the product is well established.",
+   "pi": {
+    "code": "PR:003",
+    "area": "PR",
+    "text": "Identify the elements of the promotional mix"
+   },
+   "sources": [
+    "LAP-PR-903—Spread the Word (Nature of the Promotional Mix)"
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "Marcy is ready to buy a new computer, and she has saved up enough money to buy the model she wants. This is an example of",
+   "choices": {
+    "A": "demand.",
+    "B": "market price.",
+    "C": "elasticity.",
+    "D": "supply."
+   },
+   "answer": "A",
+   "rationale": "Demand. For demand to exist, consumers must have both the desire and the ability to purchase the product. Supply is the amount of the product that sellers are willing and able to offer for sale at a specified price in a given time period. Market price is the actual price that prevails in a market at any particular moment. Elasticity is an indication of how changes in price will affect changes in the amounts demanded and supplied.",
+   "pi": {
+    "code": "EC:005",
+    "area": "EC",
+    "text": "Explain the principles of supply and demand"
+   },
+   "sources": [
+    "LAP-EC-011—It's the Law (Supply and Demand)"
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "Illustrations used in a supermarket's print ads are examples of illustrations that focus on the",
+   "choices": {
+    "A": "product in an appropriate setting.",
+    "B": "benefits of the product.",
+    "C": "product itself.",
+    "D": "product's features."
+   },
+   "answer": "C",
+   "rationale": "Product itself. Most supermarket advertisements simply show pictures of available products. Illustrations that focus on specific details of the product, rather than on the product as a whole, are focusing on the product's features. Illustrations of products such as furniture or clothing often show those products in an appropriate setting. A \"before and after\" illustration is an example of an illustration that shows the benefits of using a product.",
+   "pi": {
+    "code": "PR:014",
+    "area": "PR",
+    "text": "Explain the components of advertisements"
+   },
+   "sources": [
+    "Hudgins, C. (2019, February 4). 7 elements of print advertising. Retrieved September 26, 2022, from http://smallbusiness.chron.com/7-elements-print-advertising-15325.html"
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "Which of the following is an example of direct mail:",
+   "choices": {
+    "A": "Broadcasting a TV commercial",
+    "B": "Developing a sales presentation",
+    "C": "Reading a manufacturer's information",
+    "D": "Mailing a brochure to a consumer's home"
+   },
+   "answer": "D",
+   "rationale": "Mailing a brochure to a consumer's home. Direct marketing involves communicating messages directly to the customers or potential customers who are most likely to act upon the message content or offer. A form of direct marketing is direct mail, which is a promotional medium that comes to consumers' homes and businesses in the form of letters, catalogs, postcards, brochures, faxes, etc. A TV commercial is advertising, which is a nonpersonal presentation of ideas, images, and products. A salesperson develops a sales presentation, which is an activity of the selling function. There is not enough information provided to determine if the manufacturer's information is a direct-mail piece.",
+   "pi": {
+    "code": "PR:089",
+    "area": "PR",
+    "text": "Explain the nature of direct marketing channels"
+   },
+   "sources": [
+    "Clark, B., Basteri, C.G., Gassen, C., & Walker, M. (2014). Marketing dynamics (3rd ed.) [pp. 481- 486]. Tinley Park, IL: Goodheart-Willcox."
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "When developing promotional activities, a business should consider how to accomplish its goal of attracting consumer attention in an effective and __________ way.",
+   "choices": {
+    "A": "tasteful",
+    "B": "vague",
+    "C": "intangible",
+    "D": "inflexible"
+   },
+   "answer": "A",
+   "rationale": "Tasteful. When developing promotional activities (e.g., advertisements), it is important for a business to create interest and recognition for the product or company, but not offend the target market with distasteful material. An intangible item is something that cannot be detected through the senses. Promotional activities are tangible because people can see, hear, touch, and/or taste them. A vague message is unclear. Advertisers usually want to make sure that the audience understands the advertising message. Inflexible is a term that means that something is rigid or unable to adapt to a situation. The flexibility of promotional activities depends on the product and the company's goals.",
+   "pi": {
+    "code": "PR:099",
+    "area": "PR",
+    "text": "Describe the use of business ethics in promotion"
+   },
+   "sources": [
+    "Juneja, P. (2019). Ethics in advertising. Retrieved September 26, 2022, from https://www.managementstudyguide.com/advertising-ethics.htm"
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "Which of the following is the most efficient, cost-effective way for a business to promote goods and services to customers who want to receive product information:",
+   "choices": {
+    "A": "Direct mail",
+    "B": "Spam email",
+    "C": "Opt-in email",
+    "D": "Indirect mail"
+   },
+   "answer": "C",
+   "rationale": "Opt-in email. When a business uses opt-in email, it sends electronic promotional messages with a recipient's permission. Email is a cost-effective way to send promotional messages because the business is sending information only to individuals who want the information. Another advantage to using opt-in email is that the business does not spend money on postage, printing, telephone calls, etc. Direct mail is sent through the postal service to consumers' homes and businesses. This is one of the most expensive forms of promotion. Spam is \"junk\" email, which is an unsolicited message sent to a recipient. Recipients often discard spam without reading it. Indirect mail is direct mail that the recipient passes to another person.",
+   "pi": {
+    "code": "PR:100",
+    "area": "PR",
+    "text": "Describe the use of technology in the promotion function"
+   },
+   "sources": [
+    "Newberry, C. (2020, September 9). Social media advertising 101: How to get the most out of your ad budget. Retrieved September 26, 2022, from https://blog.hootsuite.com/social-media-advertising/"
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "In a free-enterprise economic system, promotional practices are often subject to regulation by governmental systems, consumer groups, and __________ organizations.",
+   "choices": {
+    "A": "nonprofit",
+    "B": "competitive",
+    "C": "liability",
+    "D": "industry"
+   },
+   "answer": "D",
+   "rationale": "Industry. Governments often restrict businesses in terms of their promotional activities. Some countries have independent groups (e.g., Public Citizen) that work to influence government regulation on the behalf of the consumer. In addition, many industries (e.g., media, financial services, utilities) have self-regulatory procedures in place to protect the integrity of their field. Competitive is a general term used to describe the level of rivalry between two or more businesses to attract scarce customer dollars. Nonprofit is a legal business structure. Liability is defined as debt.",
+   "pi": {
+    "code": "PR:101",
+    "area": "PR",
+    "text": "Describe the regulation of promotion"
+   },
+   "sources": [
+    "Saylor Academy. (2015, March 20). Advertising regulation: Who looks out for us? Retrieved September 26, 2022, from https://saylordotorg.github.io/text_launch-advertising-and-promotion-in- real-time/s06-04-advertising-regulation-who-loo.html"
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "Word-of-mouth marketing is based on the idea that",
+   "choices": {
+    "A": "consumers trust brands over other consumers.",
+    "B": "cheaper marketing is always more effective.",
+    "C": "consumers trust each other more than brands.",
+    "D": "paid advertising no longer works."
+   },
+   "answer": "C",
+   "rationale": "Consumers trust each other more than brands. Word-of-mouth marketing is based on the idea that the power has shifted to the consumer because consumers trust each other more than they trust companies or brands, not that consumers trust brands over other consumers. Cheaper marketing is not always more effective, and paid advertising still works for the masses.",
+   "pi": {
+    "code": "PR:247",
+    "area": "PR",
+    "text": "Describe word-of-mouth channels used to communicate with targeted audiences"
+   },
+   "sources": [
+    "McMillen, J. (2021, July 22). Word-of-mouth marketing: Building a strategy that really works. Retrieved September 26, 2022, from https://www.yotpo.com/resources/word-of-mouth-marketing/"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "Which of the following is an example of a pull sales promotion strategy:",
+   "choices": {
+    "A": "A booth at a trade show",
+    "B": "A buy one, get one free deal",
+    "C": "A slotting allowance",
+    "D": "A sales incentive program"
+   },
+   "answer": "B",
+   "rationale": "A buy one, get one free deal. A pull sales promotion strategy involves a producer promoting its products directly to the consumer. Offering a buy one, get one free deal is an example of this because it targets the consumer and encourages demand for the product. Push sales promotion strategies involve a producer promoting its products to intermediaries, who then promote the products to the consumers. A booth at a trade show is a push sales promotion strategy because it allows a company to expose its products to other manufacturers, retailers, and wholesalers. A sales incentive program is also an example of push strategy because it encourages salespeople to increase promotional efforts rather than target the consumer. A slotting allowance is a cash premium paid to a retailer to cover the costs of displaying a manufacturer's products on its shelves. It encourages the retailer to sell certain products, so it is a push strategy.",
+   "pi": {
+    "code": "PR:249",
+    "area": "PR",
+    "text": "Identify communications channels used in sales promotion"
+   },
+   "sources": [
+    "Tutor2U. (2022, March 21). Marketing promotion: What are push and pull strategies? Retrieved September 26, 2022, from https://www.tutor2u.net/business/reference/marketing-promotion-what- are-push-and-pull-strategies"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "A salesperson's most accessible resource person for product information is usually a(n)",
+   "choices": {
+    "A": "customer.",
+    "B": "area manager.",
+    "C": "manufacturer.",
+    "D": "coworker."
+   },
+   "answer": "D",
+   "rationale": "Coworker. This might be a more experienced salesperson or a buyer. One of the buyer's main duties is to keep salespeople informed about the merchandise that is for sale. Area managers, customers, and manufacturers can all be sources of information about a product, but they are not always available when the salesperson has a question.",
+   "pi": {
+    "code": "SE:062",
+    "area": "SE",
+    "text": "Acquire product information for use in selling"
+   },
+   "sources": [
+    "LAP-SE-062—Get Informed (Acquiring Product Information for Use in Selling)"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "Businesses that deliberately interpret marketing information inaccurately and present those findings to consumers may be guilty of using that information in an unethical way to",
+   "choices": {
+    "A": "develop surveys.",
+    "B": "solve problems.",
+    "C": "promote products.",
+    "D": "analyze opinions."
+   },
+   "answer": "C",
+   "rationale": "Promote products. Some businesses misuse the marketing information they obtain through research to develop advertising and promote products. Businesses sometimes obtain information specifically to support their point of view and use this information, which is not exactly accurate, to promote products. An example is a business that conducts a very limited survey for the purpose of advertising that the majority of respondents prefer its product to the product of a competitor. Legitimate research that provides accurate, unbiased marketing information is often used in advertising. Surveys are often developed to collect marketing information, which is then analyzed and used to solve problems.",
+   "pi": {
+    "code": "IM:025",
+    "area": "IM",
+    "text": "Explain the role of ethics in marketing-information management"
+   },
+   "sources": [
+    "LAP-IM-025—Info With Integrity (Ethics in Marketing-Information Management)"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "When a customer buying an appliance, piece of electronics, or vehicle asks questions about repairs, the salesperson should explain features and benefits relating to its",
+   "choices": {
+    "A": "history.",
+    "B": "appearance and style.",
+    "C": "service and warranty.",
+    "D": "popularity."
+   },
+   "answer": "C",
+   "rationale": "Service and warranty. When a customer buying an appliance, piece of electronics, or vehicle asks questions about repairs, the salesperson should explain features and benefits relating to its service and warranty. In some cases, whether or not a customer buys depends on the service your company offers and/or the warranty on the product. These factors may convince the customer to buy, and they are more important to a practical customer than a product’s popularity, appearance, style, or history.",
+   "pi": {
+    "code": "SE:109",
+    "area": "SE",
+    "text": "Analyze product information to identify product features and benefits"
+   },
+   "sources": [
+    "LAP-SE-109—Find Features, Boost Benefits (Feature-Benefit Selling)"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "Ryan goes to the grocery store every week and buys food to feed his family. Ryan's purchases are most likely driven by which need in Maslow's hierarchy of needs?",
+   "choices": {
+    "A": "Physiological",
+    "B": "Belonging",
+    "C": "Self-actualization",
+    "D": "Safety"
+   },
+   "answer": "A",
+   "rationale": "Physiological. The lowest (or most basic) needs in Maslow's hierarchy are physiological—the needs for air, food, drink, shelter, and sleep. By going to the grocery store to purchase food, Ryan is satisfying his physiological needs. Safety/Security, belonging, and self-actualization are all higher-level needs that are not met by food.",
+   "pi": {
+    "code": "SE:359",
+    "area": "SE",
+    "text": "Discuss motivational theories that impact buying behavior"
+   },
+   "sources": [
+    "ProfileTree. (2018, May 10). Maslow's hierarchy of needs: The key to understanding your target customers? Retrieved October 17, 2022, from https://www.profiletree.com/maslows-hierarchy-of- needs/"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "Which of the following is a result of building and maintaining a loyal clientele:",
+   "choices": {
+    "A": "Increased selling costs",
+    "B": "Decreased sales volume",
+    "C": "Reduced selling costs",
+    "D": "Lower income and profit"
+   },
+   "answer": "C",
+   "rationale": "Reduced selling costs. Making the first sale to a new customer can cost a company a lot of money. Between advertising, determining wants and needs, and building a new relationship, the costs add up quickly. Once businesses have built a loyal clientele, they can cut back on some of these expensive activities—reducing their overall selling costs. Maintaining a loyal clientele increases, not decreases, sales volume because loyal customers return to buy on a regular basis. This leads to increased income and profit—not lower income and profit.",
+   "pi": {
+    "code": "SE:828",
+    "area": "SE",
+    "text": "Explain key factors in building a clientele"
+   },
+   "sources": [
+    "LAP-SE-828—Keep Them Loyal (Key Factors in Building Clientele)"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "A business's selling policies are beneficial to customers when they",
+   "choices": {
+    "A": "provide customers with limited credit options.",
+    "B": "ensure that all customers are treated fairly.",
+    "C": "maximize profitability and achieve sales goals.",
+    "D": "restrict the salespeople's selling activities."
+   },
+   "answer": "B",
+   "rationale": "Ensure that all customers are treated fairly. Selling policies are the general rules established by management to guide the personal selling effort and outline how things must be done. Selling policies are beneficial to customers because they ensure that all customers receive fair and equitable treatment. Although some businesses offer credit options, not all businesses do. If credit requirements are too rigid, then they are not beneficial to many customers. A disadvantage to salespeople of selling policies occurs when the policies are rigid and inflexible, which can restrict the salesperson's authority, which in turn can negatively affect a customer's experience with the business. Selling policies that maximize profitability and help achieve sales goals are advantages to the business rather than to the customers.",
+   "pi": {
+    "code": "SE:932",
+    "area": "SE",
+    "text": "Explain company selling policies"
+   },
+   "sources": [
+    "LAP-SE-932—Sell Right (Selling Policies)"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "An investor is looking at a company's business plan for a new product launch and wants to find information on the industry trends that inspired the new product's development. This investor would probably turn to the __________ section.",
+   "choices": {
+    "A": "strategy and implementation",
+    "B": "product(s) offered",
+    "C": "market analysis",
+    "D": "appendices"
+   },
+   "answer": "C",
+   "rationale": "Market analysis. The market analysis includes industry trends and market insights that support the business plan's main purpose. The product(s) offered section describes the business's products and services but doesn't detail the industry trends or market research. The appendices hold extra bits of information that support points already made in the business plan. Strategy and implementation explain how the company will put the business plan into action.",
+   "pi": {
+    "code": "SM:013",
+    "area": "SM",
+    "text": "Develop business plan"
+   },
+   "sources": [
+    "LAP-SM-013—Plan for Success (Creating a Business Plan)"
+   ]
+  }
+ ]
+}

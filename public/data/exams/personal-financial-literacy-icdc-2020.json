@@ -1,0 +1,2113 @@
+{
+ "id": "personal-financial-literacy-icdc-2020",
+ "cluster": "Personal Financial Literacy",
+ "level": "ICDC",
+ "stage": "ICDC",
+ "year": 2020,
+ "variant": 1,
+ "title": "ICDC 2020",
+ "sourcePdf": "Personal Financial Literacy-20261203T162202Z-1-001/Personal Financial Literacy/ICDC/ICDC_2020.pdf",
+ "testNumber": null,
+ "questions": [
+  {
+   "n": 1,
+   "stem": "In what type of court would a breach of contract lawsuit be filed?",
+   "choices": {
+    "A": "Fraud",
+    "B": "Criminal",
+    "C": "Civil",
+    "D": "Appellate"
+   },
+   "answer": "C",
+   "rationale": "Civil. Civil courts generally are the venue for cases that involve complaints about breaches of contract, noncriminal harm, or monetary damages. Criminal courts are for violations of law that could endanger public safety. Fraud court is not a real court. Appellate courts are for appeals from lower courts.",
+   "pi": {
+    "code": "BL:002",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "AllBusiness. (n.d.). When can you sue for breach of contract? Retrieved February 19, 2020, from https://www.allbusiness.com/when-can-you-sue-for-breach-of-contract-4141-1.html"
+   ]
+  },
+  {
+   "n": 2,
+   "stem": "Kevin recently purchased a car by taking out a loan from the bank. However, Kevin is unable to pay back the loan, and the bank seizes the vehicle. The bank was able to do this because the car had a",
+   "choices": {
+    "A": "rebate.",
+    "B": "warranty.",
+    "C": "lien.",
+    "D": "ledger."
+   },
+   "answer": "C",
+   "rationale": "Lien. A lien is a legal claim to an item of property that protects the seller if the buyer does not complete his/her payments. Because Kevin was not able to complete his payments, the bank executed the lien and seized the vehicle, likely to sell it to repay the loan. A warranty is a promise made by the seller to the consumer that the seller will repair or replace a product that does not perform as expected. A rebate is a return of part of the price a customer pays for a good or service; usually offered by the product's manufacturer. A ledger is the accounting record for a specific department or area of the business.",
+   "pi": {
+    "code": "BL:071",
+    "area": "BL",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Kenton, W. (2018, June 12). Lien. Retrieved February 17, 2020, from https://www.investopedia.com/terms/l/lien.asp"
+   ]
+  },
+  {
+   "n": 3,
+   "stem": "When working with clients, financial professionals should communicate honestly and transparently. Not only is this good practice, it is also part of their __________ responsibility.",
+   "choices": {
+    "A": "personal",
+    "B": "corporate",
+    "C": "fiduciary",
+    "D": "social"
+   },
+   "answer": "C",
+   "rationale": "Fiduciary. A fiduciary is someone who acts on behalf of another party. As part of this arrangement, the fiduciary is obligated to act in the best interest of that person or persons. When working with clients, financial professionals take on fiduciary responsibility and must act in the best interests of the other party when managing assets, providing advice, etc. Corporate responsibility is a business's active efforts to create a positive impact on its employees, the community, and the environment. Personal responsibility is taking ownership of your behavior and the consequences of your behavior. Social responsibility is the duty of business to contribute to the well-being of society.",
+   "pi": {
+    "code": "CR:012",
+    "area": "CR",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Kagan, J. (2019, June 25). Fiduciary. Retrieved February 19, 2020, from https://www.investopedia.com/terms/f/fiduciary.asp"
+   ]
+  },
+  {
+   "n": 4,
+   "stem": "Cynthia has found that her wants and needs change throughout the year. It is winter now, so Cynthia really wants sunshine, which is an example of a",
+   "choices": {
+    "A": "environmental concern.",
+    "B": "human resource.",
+    "C": "capital good.",
+    "D": "natural resource."
+   },
+   "answer": "D",
+   "rationale": "Natural resource. Any resource that is found in nature and used to produce goods and services is considered a natural resource. Natural resources are sometimes generally referred to as land, but they include much more than land itself. Nature provides a wide variety of resources, including land; minerals such as iron ore, gold, silver, and copper; energy reserves such as oil, coal, and natural gas; lakes, rivers, oceans, and other bodies of water; wildlife and vegetation; air; and weather conditions such as sunshine, precipitation, and wind. Human resources are people. Any manufactured or constructed item that is used to produce goods and services is considered a capital good. While natural resources are provided by nature, capital goods are created by people.",
+   "pi": {
+    "code": "EC:003",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EC-014—Be Resourceful (Economic Resources)"
+   ]
+  },
+  {
+   "n": 5,
+   "stem": "In economics, our __________ wants compete for our __________ resources.",
+   "choices": {
+    "A": "unlimited; limited",
+    "B": "impossible; possible",
+    "C": "greatest; smallest",
+    "D": "hidden; vast"
+   },
+   "answer": "A",
+   "rationale": "Unlimited; limited. Economics is the study of how to meet unlimited, competing wants with limited resources. It is the process of deciding how to get the most with the least—obtaining the greatest satisfaction from the least amount of resources. Limited personal financial resources affect the choices people make because they can't satisfy all wants at once. This means that we must choose which wants to satisfy at any one time because our resources are limited.",
+   "pi": {
+    "code": "EC:001",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EC-006—Are You Satisfied? (Economics and Economic Activities)"
+   ]
+  },
+  {
+   "n": 6,
+   "stem": "When inflation occurs, the purchasing power of currency is",
+   "choices": {
+    "A": "uneven.",
+    "B": "increased.",
+    "C": "unchanged.",
+    "D": "reduced."
+   },
+   "answer": "D",
+   "rationale": "Reduced. A steady rise in the general price levels of goods and services over time is known as inflation. When inflation occurs, the purchasing power of the dollar is reduced. In other words, your money won't buy as much tomorrow as it will today. It's important to note that inflation is a general trend. The average prices of goods and services in an economy may go up over a certain period of time, but that doesn't mean that the price of each individual product has gotten higher. During inflation, the purchasing power of currency is not increased, unchanged, or uneven.",
+   "pi": {
+    "code": "EC:083",
+    "area": "EC",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EC-083—Up, Up, and Away (Inflation)"
+   ]
+  },
+  {
+   "n": 7,
+   "stem": "To earn money over the summer, Eli mows lawns in his neighborhood. He recently approached his neighbor Mr. Samuels to ask if he could mow his lawn once a week for $10. Mr. Samuels agreed that Eli could mow his lawn once a week for the summer, but only for a rate of $8. Eli thinks about this arrangement and ultimately agrees, deciding he is OK with a smaller weekly payment because he knows his work on Mr. Samuel's lawn will likely lead to more referrals. What type of negotiation style did Eli demonstrate?",
+   "choices": {
+    "A": "Combative",
+    "B": "Accommodating",
+    "C": "Avoidant",
+    "D": "Competitive"
+   },
+   "answer": "B",
+   "rationale": "Accommodating. People who accommodate others might find themselves doing or agreeing to something they don't really like. One person might \"give in,\" hoping to gain something else during another negotiation. The negotiator settles for a short-term loss now, with the hope of acquiring a long-term win later. The combative style means you're ready to fight for what you want at any cost. The competitive style occurs when one or both parties view the situation as a rivalry or game-like challenge. With the avoidance style, you do what you can to steer clear of an uncomfortable or unpleasant experience.",
+   "pi": {
+    "code": "EI:062",
+    "area": "EI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EI-062—Make It a Win-Win (Negotiation in Business)"
+   ]
+  },
+  {
+   "n": 8,
+   "stem": "What type of negotiation strategy involves using “give-and-take” tactics?",
+   "choices": {
+    "A": "Limited authority",
+    "B": "Good cop/Bad cop",
+    "C": "Bargaining",
+    "D": "Silence"
+   },
+   "answer": "C",
+   "rationale": "Bargaining. With bargaining, each person proposes solutions and uses \"give-and-take\" tactics to reach an agreement. You may have to give up something, but you get something in return. Good cop/Bad cop is a negotiating strategy involving at least two people on one side of the negotiation; of the two, one is reasonable and agrees with the opposing party, while the other is unreasonable and disagrees with the opposing party. Limited authority is a negotiating strategy in which one person claims that s/he does not have the authority to make a decision and must consult another person who is not present during the negotiation process. Silence is a negotiating strategy that involves listening but not speaking—often used when a situation becomes emotionally heated or when the other party does not like a specific message.",
+   "pi": {
+    "code": "EI:062",
+    "area": "EI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EI-062—Make It a Win-Win (Negotiation in Business)"
+   ]
+  },
+  {
+   "n": 9,
+   "stem": "Alec has refused to give up his position during a negotiation because he wants to achieve the best possible outcome for himself, no matter what. Alec is using a(n) __________ negotiating style.",
+   "choices": {
+    "A": "combative",
+    "B": "avoidant",
+    "C": "collaborative",
+    "D": "competitive"
+   },
+   "answer": "A",
+   "rationale": "Combative. A combative negotiating style is exemplified by one or both parties considering only their interests and fighting to achieve a desired outcome at any cost. An avoidant negotiating style is one in which a person's relationships and outcomes are not important, or one in which a party has another plan to meet his/her needs. A collaborative style is one in which two parties work together to reach a mutually beneficial agreement. A competitive negotiating style is one in which one or both parties view the negotiation as a game-like challenge or a rivalry; one or both parties consider only their interests to achieve a desired outcome.",
+   "pi": {
+    "code": "EI:062",
+    "area": "EI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-EI-062—Make It a Win-Win (Negotiation in Business)"
+   ]
+  },
+  {
+   "n": 10,
+   "stem": "Lee is a high school student interested in becoming an entrepreneur. What personal skills and interests should she have to be successful as an entrepreneur?",
+   "choices": {
+    "A": "A need for guidance",
+    "B": "A preference for stability",
+    "C": "A dislike for taking risks",
+    "D": "A passion to solve issues"
+   },
+   "answer": "D",
+   "rationale": "A passion to solve issues. An entrepreneur is someone who identifies an opportunity to create new value, develops and offers a unique product, assumes the risks of starting and building a business, focuses on the improvement and growth of that business, and receives personal and financial rewards for her/his efforts. To be successful, an entrepreneur needs to be able to identify and creatively solve problems through innovative products and services. Because of their profession, entrepreneurs must be comfortable with taking risks and understand that there is little guidance or stability.",
+   "pi": {
+    "code": "EN:039",
+    "area": "EN",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Hayes, A. (2020, January 28). Entrepreneur. Retrieved February 5, 2020, from https://www.investopedia.com/terms/e/entrepreneur.asp"
+   ]
+  },
+  {
+   "n": 11,
+   "stem": "Louise just purchased an accounting and payroll software application for her new business. In which of the following categories would this startup cost appear:",
+   "choices": {
+    "A": "Borrowing costs",
+    "B": "Advertising and promotion",
+    "C": "Research expenses",
+    "D": "Technological expenses"
+   },
+   "answer": "D",
+   "rationale": "Technological expenses. Software is defined as programs that instruct computers to perform specific operations. A new accounting and payroll software application would instruct the business's computers to perform accounting and payroll functions. As a result, Louise would list the cost of the software under technological startup expenses. Other technological expenses include costs for information systems and a website. Accounting and payroll software is not related to advertising and promotion, research expenses, or borrowing costs.",
+   "pi": {
+    "code": "EN:009",
+    "area": "EN",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Morah, C. (2019, November 27). Business startup costs: It's in the details. Retrieved February 17, 2020, from https://www.investopedia.com/articles/pf/09/business-startup- costs.asp"
+   ]
+  },
+  {
+   "n": 12,
+   "stem": "Julia has recently opened her own coffee shop. With all of the time she spends getting the new business up and running, she has missed her daughter's last four soccer games. This is an example of a(n) __________ risk that many entrepreneurs face when starting a business.",
+   "choices": {
+    "A": "reputational",
+    "B": "technological",
+    "C": "financial",
+    "D": "emotional"
+   },
+   "answer": "D",
+   "rationale": "Emotional. When starting a new venture, many entrepreneurs need to dedicate time, energy, and resources to getting that business off the ground. As a result, entrepreneurs take many different risks to possibly gain reward. Emotional risks are those that involve feelings or social relationships, such as marital strain or family problems, as demonstrated in this example. Entrepreneurs also take technological, financial, and reputational risks, but those risks are not demonstrated here.",
+   "pi": {
+    "code": "EN:010",
+    "area": "EN",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Sherman, F. (2019, February 4). Risks of starting a new business. Retrieved February 6, 2020, from https://smallbusiness.chron.com/risks-starting-new-business-4195.html"
+   ]
+  },
+  {
+   "n": 13,
+   "stem": "Louis wants to spend no more than $400 (including sales tax) for a new computer. He is considering a few different options for how to pay for the computer. Which of the following forms of payment could result in a total cost to Louis of more than $400:",
+   "choices": {
+    "A": "Credit card",
+    "B": "Debit card",
+    "C": "Personal check",
+    "D": "Cash"
+   },
+   "answer": "A",
+   "rationale": "Credit card. Paying with a credit card is the same as borrowing money from a bank to make a purchase. Typically, when a person borrows money from a bank, the bank charges an interest rate and the borrower is required to pay the amount they borrowed in addition to any interest charges that are added to the amount borrowed. This is how paying with a credit card can end up costing more than the amount of the purchase. Debit cards, cash, and personal checks are ways to pay for a purchase with money that the buyer already has, which means that person is not borrowing money and will not be charged interest.",
+   "pi": {
+    "code": "FI:058",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Gitman, L.J., Billingsley, R., & Joehnk, M.D. (2017). Personal financial planning (14th ed.) [Lesson 6-2a]. Boston, MA: Cengage Learning, Inc."
+   ]
+  },
+  {
+   "n": 14,
+   "stem": "Sam is looking for a form of financial exchange that best fits her needs. She needs something that is mobile, convenient, and instantly tracks transactions. She prefers not to borrow money, so Sam also wants something that is linked to money she already has. What form of financial exchange is best for Sam?",
+   "choices": {
+    "A": "Check",
+    "B": "Credit card",
+    "C": "Cash",
+    "D": "Debit card"
+   },
+   "answer": "D",
+   "rationale": "Debit card. Similar to a check, a debit card is a form of financial exchange that allows individuals to draw money from a checking account. Unlike a check, a debit card makes automatic transactions that are immediately trackable. Cash transactions are difficult to track. Credit cards are a form of financial exchange that allows an individual to make payments using borrowed funds.",
+   "pi": {
+    "code": "FI:058",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Cussen, M.P. (2019, July 26). Credit cards vs. debit cards: What's the difference? Retrieved February 11, 2020, from https://www.investopedia.com/articles/personal- finance/050214/credit-vs-debit-cards-which-better.asp"
+   ]
+  },
+  {
+   "n": 15,
+   "stem": "Paper money like the U.S. dollar, the euro, and the Indian rupee is also called",
+   "choices": {
+    "A": "fiduciary wealth.",
+    "B": "commodity money.",
+    "C": "fiat money.",
+    "D": "discretionary income."
+   },
+   "answer": "C",
+   "rationale": "Fiat money. Fiat money is a type of currency with no inherent value but receives value due to government backing. For example, a U.S. dollar has little value because it is paper, but it receives value because it is the legal currency of the issuing government. Commodity money has inherent value as a type of exchange, such as gold or silver. Fiduciary wealth is not a recognized type of currency and is not related to paper money. Discretionary income is money a person has to spend on wants after her/his needs are met.",
+   "pi": {
+    "code": "FI:059",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Zeder, R. (2019, July 30). The four different types of money. Retrieved February 11, 2020, from https://quickonomics.com/different-types-of-money/"
+   ]
+  },
+  {
+   "n": 16,
+   "stem": "Kali is a salaried employee. This means that she is paid at a(n) __________ rate.",
+   "choices": {
+    "A": "hourly",
+    "B": "fixed",
+    "C": "overtime",
+    "D": "fair"
+   },
+   "answer": "B",
+   "rationale": "Fixed. A salary is a fixed payment made to an employee for work completed. If Kali makes $52,000 a year, then she is paid $1,000 weekly no matter how many hours she works. If Kali earned an hourly wage, then she would be paid according to the number of hours she works, which could be less than, equal to, or more than 40 hours a week. Salaried employees are not paid for overtime. Just because Kali is salaried does not mean that her earnings are fair.",
+   "pi": {
+    "code": "FI:061",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Accounting Tools. (2018, December 9). The difference between salary and wages. Retrieved February 7, 2020, from https://www.accountingtools.com/articles/what-is-the-difference- between-salary-and-wages.html"
+   ]
+  },
+  {
+   "n": 17,
+   "stem": "Generally, price inflation means that people",
+   "choices": {
+    "A": "make less money.",
+    "B": "can afford more goods.",
+    "C": "make more money.",
+    "D": "can afford fewer goods."
+   },
+   "answer": "D",
+   "rationale": "Can afford fewer goods. Inflation is an increase in the cost of goods and services. If the prices of these goods and services go up, then people are able to buy fewer of them with their limited wages. Price deflation, which involves prices for goods and services decreasing, means people can purchase more with their wages. The change in price does not mean there is a change in wages. Wage inflation and deflation affects the amount of money people have to spend.",
+   "pi": {
+    "code": "FI:062",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "McBride, C. (2019, January 11). How does inflation effect the purchasing power of money. Retrieved February 7, 2020, from https://smallbusiness.chron.com/inflation-effect- purchasing-power-money-696.html"
+   ]
+  },
+  {
+   "n": 18,
+   "stem": "What type of mortgage should Cynthia get if she wants her mortgage payment to stay the same every month?",
+   "choices": {
+    "A": "30-year",
+    "B": "Adjustable-rate",
+    "C": "15-year",
+    "D": "Fixed-rate"
+   },
+   "answer": "D",
+   "rationale": "Fixed-rate. A fixed-rate mortgage offers the benefit of guaranteeing that the interest rate and monthly payment for the mortgage loan will stay the same for the full term of the loan. The interest rate on an adjustable-rate mortgage is subject to change at certain intervals based on changes in the interest rate market. Therefore, an adjustable-rate mortgage does not have a guaranteed interest rate and the monthly payment for this kind of mortgage loan will shift and change over time. Both fixed-rate and adjustable-rate mortgages are often available in 15- or 30-year terms, so the span of the loan will not necessarily determine whether the interest rate or monthly payment will stay the same.",
+   "pi": {
+    "code": "FI:002",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Gitman, L.J., Billingsley, R., & Joehnk, M.D. (2017). Personal financial planning (14th ed.) [Lesson 5-6c]. Boston, MA: Cengage Learning, Inc."
+   ]
+  },
+  {
+   "n": 19,
+   "stem": "Karen enjoys spending money when she goes out with her friends, but recently she has decided to decrease her spending in order to save money for concert tickets. Karen's friends want to hang out this Saturday. Which of the following activities should Karen suggest so she can stay focused on her financial goal:",
+   "choices": {
+    "A": "Eat dinner at the mall food court",
+    "B": "See the newest action movie",
+    "C": "Play basketball in the park",
+    "D": "Shop for discount books"
+   },
+   "answer": "C",
+   "rationale": "Play basketball in the park. Because Karen's goal is to buy concert tickets, she needs to save money to put toward those tickets. In order to save money, Karen needs to decrease her spending. Playing basketball in the park is a free activity. Seeing a movie at the cinema, eating dinner at a restaurant in the food court, and shopping for books (even if discounted), are all activities that cost money. Thus, to spend the least amount of money when she sees her friends this weekend, Karen should play in the park.",
+   "pi": {
+    "code": "FI:065",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Fontinelle, A. (2019, July 15). Why saving money is important. Retrieved February 10, 2020, from https://www.investopedia.com/articles/personal-finance/031215/why-saving-money- important.asp"
+   ]
+  },
+  {
+   "n": 20,
+   "stem": "Joe's financial goal is to have an emergency fund. To reach this goal, one of his first steps should be to",
+   "choices": {
+    "A": "set an aggressive deadline to motivate himself to be successful.",
+    "B": "hire a financial advisor to provide expertise and guidance.",
+    "C": "save as much money as he can and then calculate his total.",
+    "D": "determine if this goal is short-term, medium-term, or long-term."
+   },
+   "answer": "D",
+   "rationale": "Determine if this goal is short-term, medium-term, or long-term. Determining whether a financial goal is short-term, medium-term, or long-term should be one of the first steps in goal setting. This information will inform other steps you need to take: estimating the cost, setting a deadline, and creating a budget. Hiring a financial advisor as the first step is premature. Saving as much money as possible before calculating a total is trying to reach a goal without a plan. Deadlines should be realistic—if too aggressive, you might get discouraged and never reach your goal.",
+   "pi": {
+    "code": "FI:065",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Huffstetler, E. (2019, January 21). This financial goals worksheet will keep you on track: Planning makes it happen. Retrieved February 19, 2020, from https://www.thebalanceeveryday.com/how-to-set-financial-goals-1388522."
+   ]
+  },
+  {
+   "n": 21,
+   "stem": "Which of the following is an obstacle to meeting a financial goal of paying off credit card debt:",
+   "choices": {
+    "A": "Budgets",
+    "B": "Interest on balances",
+    "C": "Deductibles",
+    "D": "Insurance copayments"
+   },
+   "answer": "B",
+   "rationale": "Interest on balances. Interest increases the amount of money owed if a balance remains on a credit card. Interest can make it difficult to pay off a credit card because the balance continues to grow. Budgets are tools to allocate money to achieving financial goals. A deductible is the amount of money paid for services before insurance kicks in. Insurance copayments are just the portion of a medical bill that a person will pay, while insurance pays for the remainder of the cost.",
+   "pi": {
+    "code": "FI:065",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Kagan, J. (2018, April 9). Credit card debt. Retrieved February 20, 2020, from https://www.investopedia.com/terms/c/credit-card-debt.asp"
+   ]
+  },
+  {
+   "n": 22,
+   "stem": "Sara has recently been given a $10 weekly allowance. She wants to be as effective with her money as possible, and she has already started to develop spending, saving, and sharing goals. What tool would best help Sara achieve these goals?",
+   "choices": {
+    "A": "A budget",
+    "B": "A bank account",
+    "C": "A debit card",
+    "D": "A checkbook"
+   },
+   "answer": "A",
+   "rationale": "A budget. A budget is an estimation of income and expense for a specific amount of time. For example, if Sara were to make a budget, her estimated income is $10. A budget would then help her calculate how much money she has left after expenses to work toward her spending, saving, and sharing goals. A bank account would give Sara a place to put her money, but it doesn't necessarily help her plan out her spending, saving, and sharing goals. A debit card or checkbook would make it easier for Sara to spend, but they would not help her reach her saving and sharing goals.",
+   "pi": {
+    "code": "FI:066",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Ganti, A. (2019, June 25). Budget. Retrieved February 10, 2020, from https://www.investopedia.com/terms/b/budget.asp"
+   ]
+  },
+  {
+   "n": 23,
+   "stem": "Sam's family has just had a baby. What should Sam do with his financial plan?",
+   "choices": {
+    "A": "Continue to follow his plan as he has been",
+    "B": "Submit a copy of the plan to be notarized",
+    "C": "Reassess the plan and modify it as needed",
+    "D": "Create a completely different plan from scratch"
+   },
+   "answer": "C",
+   "rationale": "Reassess the plan and modify it as needed. As much as we want to make a plan and stick to it, that isn't always possible when life constantly changes. That means the plan needs to receive modifications occasionally, especially when a big life event happens like having a baby. Financial plans do not need to be notarized. The new family member might render the original plan inaccurate or unfeasible. It might not be necessary to create a completely different financial plan from scratch when some modification to the original plan will suffice.",
+   "pi": {
+    "code": "FI:066",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Thune, K. (2020, January 27). The 6 steps of financial planning. Retrieved February 20, 2020, from https://www.thebalance.com/the-6-steps-of-financial-planning-2466498"
+   ]
+  },
+  {
+   "n": 24,
+   "stem": "Pru, who is 23 years old, is considering whether to invest money in the stock market to build her retirement savings. What advantage does Pru have in investing in stocks at her age versus someone much older than her?",
+   "choices": {
+    "A": "Pru has loans to pay right now.",
+    "B": "Pru can expect constant, sustained growth.",
+    "C": "Pru can take on more investment risk.",
+    "D": "Pru needs to establish good credit."
+   },
+   "answer": "C",
+   "rationale": "Pru can take on more investment risk. Young investors have more time to recover from market fluctuations than someone who is older. Therefore, young investors can afford to take more risks when investing than older individuals can. The stock market does not experience constant, sustained growth. Instead, it can go up or down and does not grow all the time. If someone is able to invest in the market and have success with growth over time, the proceeds could be used to pay off loans in the future, but not right now. Investing in the market has very little to do with establishing credit.",
+   "pi": {
+    "code": "FI:270",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Amadeo, K. (2020, Feb. 11). Benefits of investing in stocks vs. disadvantages. Retrieved February 13, 2020, from https://www.thebalance.com/stock-investing-for-the-individual- investor-3306182."
+   ]
+  },
+  {
+   "n": 25,
+   "stem": "Delilah is developing her personal financial plan, which includes an investing plan. As a young professional, she is hoping to invest money now so that she has something to live off of in retirement. Delilah's investment goal is best characterized by which of the following strategies:",
+   "choices": {
+    "A": "Income",
+    "B": "Growth",
+    "C": "Safety",
+    "D": "Merit"
+   },
+   "answer": "A",
+   "rationale": "Income. There are three general strategies for investment: income, growth, and safety. Income investment involves investing money now so that you can use it later, such as in your retirement, when you no longer earn a consistent paycheck. Growth investment involves long-term investment for capital gains. Safety investment involves minimizing risk to protect the original investment. Merit investment is not a recognized type of investment.",
+   "pi": {
+    "code": "FI:270",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Anspach, D. (2019, June 25). How to build an investment plan that works for you. Retrieved February 20, 2020, from https://www.thebalance.com/an-investment-plan-requires-5-key- considerations-2388541"
+   ]
+  },
+  {
+   "n": 26,
+   "stem": "Which of the following is an example of an asset to include when you are determining your net worth:",
+   "choices": {
+    "A": "Insurance premiums",
+    "B": "Car payments",
+    "C": "A car",
+    "D": "Streaming service subscription"
+   },
+   "answer": "C",
+   "rationale": "A car. A car is an asset because you own it. Car payments, insurance premiums, and a streaming service subscription are all things you are paying for and could potentially reduce your net worth, even if they are helpful or entertaining.",
+   "pi": {
+    "code": "FI:562",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Folger, J. (2019, May 7). Why knowing your net worth is important. Retrieved February 20, 2020, from https://www.investopedia.com/articles/pf/13/importance-of-knowing-your-net- worth.asp#net-worth—assets-liabilities"
+   ]
+  },
+  {
+   "n": 27,
+   "stem": "Which of the following is the best way to estimate the value of an asset when you determine your net worth:",
+   "choices": {
+    "A": "Generously",
+    "B": "Optimistically",
+    "C": "Liberally",
+    "D": "Conservatively"
+   },
+   "answer": "D",
+   "rationale": "Conservatively. A conservative estimate of an asset's value prevents you from exaggerating the value of the asset and thereby falsely inflating your personal net worth. The estimates need to be realistic. Optimistically, liberally, or generously estimating the value of assets could inflate the asset portion of the net worth equation and give a person a false sense of financial security.",
+   "pi": {
+    "code": "FI:562",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Folger, J. (2019, August 11). Assets that increase your net worth. Retrieved February 20, 2020, from https://www.investopedia.com/articles/pf/12/assets-that-increase-net-worth.asp"
+   ]
+  },
+  {
+   "n": 28,
+   "stem": "Mark makes $52,000 a year. Looking at his pay stub, he sees he earned $1,000 dollars this week and gets to take $800 of it home. The $1,000 Mark earned this week is his",
+   "choices": {
+    "A": "net income.",
+    "B": "gross income.",
+    "C": "salary.",
+    "D": "budget."
+   },
+   "answer": "B",
+   "rationale": "Gross income. Gross income refers to the amount of money a person or business makes before taxes. In this scenario, Mark made $1,000 before any tax deductions were made. Net income is the money remaining after taxes are deducted from the gross income. In this case, Mark's net income is $800. Mark's salary, or the fixed amount of money he made in a year, is $52,000. A budget is an estimate of income and expense for a specific period of time.",
+   "pi": {
+    "code": "FI:067",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Kenton, W. (2020, January 7). Gross income. Retrieved February 10, 2020, from https://www.investopedia.com/terms/g/grossincome.asp"
+   ]
+  },
+  {
+   "n": 29,
+   "stem": "What level of government is most likely to use tax revenues to fund the country's defense?",
+   "choices": {
+    "A": "State/Provincial",
+    "B": "Federal",
+    "C": "Local",
+    "D": "Municipal"
+   },
+   "answer": "B",
+   "rationale": "Federal. The federal government uses tax revenues to benefit the country as a whole, while smaller levels of government use revenue to benefit those within their corresponding areas. In addition to defense and security, the federal government often uses tax revenue to fund major health programs and make improvements in infrastructure. State/Provincial, local, and municipal governments also use taxes to benefit citizens, but they would not contribute to a country's defense as a whole.",
+   "pi": {
+    "code": "FI:067",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "TurboTax. (2019). How are federal taxes spent? Retrieved February 18, 2020, from https://turbotax.intuit.com/tax-tips/general/how-are-federal-taxes-spent/L6kinGuUt"
+   ]
+  },
+  {
+   "n": 30,
+   "stem": "A common payroll deduction is employer-sponsored life insurance. This is usually an example of a __________ deduction.",
+   "choices": {
+    "A": "federal",
+    "B": "mandatory",
+    "C": "one-time",
+    "D": "voluntary"
+   },
+   "answer": "D",
+   "rationale": "Voluntary. On each paycheck an individual receives, there are often both mandatory and voluntary deductions. Voluntary deductions, or those individuals elect to be made, can include additional life insurance, charitable contributions, and retirement deductions. Mandatory deductions can include federal income tax, state/provincial taxes, and social security taxes in some areas. Life insurance deductions are recurring. Life insurance is not a federal deduction.",
+   "pi": {
+    "code": "FI:068",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Heathfield, S.M. (2019, January 19). Everything you need to know about payroll deductions. Retrieved February 10, 2020, from https://www.thebalancecareers.com/payroll-deductions- 1918223"
+   ]
+  },
+  {
+   "n": 31,
+   "stem": "Kerry is writing a check for her rent payment, which is due today. When writing her check, she sees a blank field titled “Pay to the order of.” What should Kerry put in this field?",
+   "choices": {
+    "A": "The date the check was written",
+    "B": "The reason the check was written",
+    "C": "The recipient of the check",
+    "D": "The dollar amount of the check"
+   },
+   "answer": "C",
+   "rationale": "The recipient of the check. The line “Pay to the order of” gives check-writers a space to list the person or organization receiving the check. If you are not sure how to write the recipient of the check, you can ask “Whom should I make this check out to?” Including the reason that the check was written is optional and can be included in the “memo” field. The date the check was written should go in the “date” field. The amount of the check is written twice, once numerically and once with words.",
+   "pi": {
+    "code": "FI:560",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Pritchard, J. (2019, November 20). How to write a check: A step-by-step guide. Retrieved February 11, 2020, from https://www.thebalance.com/how-to-write-a-check-4019395"
+   ]
+  },
+  {
+   "n": 32,
+   "stem": "Kerry always obtains and saves receipts for her __________, which are a tax deductible expense.",
+   "choices": {
+    "A": "rent payments",
+    "B": "political contributions",
+    "C": "charitable gifts",
+    "D": "lunch with coworkers"
+   },
+   "answer": "C",
+   "rationale": "Charitable gifts. A deduction is a tax write-off that reduces the gross amount of an individual's income, which in turn reduces the taxes owed. Deductible expenses include donations to qualified charities. By claiming the charitable gift deduction, you can decrease your taxable income and lower your tax bill. To successfully claim the charitable contribution deduction, you need to donate cash or property, contribute to a qualified tax-exempt organization, and meet recordkeeping requirements. Political contributions, rent payments, and lunches with coworkers are not expenses that are tax deductible.",
+   "pi": {
+    "code": "FI:069",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Perez, W. (2020, January 18). The tax deduction for charitable donations: Rules and guidelines for deducting charitable contributions in 2019. Retrieved February 11, 2020, from https://www.thebalance.com/tax-deduction-for-charity-donations-3192983"
+   ]
+  },
+  {
+   "n": 33,
+   "stem": "Romaiza is looking at her monthly bank statement for her checking account. For the month, she had two separate withdrawals for $4.75 each, a $125 deposit, another $9 withdrawal, a $744 deposit, and a $378 withdrawal. Romaiza started the month with $1,049 in her account. What should the balance of Romaiza's statement be at the end of the month?",
+   "choices": {
+    "A": "$1,526.25",
+    "B": "$1,521.50",
+    "C": "$1,539.50",
+    "D": "$1,516.75"
+   },
+   "answer": "B",
+   "rationale": "$1,521.50. To determine what Romaiza's balance should be at the end of the month, first add together her deposits ($125 + $744 = $869). Then, add together her withdrawals ($4.75 + $4.75 + $9 + $378 = $396.50). Add her total deposits to her starting balance ($1,049 + $869 = $1,918). Lastly, subtract the total withdrawals from that sum to find her remaining balance ($1,918 - $396.50 = $1,521.50).",
+   "pi": {
+    "code": "FI:070",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Burnette, M. (2018, March 8). What is a bank statement? Retrieved February 11, 2020, from https://www.nerdwallet.com/blog/banking/checking/understanding-bank-statement/"
+   ]
+  },
+  {
+   "n": 34,
+   "stem": "Paige makes sure to check the bank statements each month for her personal savings account. It is her responsibility to",
+   "choices": {
+    "A": "report any discrepancies.",
+    "B": "calculate monthly balances.",
+    "C": "negotiate interest rates.",
+    "D": "monitor credit card activity."
+   },
+   "answer": "A",
+   "rationale": "Report any discrepancies. A savings account is a lending investment in which individuals lend money to a bank to earn interest. The bank will send Paige her bank statement, either paper or electronic, each month, and it is Paige's responsibility to make sure the bank has accurately reported any withdrawals, deposits, and balances. Savings accounts do not have credit cards. Paige is not responsible for calculating monthly balances or negotiating interest rates for her personal savings account.",
+   "pi": {
+    "code": "FI:070",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Barone, A. (2020, January 30). Bank statement. Retrieved February 11, 2020, from https://www.investopedia.com/terms/b/bank-statement.asp"
+   ]
+  },
+  {
+   "n": 35,
+   "stem": "Which of the following is most likely to be an unwise purchase to make using credit:",
+   "choices": {
+    "A": "An education",
+    "B": "A house",
+    "C": "A car",
+    "D": "A hot tub"
+   },
+   "answer": "D",
+   "rationale": "A hot tub. Credit is the arrangement by which people can purchase now and pay later. Credit is often used for large purchases. Credit should be used for purchases that are necessary or provide value. For example, buying a house will give the buyer additional assets. Paying for an education will increase earning potential and represents good return on investment. Buying a car is often necessary to get to and from work, which provides compensation. Paying for a hot tub is not a wise use of credit, because it is a purchase made from a want rather than a need.",
+   "pi": {
+    "code": "FI:071",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Money Instructor. (n.d.) Using credit wisely. Retrieved February 17, 2020, from http://content.moneyinstructor.com/510/using-credit-wisely.html"
+   ]
+  },
+  {
+   "n": 36,
+   "stem": "Cara is thinking about getting a credit card. Which of the following is a wise use of her new line of credit:",
+   "choices": {
+    "A": "Take advantage of cash advances",
+    "B": "Pay more than the minimum payment",
+    "C": "Apply for several more credit cards",
+    "D": "Keep the credit balance high"
+   },
+   "answer": "B",
+   "rationale": "Pay more than the minimum payment. Only paying the minimum amount due each month means that, in the future, you are expected to pay both the balance due and an additional fee for interest. The longer you take to pay off a balance, the more you will actually pay. Thus, paying more than the minimum payment demonstrates financial responsibility and saves you money in the long run. Cash advances are often not good deals for borrowers and should not be used impulsively. Juggling too many credit cards can lead to unwise financial decisions and might negatively affect your credit. Keeping the balance high means getting close to the credit limit, which can affect credit and result in additional fees if you go over the limit.",
+   "pi": {
+    "code": "FI:071",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Irby, L. (2019, June 25). Basic tips to use credit cards wisely. Retrieved February 18, 2020, from https://www.thebalance.com/using-credit-cards-4073400"
+   ]
+  },
+  {
+   "n": 37,
+   "stem": "Among other factors, lenders generally evaluate __________ to determine a potential borrower's ability to repay debt.",
+   "choices": {
+    "A": "credit reports",
+    "B": "insurance premiums",
+    "C": "bank addresses",
+    "D": "credit unions"
+   },
+   "answer": "A",
+   "rationale": "Credit reports. A credit report is a document that contains details of an individual's credit history, which is a historic record of an individual's ability to repay debts. By assessing the credit report, lenders have a better sense of whether the potential borrower has the responsibility and capacity to repay debt. Lenders do not usually evaluate insurance premiums, bank addresses, or credit unions when assessing creditworthiness.",
+   "pi": {
+    "code": "FI:072",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Twin, A. (2019, June 25). Credit report. Retrieved February 17, 2020, from https://www.investopedia.com/terms/c/creditreport.asp"
+   ]
+  },
+  {
+   "n": 38,
+   "stem": "Kinan's identity was stolen, and he needs to dispute an inaccuracy in his credit report data. He should reach out to __________ to have the mistake corrected.",
+   "choices": {
+    "A": "the police",
+    "B": "the credit bureau",
+    "C": "his financial advisor",
+    "D": "the IFRS"
+   },
+   "answer": "B",
+   "rationale": "The credit bureau. Once a mistake on the credit report has been identified, you should reach out to the reporting credit bureau to fix the mistake. This communication should include your contact information and supporting documentation. While the police and your financial advisor may be sympathetic to your unfortunate situation, they will not be able to help as readily as the reporting credit bureau will. The IFRS stands for International Financial Reporting Standards, a set of international guidelines and procedures governing accounting practices.",
+   "pi": {
+    "code": "FI:073",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Hipp, D. (2019, August 16). How to dispute an error on your credit report. Retrieved February 17, 2020, from https://www.creditkarma.com/credit-cards/i/dispute-error-credit-report/"
+   ]
+  },
+  {
+   "n": 39,
+   "stem": "Which of the following is an example of a strong password:",
+   "choices": {
+    "A": "Allen28",
+    "B": "Passw0rd",
+    "C": "Wx4!#kbSeM8n$",
+    "D": "1234!"
+   },
+   "answer": "C",
+   "rationale": "Wx4!#kbSeM8n$. Wx4!#kbSeM8n$ is a strong password because it is not a normal word and has numerous special characters. Passw0rd is too close to the word \"Password\" and is also very common. Allen28 is also too normal and does not have any special characters. 1234! is also too commonly used, even with the addition of the exclamation mark.",
+   "pi": {
+    "code": "FI:073",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Webroot. (n.d.). How do I create a strong and unique password. Retrieved February 19, 2020, from https://www.webroot.com/in/en/resources/tips-articles/how-do-i-create-a-strong- password"
+   ]
+  },
+  {
+   "n": 40,
+   "stem": "Failing to pay bills on time may result in growing __________, which makes it harder to borrow money.",
+   "choices": {
+    "A": "discounts",
+    "B": "credit",
+    "C": "assets",
+    "D": "debt"
+   },
+   "answer": "D",
+   "rationale": "Debt. Debt is the money owed by a business or individual to others. If someone does not pay money back to the person s/he borrowed from, s/he is indebted to that person. This debt could appear on a credit report and cause potential borrowing problems. A discount is a deduction from the price of goods. Credit is the arrangement by which businesses or individuals can purchase now and pay later. Assets are anything of value that a business or individual owns.",
+   "pi": {
+    "code": "FI:565",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Irby, L. (2019, November 20). 12 possible reasons your credit card was denied. Retrieved February 18, 2020, from https://www.thebalance.com/denied-credit-card-application-960247"
+   ]
+  },
+  {
+   "n": 41,
+   "stem": "The first time Nancy's bills were due, she paid them Tuesday after work. The next time, she paid them Saturday morning before her family went camping. Nancy forgot to pay her bills the next time they were due. The time after that, Nancy almost forgot to pay again. What is most likely to help Nancy remember to pay her bills?",
+   "choices": {
+    "A": "Schedule a weekly time to pay her bills",
+    "B": "Make all bills and statements electronic",
+    "C": "Keep all bills in her top desk drawer",
+    "D": "Pay all bills well before their due dates"
+   },
+   "answer": "A",
+   "rationale": "Schedule a weekly time to pay her bills. Different bills have different due dates, and it can be confusing to remember what is due when. By scheduling a weekly time to pay her bills, Nancy will have a placeholder on her calendar to remind her that she needs to pay. Making all bills electronic might not remind Nancy to pay her bills, as she might miss important emails. Keeping bills in a drawer will keep them out of sight and therefore easily forgotten. Paying bills well before their due dates is a good practice but will not help Nancy remember to pay her bills.",
+   "pi": {
+    "code": "FI:565",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Kay, S. (2019, October 20). How to organize your bill-paying process. Retrieved February 11, 2020, from https://www.thebalance.com/organize-your-bill-paying-process-3544879"
+   ]
+  },
+  {
+   "n": 42,
+   "stem": "Most bank credit cards calculate finance charges by multiplying the average daily balance by the number of days in a billing cycle and the",
+   "choices": {
+    "A": "annual proportional revenues.",
+    "B": "average purchase ratio.",
+    "C": "average potential returns.",
+    "D": "annual percentage rate."
+   },
+   "answer": "D",
+   "rationale": "Annual percentage rate. The annual percentage rate (APR) is the interest rate that the bank charges for borrowing money with a credit card. To calculate the amount of finance charges assessed to the borrower, most banks multiply the APR by the number of days in the billing cycle and the average daily balance. Average purchase ratio, average potential returns, and annual proportional revenues are not terms associated with calculating finance charges.",
+   "pi": {
+    "code": "FI:782",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Irby, L. (2019, December 9). Average daily balance finance charge calculation. Retrieved February 13, 2020, from https://www.thebalance.com/average-daily-balance-finance-charge- calculation-960236"
+   ]
+  },
+  {
+   "n": 43,
+   "stem": "Matt is buying a new car. There is a vehicle he likes at Dealership A, but before he makes his purchase, he visits three other dealerships to look at similar vehicles to make sure he is getting the best deal. This is an example of",
+   "choices": {
+    "A": "merchandising.",
+    "B": "impulse spending.",
+    "C": "currency speculation.",
+    "D": "comparison shopping."
+   },
+   "answer": "D",
+   "rationale": "Comparison shopping. Comparison shopping is the act of visiting other businesses to learn what competing stores are selling and the prices they charge in order to get the best price for the product(s) or service(s) you want or need. Matt demonstrated comparison shopping by visiting multiple businesses to compare prices before making a purchase decision. Currency speculation means buying, selling, or holding currencies in an effort to profit from fluctuations in exchange rates. Merchandising is a career involving the selection of products so that the right goods are in the right place at the right time to make a profit. Impulse spending is spending that is the result of an on-the-spot decision and not part of an overall spending plan.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Business Dictionary. (n.d.) Comparison shopping. Retrieved February 12, 2020, from http://www.businessdictionary.com/definition/comparison-shopping.html"
+   ]
+  },
+  {
+   "n": 44,
+   "stem": "Jen has many goals. She wants to purchase a new car, redecorate her room, and save enough money to buy tickets to see her favorite band. However, she doesn't have the financial resources to make all of this happen right now. Jen needs to __________ her goals.",
+   "choices": {
+    "A": "eliminate one of",
+    "B": "rearrange",
+    "C": "prioritize",
+    "D": "forget about"
+   },
+   "answer": "C",
+   "rationale": "Prioritize. Prioritizing means determining the order of completion based on their importance. Because Jen doesn't have the money to make all of her goals happen right now, she needs to determine which to focus on first and in which order the other goals will follow. Jen does not yet have an order to achieve her goals, so rearranging them will not help. Eliminating one of her goals might not solve her dilemma and could be important enough that the elimination is not wise. Forgetting about her goals is also not a responsible decision. Just because Jen doesn't have the money now doesn't mean she never will—with smart goal-setting, she can reach all of her goals in time.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Huffstetler, E. (2019, January 21). This financial goals worksheet will keep you on track: Planning makes it happen. Retrieved February 19, 2020, from https://www.thebalanceeveryday.com/how-to-set-financial-goals-1388522."
+   ]
+  },
+  {
+   "n": 45,
+   "stem": "Cora is shopping at the mall and wants to purchase a new video game for $60. She knows that the sales tax is 7%. Cora has $65 with her. Does she have enough money to pay for the new game?",
+   "choices": {
+    "A": "No; the total price of the game is $70.20.",
+    "B": "Yes; the total price of the game is $60.42.",
+    "C": "No; the total price of the game is $65.40.",
+    "D": "Yes; the total price of the game is $64.20."
+   },
+   "answer": "D",
+   "rationale": "Yes; the total price of the game is $64.20. To calculate the total cost of the game, Cora needs to first calculate the sales tax for the game. To do that, she needs to multiply the cost of the video game by the tax rate ($60 X .07 = $4.20). Then, to determine the total amount including tax, she needs to add the tax due to the original sales price ($4.20 + $60 = $64.20). Because the total amount due is less than $65, Cora has enough money for the game.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Merritt, C. (n.d.) Example of a sales tax. Retrieved February 10, 2020, from https://smallbusiness.chron.com/example-sales-tax-67794.html"
+   ]
+  },
+  {
+   "n": 46,
+   "stem": "Jared's friends want to go out to dinner tonight, but Jared isn't sure he wants to go. He has been trying to make smart financial decisions ever since he got his first job six months ago, so he wants to save his money and spend sparingly. However, he doesn't want to miss out on an opportunity to spend time with his friends. What is the best course of action for Jared?",
+   "choices": {
+    "A": "Order something to-go from the restaurant while his friends stay",
+    "B": "Eat dinner at home alone while his friends go out to eat",
+    "C": "Go out to dinner but neglect to leave any service tip",
+    "D": "Suggest the friend group go to a cost-conscious restaurant"
+   },
+   "answer": "D",
+   "rationale": "Suggest the friend group go to a cost-conscious restaurant. By going out to eat with his friends but selecting a less expensive restaurant, Jared is able to satisfy both of his goals: spend less money and spend time with his friends. Eating dinner at home would be the cheapest option, but then Jared would not see his friends. Going out to dinner but not leaving a tip is considered rude and might not save Jared that much money. Ordering something from the restaurant but taking it to-go means Jared would both spend more money than he needs to by eating out and not be able to eat with his friends.",
+   "pi": {
+    "code": "FI:783",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Livingston, A. (n.d.) 10 ways to save money eating out at restaurants. Retrieved February 18, 2020, from https://www.moneycrashers.com/save-money-eating-out-restaurants/"
+   ]
+  },
+  {
+   "n": 47,
+   "stem": "Why do stock prices tend to fall during a recession?",
+   "choices": {
+    "A": "Unemployment decreases.",
+    "B": "Profits are expected to drop.",
+    "C": "Sponsorships become more common.",
+    "D": "Bonds are a less stable investment."
+   },
+   "answer": "B",
+   "rationale": "Profits are expected to drop. A recession is a period of economic decline. During a recession, profits are generally anticipated to drop, making stocks less valuable. Unemployment tends to increase during a recession. Sponsorships are not typically related to recessions or general stock prices. Bonds are generally a more stable investment compared to stocks at every point in the business cycle.",
+   "pi": {
+    "code": "FI:574",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Pettinger, T. (2018, December 9). Relationship between stock market and economy. Retrieved February 18, 2020, from https://www.economicshelp.org/blog/541/economics/relationship-between-stock-market-and- economy/"
+   ]
+  },
+  {
+   "n": 48,
+   "stem": "Clarissa is looking for a financial institution that can help her set up a checking account, a savings account, and a credit card. Ideally, this institution will provide services to the general public, rather than a specialized business consumer. What financial institution will best fit Clarissa's needs?",
+   "choices": {
+    "A": "Commercial bank",
+    "B": "Retail bank",
+    "C": "Central bank",
+    "D": "Investment bank"
+   },
+   "answer": "B",
+   "rationale": "Retail bank. Retail banks are financial institutions used by the general public for their personal finance needs. Retail banks offer a variety of products and services, including checking accounts, savings accounts, credit cards, and loans. Commercial banks offer very similar products and services, but their focus is on business customers. Investment banks often focus on business customers as well and specialize in services other than what Clarissa is looking for. Central banks are responsible for managing the money system of a government, such as the Federal Reserve Bank for the United States, and do not work directly with individual consumers.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Horton, M. (2020, February 8). What are the 9 major types of financial institution? Retrieved February 12, 2020, from https://www.investopedia.com/ask/answers/061615/what-are-major- categories-financial-institutions-and-what-are-their-primary-roles.asp"
+   ]
+  },
+  {
+   "n": 49,
+   "stem": "Tax-paying entities usually choose to consult with tax advisors in __________ financial situations.",
+   "choices": {
+    "A": "simple",
+    "B": "illegal",
+    "C": "complicated",
+    "D": "personal"
+   },
+   "answer": "C",
+   "rationale": "Complicated. Tax advisors are financial professionals who have expert knowledge of tax accounting and tax law. They are able to help tax-paying entities, like individuals and corporations, approach taxes as strategically as possible while still remaining compliant with the law. Because tax advisors are hired for their expertise and training, they are usually consulted for complicated situations too difficult for non- advisors. You use a tax advisor to keep a financial situation legal, not for illegal situations. Businesses and individuals can consult with tax advisors.",
+   "pi": {
+    "code": "FI:075",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Kagan, J. (2019, October 22). Tax advisor. Retrieved February 18, 2020, from https://www.investopedia.com/terms/t/taxadvisor.asp"
+   ]
+  },
+  {
+   "n": 50,
+   "stem": "A financial advisor who doesn't earn any commission, no matter how much money her/his clients may invest, is a __________ advisor.",
+   "choices": {
+    "A": "robo",
+    "B": "fee-based",
+    "C": "ethical",
+    "D": "fee-only"
+   },
+   "answer": "D",
+   "rationale": "Fee-only. A fee-only financial advisor cannot earn commission, only making money from fees that s/he charges clients. Fee-based advisors can make money from fees they charge clients, but also from outside funds or commissions. Advisors of any type should be ethical. A robo advisor isn't a person; instead, it is a digital platform that uses algorithms to provide investment advice and management services to clients.",
+   "pi": {
+    "code": "FI:076",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "O'Shea, A., & Coombes, A. (2020, February 4). How much does a financial advisor cost? Retrieved February 18, 2020, from https://www.nerdwallet.com/blog/investing/how-much- does-a-financial-advisor-cost/"
+   ]
+  },
+  {
+   "n": 51,
+   "stem": "Rachel is looking for a financial advisor to help with her investments. Which of the following certifications should Rachel's advisor have:",
+   "choices": {
+    "A": "CFO (Chief Financial Officer)",
+    "B": "PhD (Doctor of Philosophy)",
+    "C": "CPA (Certified Public Accountant)",
+    "D": "CFA (Chartered Financial Analyst)"
+   },
+   "answer": "D",
+   "rationale": "CFA (Chartered Financial Analyst). When selecting a financial-services provider like a financial planner, you should pay close attention to certifications, as they show the provider has sufficient knowledge and training to help you. A chartered financial analyst certification is a professional designation for people who evaluate companies and industries and make recommendations to buy, sell, or hold certain securities. Without further training, a CPA cannot generally give investment advice. A PhD is an academic degree. A CFO is a business position, not a certification.",
+   "pi": {
+    "code": "FI:076",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Anspach, D. (2020, February 18). How to find the best financial advisor: Your 7-step guide. Retrieved February 18, 2020, from https://www.thebalance.com/how-to-find-the-best- financial-advisor-in-7-easy-steps-4032070"
+   ]
+  },
+  {
+   "n": 52,
+   "stem": "Which liabilities on a company's balance sheet are due within one year?",
+   "choices": {
+    "A": "Tangible",
+    "B": "Unlimited",
+    "C": "Long-term",
+    "D": "Current"
+   },
+   "answer": "D",
+   "rationale": "Current. Current liabilities are short-term debts that must be paid within one year. Long-term liabilities are debts that will take longer than a year to pay. Unlimited liability is the requirement that business owners be responsible for paying business debt. Tangible liabilities could be either short-term or long-term.",
+   "pi": {
+    "code": "FI:276",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Investopedia. (2019, October 24). Reading the balance sheet. Retrieved February 18, 2020, from https://www.investopedia.com/articles/04/031004.asp"
+   ]
+  },
+  {
+   "n": 53,
+   "stem": "What component of a mutual fund prospectus describes how the mutual fund allocates its resources to achieve its goals?",
+   "choices": {
+    "A": "Past performance",
+    "B": "Strategy",
+    "C": "Risk",
+    "D": "Director information"
+   },
+   "answer": "B",
+   "rationale": "Strategy. The strategy section of a mutual fund prospectus details the mutual fund's plans for reaching its investment goals. The strategy may tell you whether a manager is aggressive or conservative when investing money or what types of stock a manager may pursue. Past performance, risk, and director information are all other parts of a mutual fund prospectus.",
+   "pi": {
+    "code": "FI:361",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Kennon, J. (2019, September 26). Understanding the mutual fund prospectus. Retrieved February 18, 2020, from https://www.thebalance.com/what-is-a-mutual-fund-prospectus- 357947"
+   ]
+  },
+  {
+   "n": 54,
+   "stem": "In an annual report, what type of information does the income statement include?",
+   "choices": {
+    "A": "Cash on hand",
+    "B": "Revenue and expenses",
+    "C": "Debt",
+    "D": "Assets"
+   },
+   "answer": "B",
+   "rationale": "Revenue and expenses. The income statement is a financial summary that shows how much money a business has made or lost over a period of time. Cash on hand would be included in a cash flow statement. Debt and assets would be included in a balance sheet. All three financial statements are part of an annual report.",
+   "pi": {
+    "code": "FI:277",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Bolger, J. (2019, August 9). How to create an annual report. Retrieved February 18, 2020, from https://bizfluent.com/how-4882371-create-annual-report.html"
+   ]
+  },
+  {
+   "n": 55,
+   "stem": "Which of the following is the most likely reason to diversify an investment portfolio:",
+   "choices": {
+    "A": "To capitalize on market growth",
+    "B": "To maximize the growth of investments",
+    "C": "To increase property value",
+    "D": "To reduce risk in the event of a market crash"
+   },
+   "answer": "D",
+   "rationale": "To reduce risk in the event of a market crash. Diversification, which involves spreading out your investment dollars among a number of different securities, is like an insulator against potential economic downturns. If money is spread across various investments, it is more likely to retain value. Diversification is not a way to maximize or capitalize on growth, and it has little to do with property value.",
+   "pi": {
+    "code": "FI:350",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Fidelity. (2019, July 30). The guide to diversification. Retrieved February 17, 2020, from https://www.fidelity.com/viewpoints/investing-ideas/guide-to-diversification"
+   ]
+  },
+  {
+   "n": 56,
+   "stem": "Each year, the Magnolia Corporation compiles information to send to shareholders and interested parties to inform them of the status of the company. What is this information specifically called?",
+   "choices": {
+    "A": "Financial statement",
+    "B": "Annual report",
+    "C": "Executive summary",
+    "D": "SWOT analysis"
+   },
+   "answer": "B",
+   "rationale": "Annual report. The annual report, typically prepared by the company's management team, outlines the company's financial situation, plans, and other information. A financial statement is one piece of the annual report. An annual report may also contain an executive summary. An annual report is unlikely to contain a SWOT analysis, which is a marketing tool that investigates a business's strengths, weaknesses, opportunities, and threats in an organized fashion.",
+   "pi": {
+    "code": "FI:274",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Akers, H. (n.d,). What is a company's annual report? Retrieved February 18, 2020, from https://smallbusiness.chron.com/companys-annual-report-57004.html"
+   ]
+  },
+  {
+   "n": 57,
+   "stem": "The lowest price at which owners of ABC stock are willing to sell their shares is $23.70, also known as the __________ price.",
+   "choices": {
+    "A": "ask",
+    "B": "buy",
+    "C": "demand",
+    "D": "bid"
+   },
+   "answer": "A",
+   "rationale": "Ask. The ask price, also known as the sell price, is the lowest price at which a seller will sell a stock or share. The bid price, also known as the buy price, is the price that others are willing to pay for an investment at a particular time. The demand price is similar to the bid or buy price; it is the maximum price that buyers are willing and able to pay for a product.",
+   "pi": {
+    "code": "FI:275",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Hayes, A. (2019, October 1). How to understand a stock quote. Retrieved February 17, 2020, from https://www.investopedia.com/articles/investing/093014/stock-quotes- explained.asp"
+   ]
+  },
+  {
+   "n": 58,
+   "stem": "Which of the following investments involves almost no risk, along with easy accessibility to your money:",
+   "choices": {
+    "A": "Savings account",
+    "B": "Stock",
+    "C": "Mutual fund",
+    "D": "Real estate"
+   },
+   "answer": "A",
+   "rationale": "Savings account. A savings account, which is an investment in which an individual lends money to a bank to earn interest, involves very little risk. The money is easily accessible, and there are few restrictions as to how a person can use their money. Stocks are shares or units of ownership in a corporation. Stock fluctuate over time and involve more risk. A mutual fund is a pool of shareholders' money invested by professional managers in an assortment of different securities. Investing in an assortment of different securities reduces risk, but accessing money in a mutual fund takes time. Real estate is an ownership investment in which individuals purchase property such as buildings and land. Real estate is not a liquid asset, meaning it is difficult to access the money invested in real estate.",
+   "pi": {
+    "code": "FI:077",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "LAP-FI-077—Invest for Success (Types of Investments)"
+   ]
+  },
+  {
+   "n": 59,
+   "stem": "After working 40 years at a small publisher, Sylvia is getting ready to retire. She is not worried about having money in retirement, because she will receive income from her",
+   "choices": {
+    "A": "457 plan.",
+    "B": "financial plan.",
+    "C": "pension.",
+    "D": "embezzlement."
+   },
+   "answer": "C",
+   "rationale": "Pension. Pension is a retirement fund, which has been paid into by an employee and/or an employer. Because Sylvia will no longer receive payment as an employee, she will use the money she has set aside in her pension to cover her expenses in retirement. A financial plan is the part of a company's business plan that shows how the business has performed (or is likely to perform) financially. A 457 plan is a tax-deferred retirement plan available to state and local government employees. Embezzlement is the theft of valuables that have been entrusted to one's care.",
+   "pi": {
+    "code": "FI:569",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Kagan, J. (2019, June 25). Pension plan. Retrieved February 7, 2020, from https://www.investopedia.com/terms/p/pensionplan.asp."
+   ]
+  },
+  {
+   "n": 60,
+   "stem": "A bond value that is higher than its original face value is considered to be",
+   "choices": {
+    "A": "above par.",
+    "B": "below par.",
+    "C": "on target.",
+    "D": "advanced value."
+   },
+   "answer": "A",
+   "rationale": "Above par. The face or par value of a bond is the original bond amount that is to be repaid at maturity. Bonds that are higher than face value are above par. Bonds that are above par value are premium bonds, selling at a higher price than normal. A below par bond, also known as a discount bond, is worth less than its original value. A bond value that is on target is equal to the par value. Advanced value is not a term that describes a bond being sold at a higher value.",
+   "pi": {
+    "code": "FI:236",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Chen, J. (2019, February 4). Par value. Retrieved February 17, 2020, from https://www.investopedia.com/terms/p/parvalue.asp"
+   ]
+  },
+  {
+   "n": 61,
+   "stem": "Which of the following is the formula that you should use to determine how much investors are willing to pay for each dollar of earnings:",
+   "choices": {
+    "A": "Earnings per share / Price per share",
+    "B": "Price per share / Dividend per share",
+    "C": "Dividend per share / Price per share",
+    "D": "Price per share / Earnings per share"
+   },
+   "answer": "D",
+   "rationale": "Price per share / Earnings per share. Price per share / Earnings per share is the formula for price-to- earnings ratio. It is used to understand how much investors are willing to pay for each dollar of earnings. Price per share / Dividend by share is not a valid formula. Dividend per share / Price per share is the formula used to determine dividend yield. The formula is used to determine how a company distributes money to shareholders. Earnings per share / Price per share is the inverse of the price-to-earnings ratio and is not used to determine how much investors are willing to pay for the stock.",
+   "pi": {
+    "code": "FI:281",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "InvestingAnswers. (n.d.) 15 financial ratios every investor should use. Retrieved February 17, 2020, from https://investinganswers.com/articles/15-financial-ratios-every-investor- should-use"
+   ]
+  },
+  {
+   "n": 62,
+   "stem": "Which of the following data are needed to calculate dividend yield:",
+   "choices": {
+    "A": "Annual dividend and time held",
+    "B": "Annual dividend and share price",
+    "C": "Share price and business income",
+    "D": "Total return and price change"
+   },
+   "answer": "B",
+   "rationale": "Annual dividend and share price. Dividend yield is equal to the annual dividend divided by the current stock price. It indicates to an investor how much s/he can expect to receive when a company disburses its dividends each year. Time held does not factor into the distribution of a dividend. Share price and business income would also not tell an investor what the yield of a dividend would be annually. And, price change would give inaccurate information and total return is not a generally accepted term.",
+   "pi": {
+    "code": "FI:367",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Chen, J. (2019, November 15). Dividend yield. Retrieved February 17, 2020, from https://www.investopedia.com/terms/d/dividendyield.asp"
+   ]
+  },
+  {
+   "n": 63,
+   "stem": "A premium is the regular __________ for an insurance policy.",
+   "choices": {
+    "A": "limit",
+    "B": "deductible",
+    "C": "cost",
+    "D": "underwriter"
+   },
+   "answer": "C",
+   "rationale": "Cost. A premium is usually a monthly cost that is charged to an insurance policyholder. A deductible is the amount that the policyholder must pay out of pocket before insurance will pay for a claim. A limit is the amount of money that an insurance company will pay out to a policyholder at one time. An underwriter is a person who calculates the risk of loss, establishes premium rates, and designs policies to cover risk.",
+   "pi": {
+    "code": "FI:081",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Kagan, J. (2019, June 12). Insurance. Retrieved February 18, 2020, from https://www.investopedia.com/terms/i/insurance.asp."
+   ]
+  },
+  {
+   "n": 64,
+   "stem": "Tony, his partner, and their child go out for a celebratory dinner. They order two appetizers: one for $4.99 and another for $7.50. They also order two entrées, each $10.99, plus a kid's meal for $5.75. They order three drinks, which cost $2.00 each. Finally, they order dessert, which is $3.99. When the check comes, Tony wants to add a 20% tip because the service was so good. What is the total of Tony's family dinner tonight?",
+   "choices": {
+    "A": "$60.25",
+    "B": "$51.21",
+    "C": "$56.97",
+    "D": "$63.74"
+   },
+   "answer": "A",
+   "rationale": "$60.25. To verify the total cost of Tony's purchase, you first need to add up the prices of each item bought ($4.99 + 7.50 + 10.99 + 10.99 + 5.75 + 2 + 2 + 2 + 3.99 = $50.21). Then, you need to calculate the amount of tip to add to the dinner's total. Since Tony wants to leave a 20% tip, he could either multiply the cost of the dinner by the percentage of tip ($50.21 X .2 = $10.04) and then add that to the original dinner price ($50.21 + 10.04 = $60.25), or he could multiply the cost of the dinner by 1.2 to automatically add the tip to the total during his calculation ($50.21 X 1.2 = $60.25).",
+   "pi": {
+    "code": "FI:327",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Schmalbruch, S. (2014, October 21). How to calculate the tip without using your smartphone. Retrieved February 18, 2020, from https://www.businessinsider.com/easy-ways-calculate-tip- fast-2014-10"
+   ]
+  },
+  {
+   "n": 65,
+   "stem": "Tess makes $50,000 a year and maintains a comfortable living. She is able to afford a nice apartment, pay her bills, and have leftover money for entertainment like movies and concerts. In 20 years, Tess will likely need to earn __________ to maintain her current living standard.",
+   "choices": {
+    "A": "hourly wages",
+    "B": "less money",
+    "C": "the same amount",
+    "D": "more money"
+   },
+   "answer": "D",
+   "rationale": "More money. Inflation is an increase in the cost of goods and services over time, which means that the same amount of money now cannot buy as much as it could in a prior period. Over time, Tess's $50,000 salary will be able to buy fewer goods and services. So, she will need to earn more than she is currently earning to maintain her comfortable lifestyle in the future. Earning less or the same will not give Tess enough purchasing power to maintain her current living standard. Earning hourly wages does not have a direct effect on Tess's ability to maintain her living standard, because it depends on how much she is making per hour.",
+   "pi": {
+    "code": "FI:238",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Chen, J. (2019, August 7). Inflation. Retrieved February 7, 2020, from https://www.investopedia.com/terms/i/inflation.asp"
+   ]
+  },
+  {
+   "n": 66,
+   "stem": "Isaac, who has $10,000 to invest, wants to determine how much money he could accrue over one year if he invests the full $10,000. To calculate that future value, what pieces of information does Isaac need?",
+   "choices": {
+    "A": "Income and interest rate",
+    "B": "Past value and principal",
+    "C": "Present value and discount rate",
+    "D": "Past value and present value"
+   },
+   "answer": "C",
+   "rationale": "Present value and discount rate. Calculating the time value of money helps individuals make wise investment decisions. To solve for the future value of his $10,000 initial investment, Isaac should use the formula Present Value X (1 + Discount Rate). $10,000 is the present value of his investment, and the discount rate is the interest rate that he expects to earn on that initial investment.",
+   "pi": {
+    "code": "FI:238",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Carlson, R. (2019, August 22). How to calculate the future value of an investment. Retrieved February 20, 2020, from https://www.thebalancesmb.com/how-to-calculate-the-future-value- of-an-investment-393391"
+   ]
+  },
+  {
+   "n": 67,
+   "stem": "Which of the following is one of the most common indicators of excessive debt:",
+   "choices": {
+    "A": "You only make minimum payments on bills.",
+    "B": "You have a small emergency fund.",
+    "C": "You know exactly how much you owe.",
+    "D": "Your credit cards are generally accepted."
+   },
+   "answer": "A",
+   "rationale": "You only make minimum payments on bills. Only paying the minimum amount due each month means that, in the future, you are expected to pay both the balance due and an additional fee for interest. For someone paying the minimum each month, paying off this additional money is difficult, so it becomes an endless cycle of debt. Having an emergency fund, even small, is not necessarily an indicator of excessive debt. Many people in excessive debt don't know actually how much they owe; chances are, if they “hide” from their debt, they have a large amount they are afraid they cannot pay. Another sign of excessive debt is if your credit cards are generally declined, not accepted.",
+   "pi": {
+    "code": "FI:568",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Hayes, M. (2018, April 16). 5 signs you have too much debt. Retrieved February 18, 2020, from https://www.lendingtree.com/debt-consolidation/signs-you-have-too-much-debt/"
+   ]
+  },
+  {
+   "n": 68,
+   "stem": "One of Margaret's financial goals has always been to leave money behind for her family. As a result, she spent her life spending very little and had a large estate when she passed. Now that Margaret has died, who is legally responsible for managing and distributing her wealth and assets according to her wishes?",
+   "choices": {
+    "A": "Her attorney",
+    "B": "A beneficiary",
+    "C": "An executor",
+    "D": "Her daughter"
+   },
+   "answer": "C",
+   "rationale": "An executor. An executor is the person legally responsible for overseeing the assets of the person who has died. The executor has a fiduciary duty to manage the deceased's assets according to his or her last wishes. It is possible for an executor to be a family member or any attorney, but that is not always the case. Beneficiaries are the people who are the recipients of the deceased's assets, but they do not manage those assets (unless specifically appointed executor, as it is possible to be both).",
+   "pi": {
+    "code": "FI:572",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Kagan, J. (2019, June 25). Estate planning. Retrieved February 12, 2020, from https://www.investopedia.com/terms/e/estateplanning.asp"
+   ]
+  },
+  {
+   "n": 69,
+   "stem": "When applying for credit, lenders will often assess __________, or the reputation of the borrower.",
+   "choices": {
+    "A": "character",
+    "B": "collateral",
+    "C": "capacity",
+    "D": "capital"
+   },
+   "answer": "A",
+   "rationale": "Character. In the loan realm, character refers to the reputation of the borrower. Banks and other lenders want to make sure that the borrower will be able to repay the debt. To evaluate the borrower's character, lenders might evaluate credit history. Collateral, capacity, and capital are other categories that lenders assess during the credit application process, but they do not involve the reputation of the borrower.",
+   "pi": {
+    "code": "FI:625",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Investopedia. (2019, June 21). The five c's of credit. Retrieved February 17, 2020, from https://www.investopedia.com/video/play/five-cs-credit/"
+   ]
+  },
+  {
+   "n": 70,
+   "stem": "Alisha wants to achieve her lifelong financial goal of owning a home. To do so, she needs a loan. Given her financial history, she will likely receive a secured loan, which means she will need to provide",
+   "choices": {
+    "A": "collateral.",
+    "B": "character witnesses.",
+    "C": "cash.",
+    "D": "collectibles."
+   },
+   "answer": "A",
+   "rationale": "Collateral. Collateral is anything of value belonging to the borrower that is pledged to the lender to guarantee that the loan will be repaid. Secured loans are backed by assets, so if Alisha wants to take advantage of this loan, she needs to provide an asset in the form of collateral. A character witness is someone who can speak to the good reputation of another person. Collectibles are objects collected by someone who has an interest in a sport, activity, etc. In investing, the collector hopes to eventually resell the items at a profit. Character witnesses, cash, and collectibles are not necessary to provide to receive a secured loan.",
+   "pi": {
+    "code": "FI:625",
+    "area": "FI",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Irby, L. (2019, March 12). Is a secured loan better than an unsecured loan? Retrieved February 12, 2020, from https://www.thebalance.com/how-secured-loans-are-different-from- unsecured-loans-960032"
+   ]
+  },
+  {
+   "n": 71,
+   "stem": "Which of the following best describes the components of a total rewards system:",
+   "choices": {
+    "A": "Recognition, compensation, benefits, recreation, work-life balance",
+    "B": "Benefits, work-life balance, compensation, development, technology",
+    "C": "Development, lottery, technology, recognition, compensation",
+    "D": "Compensation, benefits, work-life balance, recognition, development"
+   },
+   "answer": "D",
+   "rationale": "Compensation, benefits, work-life balance, recognition, development. A total rewards system represents all of the factors that companies may use to attract and retain employees. There are five generally accepted components of a total rewards system: compensation, benefits, work-life balance, performance recognition, and career development. Technology, lottery, and recreation are not recognized components of a total rewards system.",
+   "pi": {
+    "code": "HR:467",
+    "area": "HR",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Johnston, K. (n.d.) What are the components of a comprehensive total rewards & motivation system? Retrieved February 10, 2020, from https://smallbusiness.chron.com/components- comprehensive-total-rewards-motivation-system-36942.html"
+   ]
+  },
+  {
+   "n": 72,
+   "stem": "Kia wants to buy a bike. She researches information about different models and finds the following review on a website called Ben's Bike Blog for the FreeStyle 9000: “I love this bike so much! It is the best model I have found for my needs. No need to look anywhere else for a bike you will enjoy—contact me if you would like to learn more.” After looking through the website, Kia realizes that Ben sells this model of bike. This website possibly demonstrates",
+   "choices": {
+    "A": "reliability.",
+    "B": "bias.",
+    "C": "fraud.",
+    "D": "liability."
+   },
+   "answer": "B",
+   "rationale": "Bias. Bias is an inclination to have a certain perspective in favor or against a person, group of people, or thing. Because Ben sells the bikes, he could have a favorable bias toward the FreeStyle 9000; he stands to benefit from their sale. Reliability is how consistently a product performs over time. Fraud is a deception purposely carried out to secure unfair or unlawful gain. Liability is a debt, usually money, that the business owes. This scenario does not give enough information to suggest reliability, fraud, or liability.",
+   "pi": {
+    "code": "NF:079",
+    "area": "NF",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Kenton, W. (2019, November 9). Bias. Retrieved February 18, 2020, from https://www.investopedia.com/terms/b/bias.asp"
+   ]
+  },
+  {
+   "n": 73,
+   "stem": "Which of the following professionals helps set the cost of insurance policies:",
+   "choices": {
+    "A": "Banker",
+    "B": "Financial advisor",
+    "C": "An actuary",
+    "D": "Insurance agent"
+   },
+   "answer": "C",
+   "rationale": "An actuary. An actuary is a person who assesses risk using statistical analysis and helps design policies to minimize the cost of that risk to the insurance company. A financial advisor is a person who provides individuals and families with guidance for their investment and financial decisions. A banker operates a bank. An insurance agent is someone who sells insurance policies.",
+   "pi": {
+    "code": "OP:373",
+    "area": "OP",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Kagan, J. (2020, January 15). Actuarial rate. Retrieved February 18, 2020, from https://www.investopedia.com/terms/a/acutarial-rate.asp."
+   ]
+  },
+  {
+   "n": 74,
+   "stem": "The SMART goal-setting method involves developing goals that are specific, measurable, attainable, results-oriented, and time-bound. Which of the following goals best follows the SMART method:",
+   "choices": {
+    "A": "I will save $20 a month for six months so I can purchase four concert tickets.",
+    "B": "I will own a new car by saving the money I make from babysitting for three months.",
+    "C": "I will put away $1 a day so I can save money to go to my dream college.",
+    "D": "I will teach myself about investment best practices to ensure future success."
+   },
+   "answer": "A",
+   "rationale": "I will save $20 a month for six months so I can purchase four concert tickets. This goal is specific, measurable, attainable, results-oriented, and time-bound. It specifies what needs to happen in order for the goal to be achieved (purchased tickets). It measures the goal in quantifiable ways ($20/month, six months, four tickets). It can reasonably be reached (saving $20 a month is neither too easy nor too hard in most cases). It is clear when the goal has been reached (the tickets have been purchased). It has a set time limit (six months). Owning a new car after saving babysitting money is neither specific (how much money?) nor reasonably attainable. Putting away $1 a day for college is not a time-bound goal. Teaching yourself investment skills is not measurable, results-oriented, or time-bound.",
+   "pi": {
+    "code": "PD:018",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-PD-016—Go for the Goal (Goal Setting)"
+   ]
+  },
+  {
+   "n": 75,
+   "stem": "Years ago, Toby decided to use his tuition scholarship to attend college and major in accounting. Now, he is realizing that he would benefit from becoming a nurse. However, he can't afford to go back to school because he already spent his tuition scholarship. What type of decision did Toby make years ago that is having a significant effect on his opportunities now?",
+   "choices": {
+    "A": "A routine decision",
+    "B": "An extensive decision",
+    "C": "A limited decision",
+    "D": "A participative decision"
+   },
+   "answer": "B",
+   "rationale": "An extensive decision. There are different types of decisions. You can make routine decisions—the ones you hardly have to think about, such as whether or not you should wear a clean T-shirt. You can make limited decisions—the ones that require a little time to look at each alternative, such as whether or not you should sign up for the drama club or flag football. And, you can make extensive decisions—the ones that demand a lot of careful consideration, such as what career you would like to begin to prepare for. Toby made an extensive decision early on about a complex matter. Now, he is affected by the significance of that original decision, which is affecting his future opportunities.",
+   "pi": {
+    "code": "PD:017",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-PD-017—Weigh Your Options (Decision-Making)"
+   ]
+  },
+  {
+   "n": 76,
+   "stem": "Amy, a college student, wants to compare the education requirements, income potential, and primary duties of two different jobs in which she is interested. However, she isn't sure where to start. What resource would be most helpful for Amy as she seeks career information?",
+   "choices": {
+    "A": "High school",
+    "B": "Police station",
+    "C": "Hospital",
+    "D": "Library"
+   },
+   "answer": "D",
+   "rationale": "Library. Libraries are good sources of information for job seekers, or those who just want to learn more about a certain job or career path. Libraries usually offer computers, Wi-Fi, and print materials for research, as well as workshops and trainings. Using the resources available in a library will help Amy compare requirements, incomes, and duties of two different jobs. High schools might have resources on job searching, but these often appear in the high school's library and might only be available to enrolled students. Police stations and hospitals do not have resources or materials for job seekers.",
+   "pi": {
+    "code": "PD:022",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Doyle, A. (2019, December 9). How to get job search help at the library. Retrieved February 6, 2020, from https://www.thebalancecareers.com/how-to-get-job-search-help-at-the-library- 2060757"
+   ]
+  },
+  {
+   "n": 77,
+   "stem": "Gregory is trying to decide what career path would be best for him. He has always been interested in science, and he has discovered recently that he has a talent for helping other people process their feelings and behaviors to improve their quality of life. Which of the following jobs is Gregory best suited for:",
+   "choices": {
+    "A": "Researcher",
+    "B": "Mental health counselor",
+    "C": "Ear, nose, and throat surgeon",
+    "D": "Politician"
+   },
+   "answer": "B",
+   "rationale": "Mental health counselor. Mental health counselors meet with people to help them process their thoughts, feelings, and actions to help improve their lives. Because Gregory likes science and has an aptitude for helping people process their emotions, he is well suited to be a mental health counselor. Researchers, surgeons, and politicians generally do not have duties aligning with the skills and interests Gregory has displayed.",
+   "pi": {
+    "code": "PD:023",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "McKay, D.R. (2019, August 21). Knowing your aptitude can help you choose a career. Retrieved February 6, 2020, from https://www.thebalancecareers.com/what-is-aptitude- 526175"
+   ]
+  },
+  {
+   "n": 78,
+   "stem": "Which of the following are types of careers in business:",
+   "choices": {
+    "A": "Accountant and sales manager",
+    "B": "Electrician and public relations specialist",
+    "C": "Surveyor and administrative assistant",
+    "D": "Auditor and conservationist"
+   },
+   "answer": "A",
+   "rationale": "Accountant and sales manager. An accountant is an individual who prepares, analyzes, and verifies a variety of financial data. Accountants are crucial to the success of a business, and those with accounting backgrounds can find many different roles in a company. Sales is a career that involves responding to customer needs and wants through planned, personalized communications intended to influence purchase decisions and ensure satisfaction. Without a sales component, many businesses would fail. Electricians, surveyors, and conservationists are jobs that fall in the science, not business, industry.",
+   "pi": {
+    "code": "PD:025",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Profita, M. (2019, November 6). Top 10 jobs for business majors. Retrieved February 6, 2020, from https://www.thebalancecareers.com/best-jobs-for-business-majors-2059628"
+   ]
+  },
+  {
+   "n": 79,
+   "stem": "Cora is searching for a job. Her previous job wasn't a good fit, so she wants to make sure her next job aligns well with her interests and abilities. To get started, she asks herself a series of questions about her values, personality, and abilities, and she answers honestly. What job-search strategy is Cora using?",
+   "choices": {
+    "A": "Feasibility analysis",
+    "B": "Self-analysis",
+    "C": "Risk analysis",
+    "D": "Job analysis"
+   },
+   "answer": "B",
+   "rationale": "Self-analysis. In order to find a job that fits best with an individual's values, personality, and abilities, the individual needs to have a solid understanding of what those qualities are. By conducting a self-analysis, job seekers are able to assess themselves honestly and gather information that helps them make informed decisions about their career paths. A feasibility analysis means examining factors like demands, costs, competitors, capital investment required, and potential profit of a product or service to determine how it will fit into the company's product mix. A risk analysis is an assessment of a project's potential risks and challenges, performed by project managers to better prepare for minimizing the risk's effects. A job analysis is a systematic study of the tasks and responsibilities of a job and its place in an organization.",
+   "pi": {
+    "code": "PD:026",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "McKay, D.R. (2019, May 15). How to use self assessment tools to choose a career. Retrieved February 6, 2020, from https://www.thebalancecareers.com/self-assessment-tools- choose-a-career-526172"
+   ]
+  },
+  {
+   "n": 80,
+   "stem": "When preparing to complete a job application, it is a good idea to",
+   "choices": {
+    "A": "create a list of the information you will need.",
+    "B": "keep fields blank if you don't have the information handy.",
+    "C": "embellish your previous accomplishments.",
+    "D": "leave any employment gaps unexplained."
+   },
+   "answer": "A",
+   "rationale": "Create a list of the information you will need. In addition to résumés and cover letters, many companies will ask candidates to complete job applications, which give them the chance to collect consistent and potentially more in-depth information. A job application can ask for many different pieces of information, so making sure you have access to necessary materials is a good idea. If you don't have that information nearby, leaving fields blank is not an acceptable action. Embellishing past accomplishments could be considered lying and might clearly contradict information provided on your other application materials.",
+   "pi": {
+    "code": "PD:027",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Roberts, M. (2019, November 20). Avoid these job application mistakes. Retrieved February 6, 2020, from https://www.thebalancecareers.com/top-job-application-mistakes-1669594"
+   ]
+  },
+  {
+   "n": 81,
+   "stem": "A cover letter should __________ a résumé.",
+   "choices": {
+    "A": "contradict",
+    "B": "duplicate",
+    "C": "replace",
+    "D": "complement"
+   },
+   "answer": "D",
+   "rationale": "Complement. A cover letter is a letter that accompanies and refers to material which is sent to another party. For job seekers, additional material includes résumés and job applications. A cover letter is a chance for candidates to expand upon and add a human component to the information and numbers included in a typical résumé. It should add value to the résumé, rather than mirroring its contents exactly, replacing it, or contradicting any of its information.",
+   "pi": {
+    "code": "PD:030",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Doyle, A. (2019, February 22). Cover letter samples & writing tips. Retrieved February 6, 2020, from https://www.thebalancecareers.com/cover-letters-4161919"
+   ]
+  },
+  {
+   "n": 82,
+   "stem": "Ray is applying for a part-time position at a local movie theatre. She is preparing her résumé to submit with her job application. Right now, Ray's résumé is a one-page document that arranges all of her past experience and accomplishments in reverse chronological order. At the top, she includes her name, professional social media handles, and contact information. What advice would you give to Ray to help improve her resume?",
+   "choices": {
+    "A": "Only include timely and relevant experiences.",
+    "B": "Lengthen the résumé to at least two pages.",
+    "C": "Add the date when the résumé was created.",
+    "D": "Remove her professional social media handles."
+   },
+   "answer": "A",
+   "rationale": "Only include timely and relevant experiences. A résumé should be tailored to fit each individual job opportunity to showcase the candidate in the best way, so it should include only information that is timely and relevant to the job opportunity. Résumés should not include all past experiences, especially because most résumés are one to two pages. In an increasingly technological world, candidates are encouraged to include links to their professional social media profiles. Résumés should not contain the date when they were created; the only dates provided should be connected to education and employment.",
+   "pi": {
+    "code": "PD:031",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Moore, E. (2018, October 22). 6 resume mistakes to avoid at all costs. Retrieved February 6, 2020, from https://www.glassdoor.com/blog/6-resume-mistakes/"
+   ]
+  },
+  {
+   "n": 83,
+   "stem": "Lyra just got a new job. Her new employer asked for three pieces of information: Lyra's bank account number, her routing number, and her bank name and address. The employer needs this information to set up Lyra's",
+   "choices": {
+    "A": "direct deposit.",
+    "B": "auto pay.",
+    "C": "bank statements.",
+    "D": "hedge fund."
+   },
+   "answer": "A",
+   "rationale": "Direct deposit. Many employers use direct deposit to pay employees. Direct deposit is a form of electronic payment, where payroll is deposited directly into the employee's accounts. To set up direct deposit, employers needs to know the employee's bank account number, routing number, and bank name and address. (Sometimes, they may also need the type of account and the name(s) of the account holders.) Auto pay is a scheduled payment when money is transferred on a predetermined date. Bank statements are printed records of account balances and transactions that are provided on a recurring basis to account holders. A hedge fund is a private fund that uses aggressive investing methods to obtain high returns for its clients.",
+   "pi": {
+    "code": "PD:154",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "SS",
+    "Pritchard, J. (2020, February 8). How to set up direct deposit. Retrieved February 12, 2020, from https://www.thebalance.com/how-to-set-up-direct-deposit-315294"
+   ]
+  },
+  {
+   "n": 84,
+   "stem": "Janine used a loan product to acquire funding. In other words, she __________ money.",
+   "choices": {
+    "A": "earned",
+    "B": "borrowed",
+    "C": "spent",
+    "D": "invested"
+   },
+   "answer": "B",
+   "rationale": "Borrowed. A loan is money lent to individuals or businesses in exchange for the promise of repayment plus interest. In other words, a loan is money borrowed in order to make a purchase now, with the promise that that money will be returned in full plus interest. When Janine took advantage of a loan product, she borrowed money. Janine did not earn money, because that money was not hers to keep. She did not spend money, because she did not necessarily purchase anything yet. Janine did not invest money; instead, she took out money.",
+   "pi": {
+    "code": "PD:155",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "CD",
+    "Kagan, J. (2019, August 28). Loan. Retrieved February 17, 2020, from https://www.investopedia.com/terms/l/loan.asp"
+   ]
+  },
+  {
+   "n": 85,
+   "stem": "Sarah crashed her car into another vehicle. Fred, the driver of the other vehicle, was hurt in the crash that Sarah caused. What type of car insurance will assist Sarah in paying medical expenses for Fred?",
+   "choices": {
+    "A": "Bodily injury liability insurance",
+    "B": "Property damage liability",
+    "C": "Personal injury liability",
+    "D": "Uninsured/Underinsured coverage"
+   },
+   "answer": "A",
+   "rationale": "Bodily injury liability insurance. Bodily injury liability insurance is a type of coverage for a situation where a driver causes injury to another driver. Property damage liability deals with situations in which a driver causes property damage to another person's property. Personal injury liability is not a real coverage, but personal injury protection is. Uninsured/Underinsured coverage is used when a driver is harmed by an uninsured/underinsured person.",
+   "pi": {
+    "code": "PD:319",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Glover, L. (2018, September 28). What liability car insurance covers and how much you need. Retrieved February 18, 2020, from https://www.nerdwallet.com/blog/insurance/get-car- insurance-right-liability-coverage/."
+   ]
+  },
+  {
+   "n": 86,
+   "stem": "Whenever Lucas goes to the dentist, he is responsible for paying 25% of the total bill. His dental insurance pays for the rest of each bill. The portion that Lucas pays is a(n)",
+   "choices": {
+    "A": "deductible.",
+    "B": "premium.",
+    "C": "copayment.",
+    "D": "indemnity."
+   },
+   "answer": "C",
+   "rationale": "Copayment. A copayment, also known as a copay, is a set amount that a policyholder is responsible for paying when s/he sees a doctor, dentist, or other health care provider, while his/her health insurance company pays for the remainder of the bill. A premium is a fee paid to an insurance company for providing insurance protection. A deductible is the amount of money a person pays before their insurance begins to pay for expenses. Indemnity insurance protects the policyholder against significant damages or financial loss.",
+   "pi": {
+    "code": "PD:320",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Depersio, G. (2019, October 16). Copay vs. deductible: What's the difference? Retrieved February 19, 2020, from https://www.investopedia.com/ask/answers/051415/what-difference- between-copay-and-deductible.asp."
+   ]
+  },
+  {
+   "n": 87,
+   "stem": "Which of the following is a type of homeowners insurance endorsement:",
+   "choices": {
+    "A": "Yard and garden",
+    "B": "Renters",
+    "C": "Earthquake",
+    "D": "Property liability"
+   },
+   "answer": "C",
+   "rationale": "Earthquake. An endorsement is essentially an addition to a base insurance policy. Common endorsements to homeowners insurance policies cover earthquake damage, sewer backup, home businesses, etc. Renters insurance is a type of home insurance. Yard and garden insurance is fictitious. Property liability covers damage that you might cause to someone else's property while driving.",
+   "pi": {
+    "code": "PD:321",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Moon, C. (2019, August 12). Renters insurance endorsements and floaters. Retrieved February 18, 2020, from https://www.valuepenguin.com/renters-insurance-endorsements- and-floaters."
+   ]
+  },
+  {
+   "n": 88,
+   "stem": "Justine has an insurance policy that would protect her if she ever had to pay out a large sum of money as part of a civil lawsuit after hurting someone in a car crash. What type of policy does Justine have?",
+   "choices": {
+    "A": "Employer liability",
+    "B": "Malpractice liability",
+    "C": "Personal umbrella liability",
+    "D": "Professional liability"
+   },
+   "answer": "C",
+   "rationale": "Personal umbrella liability. Umbrella liability insurance is a form of insurance that covers personal expenses that are larger than what a normal insurance policy might cover. It tends to be used in legal situations, or if damage exceeds what an automobile or homeowners insurance policy could cover. Malpractice liability is a type of insurance that provides financial protection for health care providers in the event of a lawsuit. Employer liability is protection for an employee if they are injured while working. Professional liability is protection for certain types of work, like lawyers, who could be accused of negligence by a client.",
+   "pi": {
+    "code": "PD:322",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Fontinelle, A. (2020, January 23). How umbrella insurance works. Retrieved February 19, 2020, from https://www.investopedia.com/articles/personal-finance/040115/how-umbrella- insurance-works.asp."
+   ]
+  },
+  {
+   "n": 89,
+   "stem": "Why would a person choose whole life insurance instead of term life insurance?",
+   "choices": {
+    "A": "You don't have to pay estate taxes on whole life insurance.",
+    "B": "Whole life insurance policies usually have lower premiums.",
+    "C": "Whole life insurance policies can be of different lengths.",
+    "D": "The cash value of whole life insurance can grow over time."
+   },
+   "answer": "D",
+   "rationale": "The cash value of whole life insurance can grow over time. A general benefit to whole life insurance is that cash value can grow over time, almost like an investment. Term life insurance plans have lower premiums, not whole life. And, term life policies can have different policy lengths. Estate taxes are taken out of whole life insurance sums.",
+   "pi": {
+    "code": "PD:323",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Marquand, B. (n.d.). The difference between term and whole life insurance. Retrieved February 19, 2020, from https://www.nerdwallet.com/blog/insurance/what-is-the-difference- between-term-whole-life-insurance/."
+   ]
+  },
+  {
+   "n": 90,
+   "stem": "Which of the following individuals is most likely to use long-term disability insurance:",
+   "choices": {
+    "A": "Brittany, who was injured in a car crash",
+    "B": "Amin, who is unable to work because of illness",
+    "C": "Rose, whose doctor made a mistake during her surgery",
+    "D": "Juan, who suffers from Alzheimer's disease"
+   },
+   "answer": "B",
+   "rationale": "Amin, who is unable to work because of illness. Disability insurance is intended to be used if a person cannot work because of a disability or illness. An automobile insurance policy is more likely to pay for injuries caused by a car crash. A doctor's mistake during a surgery would be covered through a civil lawsuit, and long-term care insurance would be more useful for an Alzheimer's patient.",
+   "pi": {
+    "code": "PD:324",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Kagan, J. (2019, October 23). Disability insurance. Retrieved February 19, 2020, from https://www.investopedia.com/terms/d/disability-insurance.asp."
+   ]
+  },
+  {
+   "n": 91,
+   "stem": "In most cases, people purchase long-term care insurance to protect against",
+   "choices": {
+    "A": "harm to pets.",
+    "B": "damage to a home.",
+    "C": "car damage.",
+    "D": "debilitating illness."
+   },
+   "answer": "D",
+   "rationale": "Debilitating illness. Long-term care insurance is meant to help a policyholder if s/he needs long-term health care for chronic medical conditions. Damage to a home would be covered by homeowners insurance. Car damage is covered by auto insurance. Pet insurance covers medical costs if a pet is harmed or ill.",
+   "pi": {
+    "code": "PD:333",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "Marquand, B. (2019, May 28). Long-term care insurance explained. Retrieved February 18, 2020, from https://www.nerdwallet.com/blog/insurance/long-term-care-insurance/."
+   ]
+  },
+  {
+   "n": 92,
+   "stem": "For the past year, Martha has worked as a recruiter for a marketing agency. Martha's position as recruiter is a",
+   "choices": {
+    "A": "task.",
+    "B": "career.",
+    "C": "profession.",
+    "D": "job."
+   },
+   "answer": "D",
+   "rationale": "Job. Jobs refer to specific, often short-term, positions of employment. A series of jobs becomes a career, which is the lifelong path an individual takes in the workforce. Martha might move up next year to become a senior recruiter, which is a different job but is another step in her human resources career. A profession is a vocation built upon extensive knowledge and training and tends to be broader than a singular job, such as the medical profession. Task is work assigned to an individual.",
+   "pi": {
+    "code": "PD:034",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "Lawrence, G. (2018, December 28). The difference between a job, occupation, and career. Retrieved February 7, 2020, from https://careertrend.com/how-to-work-on-a-cruise-ship-for- the-summer-13649403.html"
+   ]
+  },
+  {
+   "n": 93,
+   "stem": "What type of order is used to purchase a stock at its current price?",
+   "choices": {
+    "A": "Market",
+    "B": "Limit",
+    "C": "Stop",
+    "D": "Work"
+   },
+   "answer": "A",
+   "rationale": "Market. A market order is a buy or sell order to be executed immediately at the best available price. A limit order is a buy or sell order that specifies a price limit at which to execute the trade. A stop order is an order that instructs a broker to execute a trade when a certain price is either reached or passed. A work order, which is a written description of tasks that are to be completed by a specified time, is not typically associated with investing.",
+   "pi": {
+    "code": "PD:236",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Beers, B. (2019, May 3). Market order vs. limit order: What's the difference? Retrieved February 18, 2020, from https://www.investopedia.com/ask/answers/100314/whats- difference-between-market-order-and-limit-order.asp"
+   ]
+  },
+  {
+   "n": 94,
+   "stem": "Rasheed is interested in investing in a higher risk mutual fund. What type of mutual fund should he put money into?",
+   "choices": {
+    "A": "Bond fund",
+    "B": "Stock fund",
+    "C": "Money market fund",
+    "D": "Balanced fund"
+   },
+   "answer": "B",
+   "rationale": "Stock fund. A stock fund, also known as an equity fund, is a pool of shareholders' money invested in different types of stocks. Because stock markets can be volatile, stock funds also carry greater risk. A bond fund is a pool of shareholders' money invested in bonds. A bond fund is generally more stable than a stock fund. A money market fund is a pool of shareholders' money that is invested in securities over a short amount of time. They are low risk because of the short time frame. A balanced fund, which is a mixture of stocks and bonds, is lower risk because of the diversification of the fund.",
+   "pi": {
+    "code": "PD:304",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Donovan, W. (2019, November 7). The 3 types of mutual funds. Retrieved February 17, 2020, from https://www.thebalance.com/the-three-general-types-of-mutual-funds-3025628"
+   ]
+  },
+  {
+   "n": 95,
+   "stem": "Which of the following is a benefit of common stocks compared to preferred stocks:",
+   "choices": {
+    "A": "Dividend payments",
+    "B": "Voting rights with a company",
+    "C": "Partial company ownership",
+    "D": "Ability to sell stocks"
+   },
+   "answer": "B",
+   "rationale": "Voting rights with a company. Common stock is a basic share of ownership in a company. One of the advantages of common stocks is the ability to vote during shareholder meetings. Preferred stock is a basic share of ownership that comes with extra privileges but no voting rights. Dividend payments, partial company ownership and the ability to sell stocks are associated with both common and preferred stock.",
+   "pi": {
+    "code": "PD:309",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Parker, M. (n.d.). Common stock vs preferred stock. Retrieved February 17, 2020, from https://smallbusiness.chron.com/common-stock-vs-preferred-stock-57044.html"
+   ]
+  },
+  {
+   "n": 96,
+   "stem": "One feature that makes bonds unique when compared to stocks is",
+   "choices": {
+    "A": "bond holders own the corporation.",
+    "B": "different purchase and sale prices.",
+    "C": "a sensitivity to interest rates.",
+    "D": "a guaranteed return on investment."
+   },
+   "answer": "D",
+   "rationale": "A guaranteed return on investment. Bonds are lending investments in which individuals lend money to a government, municipality, or corporation to earn a set rate of interest for a specified time period. Bondholders know that they will be paid a certain sum at a specified time in the future. Both bonds and stocks can be bought and sold at different prices. Interest rates can affect both the stock and bond markets. Bondholders do not have an ownership interest in the corporation that issued the bonds, but stockholders own a part of the issuing corporation.",
+   "pi": {
+    "code": "PD:313",
+    "area": "PD",
+    "text": ""
+   },
+   "sources": [
+    "IN",
+    "Kenny, T. (2020, February 14). Differences between stocks and bonds. Retrieved February 18, 2020, from https://www.thebalance.com/the-difference-between-stocks-and-bonds- 417069"
+   ]
+  },
+  {
+   "n": 97,
+   "stem": "Federal agencies can issue a product __________ in order to protect consumer safety.",
+   "choices": {
+    "A": "policy",
+    "B": "recall",
+    "C": "elimination",
+    "D": "decision"
+   },
+   "answer": "B",
+   "rationale": "Recall. A product recall is the removal from the marketplace of a product that is defective or hazardous to consumers. Federal agencies can require producers to recall a faulty product by removing it from all locations where it is being sold and by asking consumers who have already purchased the product to return it. For example, many different toys have been recalled because they caused injuries to children. Product policy is a guideline affecting the kinds of goods and services that businesses offer to customers. Product elimination is the removal of a weak product from the market and from the company's product mix, also known as product discontinuation. Product decision is the decision a customer makes on the brand, type, model, etc., to buy.",
+   "pi": {
+    "code": "PM:017",
+    "area": "PM",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "LAP-PM-007—Protect and Serve (Consumer Protection)"
+   ]
+  },
+  {
+   "n": 98,
+   "stem": "Price negotiations between buyers and sellers often happen when the asking price is __________ the perceived value of the product.",
+   "choices": {
+    "A": "equal to",
+    "B": "lower than",
+    "C": "higher than",
+    "D": "changed to"
+   },
+   "answer": "C",
+   "rationale": "Higher than. When customers think about purchasing a product, they estimate the value of that product and then compare it to the requested sales price. If the asking price is lower than what the customer perceives the value of the object to be, then a sale is completed—the customer thinks s/he is getting her/his money worth, and the seller receives the payment originally requested. If the asking price is higher than the perceived product value, then the customer may attempt to negotiate the asking price to better reflect her/his perceived value of the product.",
+   "pi": {
+    "code": "SE:392",
+    "area": "SE",
+    "text": ""
+   },
+   "sources": [
+    "FD",
+    "Phelps, T. (2019, March 25). How to negotiate a sale price. Retrieved February 19, 2020, from https://www.thebalancecareers.com/negotiating-a-sale-2918294"
+   ]
+  },
+  {
+   "n": 99,
+   "stem": "Other than a cover page, the first item you should see in a business plan is the",
+   "choices": {
+    "A": "products offered.",
+    "B": "executive summary.",
+    "C": "management plan.",
+    "D": "appendices."
+   },
+   "answer": "B",
+   "rationale": "Executive summary. Other than the cover, the first thing you should see in a business plan is the executive summary. This section is the most important part because it gives an overview of the entire document. Every section that follows, except for the table of contents and appendices, is summarized in this piece. Products offered gives an overall view of how customers might perceive what the company is doing right now. The management plan outlines the quality of the management team, including identification of key employees and a description of their experience, skills, and accomplishments. Appendices, which appear at the end, are the extra bits of information that describe or lend support to a point made in the document.",
+   "pi": {
+    "code": "SM:007",
+    "area": "SM",
+    "text": ""
+   },
+   "sources": [
+    "EI",
+    "LAP-SM-007—Plan Now, Succeed Later (Nature of Business Plans)"
+   ]
+  },
+  {
+   "n": 100,
+   "stem": "Data theft is considered to be a(n) __________ risk.",
+   "choices": {
+    "A": "strategic",
+    "B": "financial",
+    "C": "operational",
+    "D": "hazard Personal Financial Literacy Exam PFL – Personal Financial Literacy Event"
+   },
+   "answer": "D",
+   "rationale": "Hazard. A hazard risk is an event or situation such as data theft that can cause injury or harm to people, property, or the environment. Financial risks specifically deal with possible events and situations that directly impact a company's cash flow. Operational risk results from events and situations that result from employee actions, core processes, and daily business activities. Strategic risks and situations can affect the execution of an organization's long-term plans.",
+   "pi": {
+    "code": "SM:075",
+    "area": "SM",
+    "text": ""
+   },
+   "sources": [
+    "RM",
+    "LAP-SM-075—Prepare for the Worst; Expect the Best (Nature of Risk Management)"
+   ]
+  }
+ ]
+}

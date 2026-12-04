@@ -1,0 +1,12 @@
+{
+ "_note": "OCR fixes checked against the scanned PDF (pages 9, 11, 19).",
+ "questions": {
+  "43": {"choices": {"A": "67", "B": "93", "C": "3", "D": "3.7"}},
+  "49": {"choices": {
+    "A": "\"-the_truth_about_commercial_interest_rate_increases-\"",
+    "B": "{truth_ commercial interest rate_ increases}",
+    "C": "[-the -truth -about -commercial- interest -rate -increases]",
+    "D": "\"the truth about commercial interest rate increases\""}, "answer": "D"},
+  "85": {"choices": {"A": "Green", "B": "Blue", "C": "Yellow", "D": "Red"}}
+ }
+}
