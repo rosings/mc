@@ -516,3 +516,7 @@ a.queNav:hover {
     text-align: center;
   }
 }
+
+.aw-signin {
+  max-width: 480px;
+}

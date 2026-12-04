@@ -6,6 +6,7 @@ import "@fontsource/raleway/400.css";
 import "@fontsource/raleway/500.css";
 import "@fontsource/raleway/700.css";
 import { AuthProvider } from "./lib/auth";
+import SignInGate from "./components/SignInGate";
 import Library from "./pages/Library";
 import ExamRunner from "./pages/ExamRunner";
 import Results from "./pages/Results";
@@ -15,11 +16,13 @@ function App() {
   return (
     <HashRouter>
       <div className="wrapper container-fluid p-0">
-        <Routes>
-          <Route path="/" element={<Library />} />
-          <Route path="/exam/:id" element={<ExamRunner />} />
-          <Route path="/results/:attemptId" element={<Results />} />
-        </Routes>
+        <SignInGate>
+          <Routes>
+            <Route path="/" element={<Library />} />
+            <Route path="/exam/:id" element={<ExamRunner />} />
+            <Route path="/results/:attemptId" element={<Results />} />
+          </Routes>
+        </SignInGate>
       </div>
     </HashRouter>
   );
