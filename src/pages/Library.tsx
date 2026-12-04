@@ -6,7 +6,7 @@ import { loadCatalog } from "../lib/data";
 import { examsInProgress, getScores, type ScoreRecord } from "../lib/storage";
 import type { ExamMeta } from "../lib/types";
 
-const LEVEL_ORDER = ["Regionals", "Provincials", "ICDC", "Collegiate"];
+const LEVEL_ORDER = ["ICDC", "Provincials", "Regionals", "Collegiate"];
 
 export function examName(e: { cluster: string; title: string }) {
   return `${e.cluster} Exam (${e.title})`;
