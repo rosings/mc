@@ -2,18 +2,9 @@ import { useAuth } from "../lib/auth";
 
 /** Sign-in / account status shown at the right of the page header. */
 export default function AccountBox() {
-  const { user, loading, sync, syncError, signIn, signOut, resync } = useAuth();
-  if (loading) return null;
-
-  if (!user)
-    return (
-      <div className="aw-account">
-        <button className="btn btn-light btn-sm aw-google-btn" onClick={() => void signIn()}>
-          <GoogleG /> Sign in with Google
-        </button>
-        <small className="text-muted d-block">Saved in this browser only</small>
-      </div>
-    );
+  const { user, loading, sync, syncError, signOut, resync } = useAuth();
+  // signed-out visitors only ever see SignInGate, which has its own access-code sign-in form
+  if (loading || !user) return null;
 
   const name = (user.user_metadata?.full_name as string | undefined) || user.email || "Signed in";
   const avatar = user.user_metadata?.avatar_url as string | undefined;
