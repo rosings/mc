@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import AwHeader, { DarkCard } from "../components/AwHeader";
+import AwHeader from "../components/AwHeader";
 import { useAuth } from "../lib/auth";
 import { loadCatalog } from "../lib/data";
 import { examsInProgress, getScores, type ScoreRecord } from "../lib/storage";
@@ -54,38 +54,9 @@ export default function Library() {
       );
   }, [exams, cluster, level, query]);
 
-  const finishedCount = scores.size;
-  const avg = allScores.length ? Math.round(allScores.reduce((s, x) => s + x.percent, 0) / allScores.length) : null;
-  const best = allScores.length ? Math.max(...allScores.map((s) => s.percent)) : null;
-
   return (
     <div className="aw-library">
       <AwHeader pageName="Your Progress and Test Selection" />
-      <div className="bg-light aw-section">
-        <div>
-          <DarkCard title="Your Progress">
-            <div className="row">
-              <div className="col-6 col-sm-3">
-                <strong><u>Tests Available</u></strong><br />
-                {exams ? exams.length : "…"}
-              </div>
-              <div className="col-6 col-sm-3">
-                <strong><u>Tests Finished</u></strong><br />
-                {finishedCount}
-              </div>
-              <div className="col-6 col-sm-3 pt-2 pt-sm-0">
-                <strong><u>Average Score</u></strong><br />
-                {avg === null ? "—" : `${avg}%`}
-              </div>
-              <div className="col-6 col-sm-3 pt-2 pt-sm-0">
-                <strong><u>Best Score</u></strong><br />
-                {best === null ? "—" : `${best}%`}
-              </div>
-            </div>
-          </DarkCard>
-        </div>
-      </div>
-
       <div className="container-fluid">
         <div className="alert alert-info mt-3">
           <b>NOTE:</b> Once you click on a link to select a test, you will be taken to an instruction page before the
