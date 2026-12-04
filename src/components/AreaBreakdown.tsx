@@ -29,7 +29,7 @@ export default function AreaBreakdown({ areas, selected, onSelect }: Props) {
               <tr key={a.area} style={{ background: on ? "#c8d9eb" : i % 2 ? "#e6e7ea" : "white" }}>
                 <td>{a.label}</td>
                 <td className="text-center">{a.correct} / {a.total}</td>
-                <td className={`text-center font-weight-bold ${pct >= 90 ? "text-success" : pct >= 80 ? "text-warning" : "text-danger"}`}>
+                <td className={`text-center font-weight-bold ${pct >= 90 ? "text-success" : pct >= 70 ? "text-warning" : "text-danger"}`}>
                   {pct}%
                 </td>
                 <td className="tablePT-actions">
