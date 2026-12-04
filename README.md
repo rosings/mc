@@ -82,7 +82,7 @@ One-time Google setup:
 
 `vite.config.ts` uses `base: "./"` and the app uses `HashRouter`, so the build works from any subpath without server rewrites. OAuth uses PKCE, which returns `?code=` in the query string, so it doesn't conflict with the `#/` routes.
 
-1. Push the project to GitHub on `master`.
+1. Push the project to GitHub on `main`.
 2. In the repo, go to Settings → Pages → Source and pick **GitHub Actions**. `.github/workflows/deploy.yml` then tests, builds, and publishes `dist/` on every push.
 3. Add the Pages URL to the Supabase URL Configuration and the Google origins above.
 
