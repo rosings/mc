@@ -110,65 +110,76 @@ function Instructions({
     <>
       <AwHeader pageName={examName(exam) + (retakeOrder ? " — Missed Questions" : "")} />
       <div className="container-fluid aw-section">
-        {existing && !retake && (
-          <div className="alert alert-warning d-flex justify-content-between align-items-center">
-            <span>
-              <b>You have a test in progress</b> — {Object.keys(existing.answers).length} of {existing.order.length}{" "}
-              answered ({existing.mode === "test" ? "Test" : "Practice"} mode).
-            </span>
-            <button className="btn btn-dark btn-sm font-weight-bold" onClick={() => onStart({ ...existing, timeLimitSec: TIME_LIMIT_MIN * 60 })}>
-              RESUME TEST
-            </button>
-          </div>
-        )}
-
-        <DarkCard title="Test Instructions">
-          {retakeOrder?.length === 0 ? (
-            <p className="mb-0">You didn't miss any questions on that attempt.</p>
-          ) : (
-            <>
-              <p>
-                You will have <b>{TIME_LIMIT_MIN} minutes</b> to complete the test.{" "}
-                There are <b>{count} questions</b>
-                {retakeOrder ? " (the questions you missed on your last attempt)" : ""}.
-              </p>
-              <div className="aw-options">
-                <label>
-                  <input type="radio" name="mode" checked={mode === "test"} onChange={() => setMode("test")} />{" "}
-                  <b>Test mode</b> — answers and rationales are shown after you submit
-                </label>
-                <label>
-                  <input type="radio" name="mode" checked={mode === "practice"} onChange={() => setMode("practice")} />{" "}
-                  <b>Practice mode</b> — see the correct answer and rationale after each question
-                </label>
-                <label>
-                  <input type="checkbox" checked={shuffled} onChange={(e) => setShuffled(e.target.checked)} /> Shuffle
-                  question order
-                </label>
-              </div>
-              <p className="small text-muted mt-3 mb-0">
-                Keyboard: <kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>←</kbd> <kbd>→</kbd> to move,{" "}
-                <kbd>F</kbd> to mark for review.
-              </p>
-            </>
-          )}
-        </DarkCard>
-
-        {retakeOrder?.length !== 0 && (
+        {existing && !retake ? (
           <div className="row justify-content-center">
             <div className="col-md-6">
-              <DarkCard title="Start Test">
-                <div className="alert alert-warning text-center">
-                  Once you click on the START TEST button, the timer will be started!
-                </div>
+              <DarkCard title="Test In Progress">
+                <p>
+                  You have already started this test — {Object.keys(existing.answers).length} of {existing.order.length}{" "}
+                  questions answered ({existing.mode === "test" ? "Test" : "Practice"} mode).
+                </p>
                 <div className="text-center">
-                  <button className="btn btn-dark font-weight-bold" onClick={start}>
-                    {existing && !retake ? "START OVER" : "START TEST"}
+                  <button
+                    className="btn btn-dark font-weight-bold"
+                    onClick={() => onStart({ ...existing, timeLimitSec: TIME_LIMIT_MIN * 60 })}
+                  >
+                    RESUME TEST
                   </button>
                 </div>
               </DarkCard>
             </div>
           </div>
+        ) : (
+          <>
+          <DarkCard title="Test Instructions">
+            {retakeOrder?.length === 0 ? (
+              <p className="mb-0">You didn't miss any questions on that attempt.</p>
+            ) : (
+              <>
+                <p>
+                  You will have <b>{TIME_LIMIT_MIN} minutes</b> to complete the test.{" "}
+                  There are <b>{count} questions</b>
+                  {retakeOrder ? " (the questions you missed on your last attempt)" : ""}.
+                </p>
+                <div className="aw-options">
+                  <label>
+                    <input type="radio" name="mode" checked={mode === "test"} onChange={() => setMode("test")} />{" "}
+                    <b>Test mode</b> — answers and rationales are shown after you submit
+                  </label>
+                  <label>
+                    <input type="radio" name="mode" checked={mode === "practice"} onChange={() => setMode("practice")} />{" "}
+                    <b>Practice mode</b> — see the correct answer and rationale after each question
+                  </label>
+                  <label>
+                    <input type="checkbox" checked={shuffled} onChange={(e) => setShuffled(e.target.checked)} /> Shuffle
+                    question order
+                  </label>
+                </div>
+                <p className="small text-muted mt-3 mb-0">
+                  Keyboard: <kbd>A</kbd>–<kbd>D</kbd> or <kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>←</kbd> <kbd>→</kbd> to move,{" "}
+                  <kbd>F</kbd> to mark for review.
+                </p>
+              </>
+            )}
+          </DarkCard>
+
+          {retakeOrder?.length !== 0 && (
+            <div className="row justify-content-center">
+              <div className="col-md-6">
+                <DarkCard title="Start Test">
+                  <div className="alert alert-warning text-center">
+                    Once you click on the START TEST button, the timer will be started!
+                  </div>
+                  <div className="text-center">
+                    <button className="btn btn-dark font-weight-bold" onClick={start}>
+                      START TEST
+                    </button>
+                  </div>
+                </DarkCard>
+              </div>
+            </div>
+          )}
+          </>
         )}
 
         <p className="mt-4">

@@ -140,7 +140,7 @@ export default function Library() {
                               <Link className="btn btn-dark" to={`/results/${last.attemptId}`}>Show Test Results</Link>
                             </>
                           ) : (
-                            <Link className="btn btn-dark" to={`/exam/${e.id}`}>Select</Link>
+                            <Link className="btn btn-dark" to={`/exam/${e.id}`}>{started ? "Resume" : "Select"}</Link>
                           )}
                         </td>
                       </tr>
