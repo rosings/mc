@@ -4,3 +4,4 @@ dist/
 __pycache__/
 .env.local
 .claude/settings.local.json
+.claude/
