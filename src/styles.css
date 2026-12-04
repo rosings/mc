@@ -1,0 +1,518 @@
+/* AnswerWrite look: Bootstrap 4, white logo header, #333 page bar, dark card headers.
+   Selection/instruction pages use Raleway (AnswerWrite's new-style.css); the test itself uses Arial. */
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, body, button, input, select {
+  font-family: "Raleway", sans-serif;
+}
+.testwrapper *,
+.TestQuesContainer *,
+#TT,
+#TT * {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+.btn-default {
+  font-weight: 700;
+}
+html,
+body {
+  background: white;
+}
+a.queNav,
+a.queNav:hover {
+  color: black;
+  text-decoration: none;
+}
+
+/* ---------- header ---------- */
+.aw-header {
+  background: white;
+}
+#Logo {
+  border-width: 0;
+  padding-top: 5px;
+  padding-left: 5px;
+  max-width: 300px;
+  max-height: 61px;
+}
+.aw-title {
+  padding-top: 22px;
+  padding-bottom: 10px;
+  margin: 0;
+  font-weight: 400;
+  font-size: 1.75rem;
+}
+.aw-title-test {
+  padding-top: 18px;
+}
+.aw-pagebar {
+  background: #333;
+}
+#jsPageName {
+  color: #f5f5f5;
+  font-size: 20px;
+  margin: 0;
+  padding: 8px 4px;
+}
+.aw-pagebar-test #jsPageName {
+  padding: 8px 4px 0;
+}
+#LitStudentName {
+  font-size: 12px;
+  color: #fff;
+  display: block;
+  padding-bottom: 6px;
+}
+
+/* ---------- cards / sections ---------- */
+.aw-section {
+  padding: 0 20px 15px;
+}
+.card-header.bg-dark {
+  background-color: #343a40 !important;
+  padding: 0.95rem 1.25rem 1.2rem;
+}
+.card-header.bg-dark .card-title {
+  font-size: 20px;
+  font-weight: 400;
+}
+.aw-section > .card,
+.aw-section .card {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.aw-section > .card + .card,
+.aw-section > .card + .row,
+.aw-section > .row + .card {
+  margin-top: 0;
+}
+.aw-section > * + .card {
+  margin-top: 1.25rem;
+}
+.bg-light.aw-section {
+  padding-bottom: 0;
+}
+
+/* ---------- test selection table ---------- */
+.tablePT {
+  border: 1px solid black;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tablePT td,
+.tablePT th {
+  border: 1px solid black;
+  padding: 2px 3px;
+  vertical-align: middle;
+}
+.tablePT th {
+  background: #f5f5f5;
+}
+.tablePT-actions {
+  white-space: nowrap;
+  min-width: 240px;
+}
+.tablePT .btn {
+  margin: 1px 0;
+}
+.card-header:not(.bg-dark) .card-title {
+  font-size: 20px;
+  font-weight: 400;
+  padding: 6px 0;
+}
+
+/* ---------- test-taking page ---------- */
+.aw-test-fixed {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.aw-timer-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 0 0 0 10px;
+  justify-content: flex-end;
+}
+#TimerBtn {
+  margin-top: 2px;
+  background: #efefef;
+  border: 1px solid #767676;
+  border-radius: 2px;
+}
+/* jquery.countdown.css: .hasCountdown box, amount 200%, descr on its own line */
+#Timer {
+  background-color: #eee;
+  border: 1px solid #ccc;
+  text-align: center;
+  font-weight: 700;
+  min-width: 230px;
+  padding: 2px 8px 2px;
+}
+#Timer .countdown_amount {
+  display: block;
+  font-size: 38px;
+  line-height: 1.1;
+}
+#Timer .countdown_descr {
+  display: block;
+  font-size: 18px;
+}
+#Timer.aw-timer-low .countdown_amount {
+  color: #cb2b3a;
+}
+#TimerBtn {
+  width: 25px;
+  height: 25px;
+  line-height: 10px;
+  text-align: center;
+  padding: 0;
+}
+.aw-calc-icon {
+  max-width: 44px;
+  max-height: 44px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+.aw-legend {
+  background: #555;
+  font-size: 14px;
+}
+#tst-cntr {
+  padding-top: 20px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+#tst-cntr .alert ul {
+  list-style-type: circle;
+  padding-left: 30px;
+}
+.aw-darkred,
+.UnansweredQuestions,
+.UnansweredReview,
+.UnansweredReview a.queNav {
+  font-weight: 700;
+  color: #cb2b3a !important;
+}
+#SingleTestBtnContainer {
+  padding-bottom: 15px;
+  border-bottom: 2px solid #333;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+.aw-navcell {
+  width: 15%;
+  min-width: 160px;
+  text-align: center;
+  margin-bottom: 4px;
+}
+#SingleTestBtnContainer .btn,
+#ReviewContainer .btn-secondary {
+  font-size: 14px;
+}
+#QuestionStatus,
+#ReviewContainer,
+#ReviewContainer p {
+  font-size: 14px;
+}
+#ReviewContainer {
+  border: 1px solid rgb(142, 53, 144);
+  background: white;
+  padding: 10px;
+  margin-bottom: 30px;
+}
+#ReviewContainer2 h3 {
+  font-size: 1.4rem;
+  margin-top: 20px;
+}
+.aw-rule {
+  border-top: 2px solid #333;
+}
+
+/* ---------- a question (shared by test, review and results) ---------- */
+.aw-q {
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+.aw-status {
+  margin-right: 2px;
+  vertical-align: -2px;
+}
+.aw-underline .aw-qtext {
+  text-decoration: underline;
+  cursor: pointer;
+}
+.aw-asterisk {
+  color: red;
+  font-weight: 700;
+}
+.UnansweredReview .aw-asterisk {
+  color: #cb2b3a;
+}
+.aw-figure {
+  margin: 6px 0 4px 20px;
+}
+.aw-figure img {
+  max-width: min(100%, 760px);
+  border: 1px solid #ccc;
+  display: block;
+  margin-bottom: 2px;
+}
+.aw-answers {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 4px;
+}
+.DisplayAnswer {
+  user-select: none;
+  font-weight: normal;
+  border-radius: 7px;
+  padding: 4px;
+  margin: 2px 2px 2px 20px;
+  cursor: pointer;
+}
+.DisplayAnswer input[type="radio"] {
+  margin-right: 2px;
+  vertical-align: -1px;
+}
+.aw-options label,
+.aw-flag {
+  display: block;
+  font-weight: normal;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.aw-flag {
+  margin: 8px 0 0 22px;
+  font-size: 14px;
+}
+.DisplayAnswer input[disabled] {
+  cursor: default;
+}
+.aw-correct,
+.correctAnswer {
+  color: green;
+  font-weight: 700;
+}
+.aw-incorrect,
+.incorrectAnswer {
+  color: red;
+  font-weight: 700;
+}
+.aw-dblasterisk {
+  color: green;
+}
+.text-red {
+  color: red;
+}
+.text-green {
+  color: green;
+}
+
+/* rationale box under a revealed question */
+.aw-rationale {
+  margin: 6px 0 0 20px;
+  padding: 8px 12px;
+  border: 1px solid #b8daff;
+  background: #e8f4fd;
+  border-radius: 4px;
+  max-width: 1000px;
+}
+.aw-rationale.bad {
+  border-color: #f5c6cb;
+  background: #fdf1f2;
+}
+.aw-rationale.ok {
+  border-color: #c3e6cb;
+  background: #f0f9f2;
+}
+.aw-rationale-head {
+  margin-bottom: 4px;
+}
+
+/* results */
+.TestQuesContainer {
+  padding: 2%;
+  margin-top: 10px;
+  background: white;
+  border: 1px solid black;
+}
+.TestQuesContainer .aw-q {
+  margin-bottom: 0;
+}
+#TT {
+  font-size: 14px;
+}
+.aw-score {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.aw-stats th {
+  background: #f5f5f5;
+  font-weight: 700;
+}
+
+/* ---------- dialog (jQuery-UI style) ---------- */
+.aw-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.aw-dialog {
+  background: white;
+  border: 1px solid #333;
+  border-radius: 4px;
+  width: min(460px, 92vw);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+.aw-dialog-titlebar {
+  background: #333;
+  color: white;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: 3px 3px 0 0;
+}
+.aw-dialog-body {
+  padding: 14px 16px;
+}
+.aw-dialog-buttons {
+  border-top: 1px solid #ddd;
+  padding: 10px 16px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* ---------- calculator (AnswerWrite style.css) ---------- */
+#calculator {
+  width: 240px;
+  background: #444;
+  position: fixed;
+  border: 2px solid white;
+  border-radius: 30px;
+  padding: 15px;
+  z-index: 40;
+  cursor: move;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+#display {
+  background: white;
+  border: 1px solid black;
+  width: 100%;
+  text-align: right;
+  font: 30px "Arial Black", Arial, sans-serif;
+  padding-right: 10px;
+  margin-bottom: 12px;
+  color: black;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 44px);
+  gap: 7px;
+}
+.calc-btn {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 0;
+}
+.calc-btn.num {
+  background: white;
+  color: black;
+}
+.calc-btn.fn {
+  background: #666;
+  color: white;
+}
+.calc-btn.clr {
+  background: #808080;
+  color: white;
+}
+.calc-btn.eq {
+  grid-column: span 3;
+  width: 100%;
+  border-radius: 45px;
+  background: black;
+  color: green;
+}
+.calc-btn:hover {
+  color: #808080;
+}
+#closer {
+  position: absolute;
+  top: -8px;
+  left: -9px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid white;
+  background: #222;
+  color: white;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0;
+  cursor: pointer;
+}
+
+.aw-filters .btn {
+  margin: 0 4px 4px 0;
+}
+
+/* test selection page: medium-weight text throughout */
+.aw-library,
+.aw-library h3,
+.aw-library h5,
+.aw-library td,
+.aw-library .btn,
+.aw-library select,
+.aw-library input {
+  font-weight: 500;
+}
+.aw-library b,
+.aw-library strong {
+  font-weight: 700;
+}
+
+/* ---------- account (Google sign-in) ---------- */
+.aw-header-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 6px 12px;
+}
+.aw-account {
+  text-align: right;
+  font-size: 14px;
+}
+.aw-google-btn {
+  border: 1px solid #dadce0;
+  font-weight: 500;
+}
+.aw-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.aw-account-name {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 575px) {
+  .aw-header-right {
+    justify-content: center;
+  }
+  .aw-account {
+    text-align: center;
+  }
+}
