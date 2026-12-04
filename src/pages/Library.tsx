@@ -126,7 +126,3 @@ export default function Library() {
     </div>
   );
 }
-
-export function scoreClass(p: number) {
-  return p >= 80 ? "text-success" : p >= 70 ? "text-warning" : "text-danger";
-}

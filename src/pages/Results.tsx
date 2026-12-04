@@ -9,7 +9,7 @@ import { loadExam } from "../lib/data";
 import { grade } from "../lib/grade";
 import { getAttempt } from "../lib/storage";
 import type { Exam } from "../lib/types";
-import { examName, scoreClass } from "./Library";
+import { examName } from "./Library";
 
 type Filter = "all" | "incorrect" | "correct" | "flagged" | "unanswered";
 
@@ -65,8 +65,7 @@ export default function Results() {
         <DarkCard title="Your Score">
           <div className="row align-items-center">
             <div className="col-sm-3 text-center">
-              <div className={`aw-score ${scoreClass(result.percent)}`}>{result.percent}%</div>
-              <div>{result.correct} of {result.total} correct</div>
+              <div className="aw-score">{result.correct}/{result.total}</div>
             </div>
             <div className="col-sm-9">
               <table className="table table-sm table-bordered mb-2 aw-stats">
