@@ -3,6 +3,11 @@
 
 h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6, body, button, input, select {
   font-family: "Raleway", sans-serif;
+  font-weight: 500;
+}
+/* Bootstrap sets these to 400 by class, which beats the element selectors above */
+.btn, .form-control, .custom-select {
+  font-weight: 500;
 }
 .testwrapper *,
 .TestQuesContainer *,
@@ -38,7 +43,7 @@ a.queNav:hover {
   padding-top: 22px;
   padding-bottom: 10px;
   margin: 0;
-  font-weight: 400;
+  font-weight: 500;
   font-size: 1.75rem;
 }
 .aw-title-test {
@@ -73,7 +78,7 @@ a.queNav:hover {
 }
 .card-header.bg-dark .card-title {
   font-size: 20px;
-  font-weight: 400;
+  font-weight: 500;
 }
 .aw-section > .card,
 .aw-section .card {
@@ -116,7 +121,7 @@ a.queNav:hover {
 }
 .card-header:not(.bg-dark) .card-title {
   font-size: 20px;
-  font-weight: 400;
+  font-weight: 500;
   padding: 6px 0;
 }
 
@@ -278,7 +283,7 @@ a.queNav:hover {
 .aw-options label,
 .aw-flag {
   display: block;
-  font-weight: normal;
+  font-weight: 500;
   margin-bottom: 4px;
   cursor: pointer;
 }
