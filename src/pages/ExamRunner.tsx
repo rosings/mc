@@ -144,11 +144,11 @@ function Instructions({
                 <div className="aw-options">
                   <label>
                     <input type="radio" name="mode" checked={mode === "test"} onChange={() => setMode("test")} />{" "}
-                    <b>Test mode</b> — answers and rationales are shown after you submit
+                    <b>Test mode</b>: answers and rationales are shown after you submit
                   </label>
                   <label>
                     <input type="radio" name="mode" checked={mode === "practice"} onChange={() => setMode("practice")} />{" "}
-                    <b>Practice mode</b> — see the correct answer and rationale after each question
+                    <b>Practice mode</b>: see the correct answer and rationale after each question
                   </label>
                   <label>
                     <input type="checkbox" checked={shuffled} onChange={(e) => setShuffled(e.target.checked)} /> Shuffle
