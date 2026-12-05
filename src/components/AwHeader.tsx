@@ -1,22 +1,19 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { assetUrl } from "../lib/data";
 import AccountBox from "./AccountBox";
 
 export const SITE_TITLE = "DECA MC Practice";
 
-/** White logo/title strip + dark page-name bar, as on AnswerWrite's non-test pages. */
+/** White title strip + dark page-name bar, as on AnswerWrite's non-test pages. */
 export default function AwHeader({ pageName, right }: { pageName: ReactNode; right?: ReactNode }) {
   return (
     <>
       <div id="TheHeader" className="row no-gutters aw-header">
-        <div className="col-sm-3 col-12 pt-1 pb-1 pl-2">
-          <Link to="/">
-            <img id="Logo" className="img-fluid" src={assetUrl("aw/Logo.png")} alt={SITE_TITLE} />
-          </Link>
-        </div>
+        <div className="col-sm-3 d-none d-sm-block" />
         <div className="col-sm-6 col-12 text-center">
-          <h3 className="aw-title">{SITE_TITLE}</h3>
+          <Link to="/" className="aw-title-link">
+            <h3 className="aw-title">{SITE_TITLE}</h3>
+          </Link>
         </div>
         <div className="col-sm-3 col-12 aw-header-right">{right ?? <AccountBox />}</div>
       </div>
