@@ -526,3 +526,30 @@ a.queNav:hover {
 .aw-signin {
   max-width: 480px;
 }
+
+/* ---------- upload page ---------- */
+.aw-upload-btn {
+  white-space: nowrap;
+}
+.aw-upload-preview {
+  border-left: 3px solid #ccc;
+  padding: 6px 12px;
+  background: #fafafa;
+}
+.aw-secret {
+  margin-top: 24px;
+  min-height: 40px;
+}
+.aw-secret-toggle {
+  color: #c8c8c8;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+.aw-secret-toggle:hover,
+.aw-secret-toggle:focus {
+  color: #888;
+  text-decoration: none;
+}
+.aw-secret .form-control {
+  width: 160px;
+}

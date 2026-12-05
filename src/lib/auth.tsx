@@ -1,5 +1,6 @@
 import type { User } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { resetExamCache } from "./data";
 import { flushPending, guestDataCount, setStorageUser, setSyncErrorHandler, syncFromServer } from "./storage";
 import { supabase } from "./supabase";
 
@@ -66,6 +67,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [dataVersion, setDataVersion] = useState(0);
   const syncedFor = useRef<string | null>(null);
   const approvalCheck = useRef<{ id: string; result: Promise<boolean> } | null>(null);
+  const examsFor = useRef<string | null>(null);
 
   const runSync = useCallback(async (u: User) => {
     setSync("syncing");
@@ -103,6 +105,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setApproved(false);
       }
       setStorageUser(u?.id ?? null);
+      if ((u?.id ?? null) !== examsFor.current) {
+        // each account sees only the tests in its own portal
+        examsFor.current = u?.id ?? null;
+        resetExamCache();
+      }
       setUser(u);
       setLoading(false);
       setDataVersion((v) => v + 1);

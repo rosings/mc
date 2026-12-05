@@ -1,6 +1,8 @@
 # DECA MC Practice
 
-A local exam app for the DECA cluster exam PDFs in the parent folder. You can take the exams timed (test mode) or with instant feedback (practice mode). Each answer is graded and shows the official rationale and performance indicator.
+An exam app for DECA cluster exams. Users upload PDFs of MC tests, which are converted in the browser and saved to their account. They can then take each exam timed (test mode) or with instant feedback (practice mode). Each answer is graded and shows the official rationale and performance indicator.
+
+No exam content is stored in this repository. Every exam lives in Supabase and is visible only to the accounts it belongs to.
 
 ## Run it
 
@@ -9,43 +11,26 @@ npm install
 npm run dev          # opens on http://localhost:5173
 ```
 
-`npm run build` writes a static site to `dist/`, which `npm run preview` serves. The exam data is already generated in `public/data/`, so you only need the steps below if the PDFs change.
+`npm run build` writes a static site to `dist/`, which `npm run preview` serves.
 
-## Data pipeline
+## Uploading tests
 
-```
-../<Cluster>/<Cluster>/<Level>/<Level>_<Year>.pdf
-        │  scripts/extract.py  (pymupdf)
-        ▼
-public/data/index.json              catalog
-public/data/exams/<id>.json         questions + answers + rationales
-public/data/img/<id>/q<N>.png       cropped figures/tables (shown in place of the stem text)
-extract_report.md                   per-exam status
-```
-
-- `npm run extract` (`python scripts/extract.py`) parses every text-based PDF.
-  - It reads the question section, then the descriptive KEY: answer letter, rationale, and the `SOURCE: XX:###` performance indicator, plus other sources.
-  - If an answer key is a separate `<name>_Key.pdf`, it is paired with its exam automatically.
-  - Duplicate exams, such as `Provincials_2023(1).pdf`, are skipped.
-- **Scanned PDFs** (no text layer) go through `python scripts/ocr_scans.py [--enhance] [--force] [filter]`:
-  1. It renders the pages and runs Windows' built-in OCR (`scripts/ocr.ps1`), caching the results in `data/ocr/`.
-  2. It parses that output with the same parser and repairs spelling against a vocabulary built from the text exams.
-  3. It splits the key into entries by layout, and checks each answer by matching the rationale's opening against the choices.
-  4. It writes a draft to `data/manual/<id>.json` and prints anything that still needs a human check.
-  - `data/transcribed/<id>.questions.txt` (hand-typed question pages) replaces the OCR question text when OCR is too poor.
-- **Corrections** go in `data/overrides/<id>.json` as field-level patches, for example `{"questions": {"44": {"choices": {...}, "answer": "D"}}}`. The scripts never overwrite them, and they apply to both parsed and manual exams.
-- `data/skip.json` (optional) maps an exam id to the reason it is left out.
-
-## Exams not included
-
-- Marketing Regionals 2013 and Principles Regionals 2011 (set 1) have no answer key in the folder.
-- Duplicate copies are listed in `extract_report.md`.
+The **Upload Tests** page (`#/upload`, linked from the test list) takes one or more PDFs.
+- `src/lib/import/` converts them in the browser with pdf.js:
+  - `pdf.ts` rebuilds the visual text lines and finds figures and tables (embedded images, drawn tables, or stems that refer to "the following table/chart…").
+  - `parse.ts` reads the numbered questions and then the descriptive KEY: answer letter, rationale, and the `SOURCE: XX:###` performance indicator.
+  - `meta.ts` guesses the cluster from the cover page and the year from the copyright line. For the level it uses the file name, then DECA's per-year test-number sequence (about 7 Regionals, then 7 Provincials, then Collegiate and ICDC), then the cover text.
+  - `browser.ts` crops figures to PNG data URLs. A key in a separate PDF is paired with its exam when both are selected together (files with "key" in the name).
+- The user checks or edits the detected cluster, level, and year, then saves. Questions that couldn't be read completely are left out, and the page lists them.
+- Scanned (image-only) PDFs aren't supported.
+- `npm test` covers grading and the parser.
 
 ## App structure
 
 The UI copies AnswerWrite's look (from the saved pages in `../answerwrite/`). It uses Bootstrap 4, a white logo header with a dark page-name bar, dark card headers, and AnswerWrite's status icons and calculator styling. The icons and logo are copied into `public/aw/`.
 
-- `src/pages/Library.tsx`: "Test Selection" table with cluster/level/search filters, Select/Retake/Show Test Results buttons, and a progress summary.
+- `src/pages/Library.tsx`: "Test Selection" table of the tests in the user's portal, with cluster/level/search filters and Select/Retake/Show Test Results buttons.
+- `src/pages/Upload.tsx`: PDF upload and conversion, and the user's uploaded tests (with delete).
 - `src/pages/ExamRunner.tsx`:
   - Test Instructions page: mode, shuffle, and resume. Every attempt has a fixed 75-minute limit (`TIME_LIMIT_MIN`).
   - Test page:
@@ -64,9 +49,11 @@ The UI copies AnswerWrite's look (from the saved pages in `../answerwrite/`). It
 
 ## Accounts and storage (Supabase)
 
-Project `rwguvbjqvjfvocfqvnwv`. There is one table, `public.attempts`, with one row per attempt: `user_id, id, exam_id, status ('in_progress'|'finished'), attempt jsonb, score jsonb, updated_at`.
-- Row-level security limits every operation to `auth.uid() = user_id`.
-- A trigger stops a late in-progress save from reopening a finished attempt.
+Project `rwguvbjqvjfvocfqvnwv`. The schema for exams is in `supabase/migrations/`.
+- `public.exams`: one row per exam (metadata and a `questions` jsonb array, with figures inlined as data URLs). `owner` is the uploader, or null for the shared library.
+- `public.user_exams`: the exams in each user's portal. Clients can only read it. Rows are added by a trigger when a user uploads. Nothing removes a row except an uploader deleting their own upload, so an exam a user has obtained stays in their portal.
+- `public.attempts`: one row per attempt: `user_id, id, exam_id, status ('in_progress'|'finished'), attempt jsonb, score jsonb, updated_at`. A trigger stops a late in-progress save from reopening a finished attempt.
+- Row-level security on every table limits users to their own rows, and to approved users (`is_approved()`, from the access code entered after sign-in).
 - The URL and publishable key are defaults in `src/lib/supabase.ts`. They are safe to ship in client code, and you can override them with `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
 
 One-time Google setup:
@@ -88,4 +75,4 @@ One-time Google setup:
 
 Netlify, Cloudflare Pages, and Vercel also work with build command `npm run build` and output directory `dist`.
 
-The exam content is © MBA Research and Curriculum Center. It is for personal study only, so don't publish this site or the extracted data.
+Exam content is © MBA Research and Curriculum Center. Keep it out of this repository: it belongs in Supabase, behind each user's account.

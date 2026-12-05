@@ -27,11 +27,15 @@ export interface ExamMeta {
   variant: number;
   title: string;
   questionCount: number;
+  /** true for the user's own uploads (false for library exams) */
+  uploaded?: boolean;
+  /** file name of an uploaded PDF */
+  sourceName?: string | null;
+  createdAt?: string;
 }
 
 export interface Exam extends Omit<ExamMeta, "questionCount"> {
   testNumber?: string | null;
-  sourcePdf: string;
   questions: Question[];
 }
 
