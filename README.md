@@ -53,7 +53,7 @@ Project `rwguvbjqvjfvocfqvnwv`. The schema for exams is in `supabase/migrations/
 - `public.exams`: one row per exam (metadata and a `questions` jsonb array, with figures inlined as data URLs). `owner` is the uploader, or null for the shared library.
 - `public.user_exams`: the exams in each user's portal. Clients can only read it. Rows are added by a trigger when a user uploads. Nothing removes a row except an uploader deleting their own upload, so an exam a user has obtained stays in their portal.
 - `public.attempts`: one row per attempt: `user_id, id, exam_id, status ('in_progress'|'finished'), attempt jsonb, score jsonb, updated_at`. A trigger stops a late in-progress save from reopening a finished attempt.
-- Row-level security on every table limits users to their own rows, and to approved users (`is_approved()`, from the access code entered after sign-in).
+- Row-level security on every table limits users to their own rows, and to approved users (`is_approved()`). The access-code requirement is currently off (every signed-in user is approved); see `supabase/migrations/20261205000000_open_access.sql` to restore it.
 - The URL and publishable key are defaults in `src/lib/supabase.ts`. They are safe to ship in client code, and you can override them with `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`.
 
 One-time Google setup:
