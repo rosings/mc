@@ -326,9 +326,7 @@ function Runner({ exam, initial }: { exam: Exam; initial: Attempt }) {
       {/* fixed header block */}
       <div className="container-fluid p-0 aw-test-fixed">
         <div id="TheHeader" className="row no-gutters aw-header">
-          <div className="col-sm-3 col-12 pt-1 pb-1 pl-2">
-            <img id="Logo" className="img-fluid" src={assetUrl("aw/Logo.png")} alt={SITE_TITLE} />
-          </div>
+          <div className="col-sm-3 d-none d-sm-block" />
           <div className="col-sm-6 col-12 text-center">
             <h3 className="aw-title aw-title-test">{SITE_TITLE}</h3>
           </div>
