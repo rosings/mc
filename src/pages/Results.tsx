@@ -20,9 +20,10 @@ export default function Results() {
   const [exam, setExam] = useState<Exam | null>(null);
   const [filter, setFilter] = useState<Filter>("all");
   const [area, setArea] = useState<string | null>(null);
+  const [examError, setExamError] = useState<string | null>(null);
 
   useEffect(() => {
-    if (attempt) loadExam(attempt.examId).then(setExam);
+    if (attempt) loadExam(attempt.examId).then(setExam, (e) => setExamError(e instanceof Error ? e.message : String(e)));
   }, [attempt]);
 
   const result = useMemo(() => (exam && attempt ? grade(exam, attempt) : null), [exam, attempt]);
@@ -34,6 +35,16 @@ export default function Results() {
         <AwHeader pageName="Test Results" />
         <div className="container-fluid pt-3">
           <div className="alert alert-danger">Attempt not found.</div>
+          <Link to="/" className="font-weight-bold">← Back to Test List</Link>
+        </div>
+      </>
+    );
+  if (examError)
+    return (
+      <>
+        <AwHeader pageName="Test Results" />
+        <div className="container-fluid pt-3">
+          <div className="alert alert-danger">{examError}</div>
           <Link to="/" className="font-weight-bold">← Back to Test List</Link>
         </div>
       </>

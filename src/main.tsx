@@ -10,6 +10,7 @@ import SignInGate from "./components/SignInGate";
 import Library from "./pages/Library";
 import ExamRunner from "./pages/ExamRunner";
 import Results from "./pages/Results";
+import Upload from "./pages/Upload";
 import "./styles.css";
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
             <Route path="/" element={<Library />} />
             <Route path="/exam/:id" element={<ExamRunner />} />
             <Route path="/results/:attemptId" element={<Results />} />
+            <Route path="/upload" element={<Upload />} />
           </Routes>
         </SignInGate>
       </div>

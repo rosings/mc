@@ -20,7 +20,6 @@ const exam: Exam = {
   year: 2025,
   variant: 1,
   title: "t",
-  sourcePdf: "x.pdf",
   questions: [q(1, "A", "FI"), q(2, "B", "FI"), q(3, "C", "OP"), q(4, "D", "OP")],
 };
 

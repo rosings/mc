@@ -21,8 +21,8 @@ export default function Library() {
   const { dataVersion } = useAuth();
 
   useEffect(() => {
-    loadCatalog().then(setExams, (e) => setError(String(e)));
-  }, []);
+    loadCatalog().then(setExams, (e) => setError(e instanceof Error ? e.message : String(e)));
+  }, [dataVersion]);
   useEffect(() => {
     localStorage.setItem("deca-mc:filter-cluster", cluster);
   }, [cluster]);
@@ -58,10 +58,14 @@ export default function Library() {
     <div className="aw-library">
       <AwHeader pageName="Your Progress and Test Selection" />
       <div className="container-fluid">
-        <div className="alert alert-info mt-3">
-          <b>NOTE:</b> Once you click on a link to select a test, you will be taken to an instruction page before the
-          test starts
+        <div className="d-flex align-items-start mt-3">
+          <div className="alert alert-info flex-grow-1 mb-0">
+            <b>NOTE:</b> Once you click on a link to select a test, you will be taken to an instruction page before the
+            test starts
+          </div>
+          <Link className="btn btn-primary ml-3 aw-upload-btn" to="/upload">Upload Tests</Link>
         </div>
+        <div className="mb-3" />
 
         {error && <div className="alert alert-danger">{error}</div>}
 
@@ -89,6 +93,11 @@ export default function Library() {
           <div className="card-body p-0">
             {!exams ? (
               <p className="p-3 mb-0">Loading tests…</p>
+            ) : exams.length === 0 ? (
+              <p className="p-3 mb-0">
+                You don't have any tests yet. <Link to="/upload" className="font-weight-bold">Upload a PDF of an MC test</Link>{" "}
+                to add it to your portal.
+              </p>
             ) : filtered.length === 0 ? (
               <p className="p-3 mb-0">No tests match these filters.</p>
             ) : (
