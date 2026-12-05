@@ -55,6 +55,30 @@ describe("parser", () => {
     expect(splitInlineChoices("A. Plan B. Execute")).toEqual(["A. Plan", "B. Execute"]);
     expect(splitInlineChoices("not a choice C. bar")).toEqual(["not a choice C. bar"]);
   });
+
+  it("splits a choice that starts mid-line after the stem", () => {
+    const q = lines(["1. The sky is A. blue", "B. green", "C. red", "D. black", "1. A", "Blue. Scattering.", "SOURCE: SC:001"]);
+    const { questions, errors } = assemble(q.slice(0, 4), q.slice(4));
+    expect(errors).toEqual([]);
+    expect(questions[0]).toMatchObject({ stem: "The sky is", choices: { A: "blue", B: "green" } });
+  });
+
+  it("does not split a stem that merely contains 'A.'", () => {
+    const q = lines(["1. Which is better than Business A. Which one?", "A. x", "B. y", "C. z", "D. w", "1. A", "X.", "SOURCE: SC:001"]);
+    const { questions } = assemble(q.slice(0, 5), q.slice(5));
+    expect(questions[0].stem).toBe("Which is better than Business A. Which one?");
+  });
+
+  it("reads key entries whose letter is on the next line or missing", () => {
+    const q = lines([
+      "1. One", "A. apple", "B. pear", "C. plum", "D. fig",
+      "2. Two", "A. red", "B. blue", "C. green", "D. pink",
+      "1.", "B", "Pear. Because.", "SOURCE: SC:001",
+      "2.", "Green. Leaves are green.", "SOURCE: SC:002",
+    ]);
+    const { questions } = assemble(q.slice(0, 10), q.slice(10));
+    expect(questions.map((x) => x.answer)).toEqual(["B", "C"]);
+  });
 });
 
 describe("detectMeta", () => {
