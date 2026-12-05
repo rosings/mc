@@ -34,7 +34,8 @@ export interface ParsedQuestion {
 
 export interface KeyEntry {
   n: number;
-  answer: Letter;
+  /** missing when the key omits the letter; assemble() infers it from the rationale */
+  answer: Letter | undefined;
   rationale: string;
   pi: PI | null;
   sources: string[];
@@ -90,13 +91,43 @@ export function splitInlineChoices(t: string): string[] {
   if (!CHOICE.test(t)) return [t];
   const pieces: string[] = [];
   let last = 0;
-  for (const m of t.matchAll(/\s+(?=[B-D]\.\s)/g)) {
+  for (const m of t.matchAll(/\s+(?=[B-D]\.(\s|$))/g)) {
     pieces.push(t.slice(last, m.index).trim());
     last = m.index + m[0].length;
   }
   pieces.push(t.slice(last).trim());
   const letters = pieces.map((p) => p[0]);
   if (pieces.length > 1 && pieces.every((p) => CHOICE.test(p)) && new Set(letters).size === letters.length) return pieces;
+  return [t];
+}
+
+/**
+ * Splits a line into stem/choice pieces. Besides lines that start with a choice, this
+ * handles choice A beginning at the end of the stem's last line ("...ability to A. introduce")
+ * when B/C choices follow, and a later choice sharing a line with the previous one's tail.
+ */
+function splitLine(t: string, mode: string | null, cur: WorkingQuestion, next: Line[]): string[] {
+  if (CHOICE.test(t)) return splitInlineChoices(t);
+  if (mode === "stem" && !Object.keys(cur.choices).length) {
+    // "A." may also end the line, with its text on the next one ("...customers? A." / "Businesses lose ...")
+    const m = /^(.*\S)\s+(A\.(?:\s+\S.*)?)$/.exec(t);
+    const bare = m !== null && m[2] === "A.";
+    // ...unless the rest reads like a question ("than Business A. Which of the following ...:"),
+    // and only near the stem's end: one of the next two lines must hold choice B or C
+    if (
+      m &&
+      !/[?:]\s*$/.test(m[2]) &&
+      !(bare && next[0] && CHOICE.test(next[0].t)) &&
+      next.slice(0, 2).some((n) => /^[BC]\s*\.\s|\s[BC]\.\s+\S/.test(n.t))
+    )
+      return [m[1], ...splitInlineChoices(m[2])];
+    return [t];
+  }
+  if (mode && (LETTERS as string[]).includes(mode)) {
+    for (const m of t.matchAll(/\s+([B-D])\.\s+(?=\S)/g)) {
+      if (!(m[1] in cur.choices) && m[1] > mode) return [t.slice(0, m.index), ...splitInlineChoices(t.slice(m.index).trim())];
+    }
+  }
   return [t];
 }
 
@@ -119,36 +150,49 @@ export function parseQuestions(lines: Line[]): ParsedQuestion[] {
   let pending: string[] = [];
   let pendingPos: [number, number] = [0, 0];
 
-  for (const l of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
     const t = l.t;
     const m = Q_START.exec(t);
     const num = m ? Number(m[1]) : null;
     const text = m ? m[2] : t;
-    if (num === expected && (cur === null || Object.keys(cur.choices).length >= 2)) {
-      const stem = (pending.length ? [join(pending)] : []).concat(text);
-      const [p0, y0] = pending.length ? pendingPos : [l.p, l.y0];
+    // a numbered list on a cover page ("1. Accounting Applications Series Event") isn't a
+    // question; when a new "1." appears and nothing so far had choices, start over
+    if (num === 1 && expected > 1 && qs.every((q) => Object.keys(q.choices).length < 2)) {
+      qs.length = 0;
+      cur = null;
+      expected = 1;
       pending = [];
-      cur = { n: expected, stem, choices: {}, p: p0, y0 };
+    }
+    const next = lines.slice(i + 1, i + 4);
+    let pieces: string[];
+    if (num === expected && (cur === null || Object.keys(cur.choices).length >= 2)) {
+      const [p0, y0] = pending.length ? pendingPos : [l.p, l.y0];
+      cur = { n: expected, stem: pending.length ? [join(pending)] : [], choices: {}, p: p0, y0 };
+      pending = [];
       qs.push(cur);
       mode = "stem";
       expected += 1;
       started = true;
-      continue;
+      // the question's first line may already hold choice A ("5. ... ability to A. introduce new")
+      pieces = CHOICE.test(text) ? [text] : splitLine(text, "stem", cur, next);
+    } else {
+      if (!started || !cur) continue;
+      if (STOP_RE.test(t)) {
+        started = false; // cover/back page reached; ignore until the next numbered question
+        continue;
+      }
+      if (mode === "D" && PREAMBLE_RE.test(t)) {
+        mode = "pre";
+        pendingPos = [l.p, l.y0];
+      }
+      if (mode === "pre") {
+        pending.push(t);
+        continue;
+      }
+      pieces = splitLine(t, mode, cur, next);
     }
-    if (!started || !cur) continue;
-    if (STOP_RE.test(t)) {
-      started = false; // cover/back page reached; ignore until the next numbered question
-      continue;
-    }
-    if (mode === "D" && PREAMBLE_RE.test(t)) {
-      mode = "pre";
-      pendingPos = [l.p, l.y0];
-    }
-    if (mode === "pre") {
-      pending.push(t);
-      continue;
-    }
-    for (const piece of splitInlineChoices(t)) {
+    for (const piece of pieces) {
       const cm = CHOICE.exec(piece);
       const letter = cm?.[1] as Letter | undefined;
       if (
@@ -189,15 +233,27 @@ export function parseQuestions(lines: Line[]): ParsedQuestion[] {
 const SOURCE_RE = /^SOURCE\s*:\s*(.*)$/i;
 const PI_RE = /^([A-Z]{2,3})\s*:\s*(\d{3})\b\s*[-—–:]?\s*(.*)$/;
 
-export function parseKey(lines: Line[]): Map<number, KeyEntry> {
-  const raw = new Map<number, { n: number; answer: Letter; body: string[]; sources: string[][] }>();
-  let cur: { n: number; answer: Letter; body: string[]; sources: string[][] } | null = null;
+export function parseKey(input: Line[]): Map<number, KeyEntry> {
+  // some keys put the number and the letter on separate lines ("98." / "D")
+  const lines: Line[] = [];
+  for (let i = 0; i < input.length; i++) {
+    const a = input[i];
+    const b = input[i + 1];
+    if (b && /^\d{1,3}\s*\.$/.test(a.t) && /^[A-D]\.?$/.test(b.t)) {
+      lines.push({ ...a, t: `${a.t} ${b.t}` });
+      i++;
+    } else lines.push(a);
+  }
+  type Raw = { n: number; answer: Letter | undefined; body: string[]; sources: string[][] };
+  const raw = new Map<number, Raw>();
+  let cur: Raw | null = null;
   let expected = 1;
   for (const l of lines) {
     const t = l.t;
-    const m = KEY_ENTRY.exec(t);
+    // a number with no letter ("22.") still starts an entry; the answer is inferred later
+    const m: RegExpExecArray | null = KEY_ENTRY.exec(t) ?? (cur ? /^(\d{1,3})\s*\.$/.exec(t) : null);
     if (m && Number(m[1]) === expected) {
-      cur = { n: expected, answer: m[2] as Letter, body: [], sources: [] };
+      cur = { n: expected, answer: m[2] as Letter | undefined, body: [], sources: [] };
       raw.set(expected, cur);
       expected += 1;
       continue;
@@ -266,13 +322,28 @@ export function validate(qs: ParsedQuestion[]): string[] {
   return errs;
 }
 
+const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+/** Rationales open by restating the correct choice ("Businesses; households. The net ..."). */
+export function inferAnswer(q: ParsedQuestion, rationale: string): Letter | undefined {
+  const r = norm(rationale);
+  const hits = LETTERS.filter((l) => {
+    const c = norm(q.choices[l] ?? "");
+    return c.length >= 3 && r.startsWith(c);
+  });
+  if (hits.length === 1) return hits[0];
+  // several choices can be prefixes of one another ("Supply" / "Supply chain"): take the longest
+  if (hits.length > 1) return hits.sort((a, b) => norm(q.choices[b]!).length - norm(q.choices[a]!).length)[0];
+  return undefined;
+}
+
 /** Joins questions with their key entries. Returns the questions and a list of problems. */
 export function assemble(questionLines: Line[], keyLines: Line[]): { questions: ParsedQuestion[]; errors: string[] } {
   const questions = parseQuestions(questionLines);
   const key = parseKey(keyLines);
   for (const q of questions) {
     const k = key.get(q.n);
-    if (k) Object.assign(q, { answer: k.answer, rationale: k.rationale, pi: k.pi, sources: k.sources });
+    if (k) Object.assign(q, { answer: k.answer ?? inferAnswer(q, k.rationale), rationale: k.rationale, pi: k.pi, sources: k.sources });
   }
   const errors = validate(questions);
   if (questions.length && key.size !== questions.length)
