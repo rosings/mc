@@ -112,7 +112,7 @@ export default function Library() {
                       <tr key={e.id} style={{ background: i % 2 ? "#e6e7ea" : "white" }}>
                         <td>
                           {examName(e)}
-                          {last ? <b> (Finished)</b> : started ? <b> (Started)</b> : null}
+                          {last ? <b style={{ color: "#000" }}> (Finished {last.correct}/{last.total})</b> : started ? <b> (Started)</b> : null}
                           {s && (
                             <div className="aw-progress small" title="Scores of your full attempts, oldest first">
                               {s.length > 5 && "… → "}

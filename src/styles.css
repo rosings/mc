@@ -572,6 +572,3 @@ a.queNav:hover {
 .aw-progress {
   margin-top: 1px;
 }
-.text-warning {
-  color: #c79100 !important; /* bootstrap's #ffc107 is hard to read on white rows */
-}

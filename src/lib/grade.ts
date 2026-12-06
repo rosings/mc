@@ -25,10 +25,10 @@ export interface GradeResult {
   byArea: AreaResult[]; // weakest first
 }
 
-/** Colour band for a score: red below 70%, yellow 70–99%, green only for a perfect score. */
+/** Colour band for a score: red below 80%, yellow 80–99%, green only for a perfect score. */
 export function scoreTier(correct: number, total: number): "success" | "warning" | "danger" {
   if (total > 0 && correct >= total) return "success";
-  return total > 0 && correct / total >= 0.7 ? "warning" : "danger";
+  return total > 0 && correct / total >= 0.8 ? "warning" : "danger";
 }
 
 export function grade(exam: Exam, attempt: Pick<Attempt, "order" | "answers" | "flags">): GradeResult {
