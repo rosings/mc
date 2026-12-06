@@ -6,11 +6,11 @@ import { DarkCard } from "./AwHeader";
 
 const date = (ms: number) =>
   new Date(ms).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
-const pct = (s: ScoreRecord) => Math.floor((s.correct / s.total) * 1000) / 10;
+const frac = (s: ScoreRecord) => `${s.correct}/${s.total}`;
 
 function Change({ now, before }: { now: number; before?: number }) {
   if (before === undefined) return <>—</>;
-  const d = Math.round((now - before) * 10) / 10;
+  const d = now - before;
   if (d === 0) return <span className="text-muted">±0</span>;
   return <span className={d > 0 ? "text-success" : "text-danger"}>{d > 0 ? `▲ +${d}` : `▼ ${d}`}</span>;
 }
@@ -36,7 +36,6 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
               <tr>
                 <th className="text-center">Attempt</th>
                 <th>Finished</th>
-                <th className="text-center">Correct</th>
                 <th className="text-center">Score</th>
                 <th className="text-center">Change</th>
                 <th />
@@ -49,9 +48,8 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
                   <tr key={s.attemptId} style={{ background: on ? "#c8d9eb" : i % 2 ? "#e6e7ea" : "white" }}>
                     <td className="text-center">#{i + 1}</td>
                     <td>{date(s.finishedAt)}</td>
-                    <td className="text-center">{s.correct} / {s.total}</td>
-                    <td className={`text-center font-weight-bold text-${scoreTier(s.correct, s.total)}`}>{pct(s)}%</td>
-                    <td className="text-center"><Change now={pct(s)} before={i ? pct(tests[i - 1]) : undefined} /></td>
+                    <td className={`text-center font-weight-bold text-${scoreTier(s.correct, s.total)}`}>{frac(s)}</td>
+                    <td className="text-center"><Change now={s.correct} before={i ? tests[i - 1].correct : undefined} /></td>
                     <td className="tablePT-actions">
                       {s.attemptId === attempt.id ? (
                         <b>This attempt</b>
@@ -65,8 +63,8 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
             </tbody>
           </table>
           <p className="mt-2 mb-0">
-            Best: <b>{Math.max(...tests.map(pct))}%</b> · First → latest:{" "}
-            <b>{pct(tests[0])}% → {pct(tests[tests.length - 1])}%</b>
+            Best: <b>{frac(tests.reduce((a, b) => (b.correct / b.total > a.correct / a.total ? b : a)))}</b> · First → latest:{" "}
+            <b>{frac(tests[0])} → {frac(tests[tests.length - 1])}</b>
           </p>
         </DarkCard>
       )}
@@ -83,8 +81,6 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
                 <tr>
                   <th>Round</th>
                   <th>Finished</th>
-                  <th className="text-center">Questions</th>
-                  <th className="text-center">Correct</th>
                   <th className="text-center">Still Missed</th>
                   <th className="text-center">Score</th>
                   <th />
@@ -95,12 +91,10 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
                   <tr key={s.attemptId} style={{ background: s.attemptId === attempt.id ? "#c8d9eb" : i % 2 ? "#e6e7ea" : "white" }}>
                     <td>{i === 0 ? "Original test" : `Retake ${i}`}</td>
                     <td>{date(s.finishedAt)}</td>
-                    <td className="text-center">{s.total}</td>
-                    <td className="text-center">{s.correct}</td>
                     <td className={`text-center font-weight-bold ${s.total - s.correct ? "text-danger" : "text-success"}`}>
                       {s.total - s.correct}
                     </td>
-                    <td className={`text-center font-weight-bold text-${scoreTier(s.correct, s.total)}`}>{pct(s)}%</td>
+                    <td className={`text-center font-weight-bold text-${scoreTier(s.correct, s.total)}`}>{frac(s)}</td>
                     <td className="tablePT-actions">
                       {s.attemptId === attempt.id ? (
                         <b>This attempt</b>

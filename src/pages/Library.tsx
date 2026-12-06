@@ -119,7 +119,7 @@ export default function Library() {
                               {[...s].sort((a, b) => a.finishedAt - b.finishedAt).slice(-5).map((x, j, arr) => (
                                 <span key={x.attemptId}>
                                   <span className={`font-weight-bold text-${scoreTier(x.correct, x.total)}`}>
-                                    {Math.floor((x.correct / x.total) * 100)}%
+                                    {x.correct}/{x.total}
                                   </span>
                                   {j < arr.length - 1 && " → "}
                                 </span>
