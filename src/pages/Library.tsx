@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import AwHeader from "../components/AwHeader";
 import { useAuth } from "../lib/auth";
+import { scoreTier } from "../lib/grade";
 import { loadCatalog } from "../lib/data";
 import { examsInProgress, getScores, type ScoreRecord } from "../lib/storage";
 import type { ExamMeta } from "../lib/types";
@@ -112,6 +113,20 @@ export default function Library() {
                         <td>
                           {examName(e)}
                           {last ? <b> (Finished)</b> : started ? <b> (Started)</b> : null}
+                          {s && (
+                            <div className="aw-progress small" title="Scores of your full attempts, oldest first">
+                              {s.length > 5 && "… → "}
+                              {[...s].sort((a, b) => a.finishedAt - b.finishedAt).slice(-5).map((x, j, arr) => (
+                                <span key={x.attemptId}>
+                                  <span className={`font-weight-bold text-${scoreTier(x.correct, x.total)}`}>
+                                    {Math.floor((x.correct / x.total) * 100)}%
+                                  </span>
+                                  {j < arr.length - 1 && " → "}
+                                </span>
+                              ))}
+                              {s.length > 1 && <span className="text-muted"> ({s.length} attempts)</span>}
+                            </div>
+                          )}
                         </td>
                         <td className="tablePT-actions">
                           {last ? (

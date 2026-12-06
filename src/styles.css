@@ -567,3 +567,11 @@ a.queNav:hover {
 .aw-disclaimer p {
   margin-bottom: 8px;
 }
+
+/* score progression line under each test in the library */
+.aw-progress {
+  margin-top: 1px;
+}
+.text-warning {
+  color: #c79100 !important; /* bootstrap's #ffc107 is hard to read on white rows */
+}

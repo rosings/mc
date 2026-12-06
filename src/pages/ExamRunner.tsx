@@ -103,6 +103,7 @@ function Instructions({
       timeLimitSec: TIME_LIMIT_MIN * 60,
       elapsedSec: 0,
       subset: !!retakeOrder,
+      ...(retake && { retakeOf: retake.id, rootId: (retake.subset && retake.rootId) || retake.id }),
     });
   };
 
@@ -262,6 +263,7 @@ function Runner({ exam, initial }: { exam: Exam; initial: Attempt }) {
       total: g.total,
       finishedAt: done.finishedAt!,
       subset: done.subset,
+      rootId: done.rootId,
     });
     navigate(`/results/${done.id}`, { replace: true });
   }, [a, exam, navigate]);

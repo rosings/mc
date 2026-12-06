@@ -58,4 +58,8 @@ export interface Attempt {
   elapsedSec: number;
   /** true when this is a "retake incorrect" sub-quiz */
   subset?: boolean;
+  /** for a sub-quiz: the attempt whose missed questions it retakes */
+  retakeOf?: string;
+  /** for a sub-quiz: the full-test attempt the chain of missed-question retakes started from */
+  rootId?: string;
 }

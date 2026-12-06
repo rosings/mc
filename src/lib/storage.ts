@@ -132,6 +132,8 @@ export interface ScoreRecord {
   total: number;
   finishedAt: number;
   subset?: boolean;
+  /** for a sub-quiz: the full-test attempt its chain of missed-question retakes started from */
+  rootId?: string;
 }
 
 export function getScores(): ScoreRecord[] {

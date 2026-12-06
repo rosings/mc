@@ -1,4 +1,4 @@
-import type { AreaResult } from "../lib/grade";
+import { scoreTier, type AreaResult } from "../lib/grade";
 import { DarkCard } from "./AwHeader";
 
 interface Props {
@@ -23,13 +23,13 @@ export default function AreaBreakdown({ areas, selected, onSelect }: Props) {
         </thead>
         <tbody>
           {areas.map((a, i) => {
-            const pct = Math.round((a.correct / a.total) * 100);
+            const pct = Math.floor((a.correct / a.total) * 100); // floor, so 99.5% never reads as 100%
             const on = selected === a.area;
             return (
               <tr key={a.area} style={{ background: on ? "#c8d9eb" : i % 2 ? "#e6e7ea" : "white" }}>
                 <td>{a.label}</td>
                 <td className="text-center">{a.correct} / {a.total}</td>
-                <td className={`text-center font-weight-bold ${pct >= 90 ? "text-success" : pct >= 70 ? "text-warning" : "text-danger"}`}>
+                <td className={`text-center font-weight-bold text-${scoreTier(a.correct, a.total)}`}>
                   {pct}%
                 </td>
                 <td className="tablePT-actions">

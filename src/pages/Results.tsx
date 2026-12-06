@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import AreaBreakdown from "../components/AreaBreakdown";
 import AwHeader, { DarkCard } from "../components/AwHeader";
 import QuestionCard from "../components/QuestionCard";
+import ScoreProgression from "../components/ScoreProgression";
 import { fmt } from "../components/Timer";
 import { useAuth } from "../lib/auth";
 import { loadExam } from "../lib/data";
@@ -99,6 +100,8 @@ export default function Results() {
             </div>
           </div>
         </DarkCard>
+
+        <ScoreProgression attempt={attempt} />
 
         <AreaBreakdown areas={result.byArea} selected={area} onSelect={setArea} />
 
