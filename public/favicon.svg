@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 6 560 560">
+  <title>DECA Glass</title>
+  <defs>
+    <clipPath id="panel">
+      <rect x="98" y="24.6" width="380" height="498.5" rx="40"/>
+    </clipPath>
+  </defs>
+
+  <!-- glass panel -->
+  <g clip-path="url(#panel)">
+    <rect x="98" y="24.6" width="380" height="498.5" fill="#D6ECFF"/>
+    <path d="M396.1,10c2,90.3,5,179.7-11.6,271.7c-15.5,79.2-35.2,158.4-74.2,256.8H490V10z" fill="#1E90FF"/>
+    <path d="M396.1,10c2,90.3,5,179.7-11.6,271.7c-15.5,79.2-35.2,158.4-74.2,256.8" fill="none" stroke="#14213D" stroke-width="10"/>
+    <!-- cartoon shine streaks -->
+    <path d="M128 330 L250 60 L285 60 L163 330z" fill="#fff" opacity=".9"/>
+    <path d="M178 330 L300 60 L315 60 L193 330z" fill="#fff" opacity=".9"/>
+  </g>
+  <rect x="98" y="24.6" width="380" height="498.5" rx="40" fill="none" stroke="#14213D" stroke-width="14"/>
+
+  <!-- emblem -->
+  <path fill="#fff" stroke="#14213D" stroke-width="3" stroke-linejoin="round" d="M445.1,420.5c-15.4-20.5-43.5-43.7-43.5-43.7c37,10.1,56.4,28.3,56.4,28.3C453.2,411,445.3,420.7,445.1,420.5z M400.4,377.5c0,0-21.3,29.3-27.7,57c0,0.4,11.4-16.9,42.7-43.5C415.6,391,409.5,385,400.4,377.5z M373.2,435.9c0,0,24.3,19.2,57.2,27.4c0-0.2-28.1-21.5-44.3-42.6C386.2,420.9,373.2,435.9,373.2,435.9z M417.1,450.3l15,12.9c0,0,20.5-28.1,26.4-57C458.6,406.4,434.8,437.6,417.1,450.3z"/>
+
+  <!-- text -->
+  <g font-family="'Arial Black', 'Arial Rounded MT Bold', Arial, sans-serif" font-weight="900" font-size="66" fill="#1E90FF" stroke="#14213D" stroke-width="5" paint-order="stroke" stroke-linejoin="round">
+    <text x="124" y="135">FIRST</text>
+    <text x="124" y="200">PLACE</text>
+  </g>
+
+  <!-- base -->
+  <path d="M506.9,545l-25-53.2c-0.7-1.6-2.3-2.6-4.1-2.6H98.1c-1.7,0-3.3,1-4.1,2.6l-25,53.2c-1.4,3,0.8,6.4,4.1,6.4h429.6C506.1,551.4,508.3,548,506.9,545z" fill="#2B2F3A" stroke="#14213D" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M110 506 H466" stroke="#5A6275" stroke-width="10" stroke-linecap="round"/>
+</svg>
