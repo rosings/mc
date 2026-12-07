@@ -11,6 +11,7 @@ import Library from "./pages/Library";
 import ExamRunner from "./pages/ExamRunner";
 import Results from "./pages/Results";
 import Upload from "./pages/Upload";
+import Bank from "./pages/Bank";
 import Legal, { LegalFooter } from "./pages/Legal";
 import "./styles.css";
 
@@ -30,6 +31,7 @@ function App() {
                   <Route path="/exam/:id" element={<ExamRunner />} />
                   <Route path="/results/:attemptId" element={<Results />} />
                   <Route path="/upload" element={<Upload />} />
+                  <Route path="/bank" element={<Bank />} />
                 </Routes>
               </SignInGate>
             }

@@ -2,15 +2,12 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import AwHeader from "../components/AwHeader";
 import { useAuth } from "../lib/auth";
+import { examName } from "../lib/bank";
 import { loadCatalog } from "../lib/data";
 import { examsInProgress, getScores, type ScoreRecord } from "../lib/storage";
 import type { ExamMeta } from "../lib/types";
 
 const LEVEL_ORDER = ["Collegiate", "ICDC", "Provincials", "Regionals"];
-
-export function examName(e: { cluster: string; title: string }) {
-  return `${e.cluster} Exam (${e.title})`;
-}
 
 export default function Library() {
   const [exams, setExams] = useState<ExamMeta[] | null>(null);
@@ -63,7 +60,8 @@ export default function Library() {
             <b>NOTE:</b> Once you click on a link to select a test, you will be taken to an instruction page before the
             test starts
           </div>
-          <Link className="btn btn-primary ml-3 aw-upload-btn" to="/upload">Upload Tests</Link>
+          <Link className="btn btn-dark ml-3 aw-upload-btn" to="/bank">Missed &amp; Flagged</Link>
+          <Link className="btn btn-primary ml-2 aw-upload-btn" to="/upload">Upload Tests</Link>
         </div>
         <div className="mb-3" />
 

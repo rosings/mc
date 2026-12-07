@@ -552,6 +552,19 @@ a.queNav:hover {
   width: 160px;
 }
 
+/* ---------- missed & flagged bank ---------- */
+.aw-bank-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #e3e3e3;
+}
+.aw-bank-row:last-child {
+  border-bottom: 0;
+}
+.aw-bank-toggle {
+  color: #212529;
+  white-space: normal;
+}
+
 /* ---------- terms of use ---------- */
 .aw-legal {
   max-width: 860px;

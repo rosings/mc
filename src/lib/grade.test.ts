@@ -49,4 +49,35 @@ describe("grade", () => {
     expect(r.correct).toBe(1);
     expect(r.perQuestion.map((p) => p.q.n)).toEqual([4, 2]);
   });
+
+  it("summarizes answer changes by first and final answer", () => {
+    const r = grade(exam, {
+      order: [1, 2, 3, 4],
+      answers: { 1: "A", 2: "C", 3: "D", 4: "D" },
+      // 1: wrong→right, 2: right→wrong, 3: wrong→wrong, 4: changed back (D→A→D)
+      trail: { 1: ["B", "A"], 2: ["B", "C"], 3: ["A", "B", "D"], 4: ["D", "A", "D"] },
+      reviewed: true,
+      flags: [],
+    });
+    expect(r.changes).toMatchObject({
+      tracked: true,
+      reviewed: true,
+      questions: 4,
+      switches: 6,
+      wrongToRight: 1,
+      rightToWrong: 1,
+      wrongToWrong: 1,
+      changedBack: 1,
+      net: 0,
+    });
+  });
+
+  it("treats answers without a trail as unchanged, and older attempts as untracked", () => {
+    const withTrail = grade(exam, { order: [1, 2], answers: { 1: "A", 2: "B" }, trail: {}, flags: [] });
+    expect(withTrail.changes).toMatchObject({ tracked: true, questions: 0, net: 0 });
+    expect(withTrail.perQuestion[0].trail).toEqual(["A"]);
+    const old = grade(exam, { order: [1], answers: { 1: "A" }, flags: [] });
+    expect(old.changes.tracked).toBe(false);
+    expect(old.perQuestion[0].trail).toBeNull();
+  });
 });

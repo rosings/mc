@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
-import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import AwHeader, { DarkCard, SITE_TITLE } from "../components/AwHeader";
 import Calculator from "../components/Calculator";
 import QuestionCard, { StatusIcon, type QStatus } from "../components/QuestionCard";
 import SubmitDialog from "../components/SubmitDialog";
 import { fmtClock } from "../components/Timer";
 import { useAuth } from "../lib/auth";
+import { examName, loadAttemptExam } from "../lib/bank";
 import { assetUrl, loadExam } from "../lib/data";
 import { grade } from "../lib/grade";
 import {
@@ -17,21 +18,51 @@ import {
   saveInProgress,
 } from "../lib/storage";
 import type { Attempt, Exam, Letter, Mode } from "../lib/types";
-import { LETTERS } from "../lib/types";
-import { examName } from "./Library";
+import { BANK_ID, LETTERS } from "../lib/types";
+import { reducer } from "../lib/attempt";
+
+/** Drops questions an attempt can't show any more (a bank quiz whose source test was deleted). */
+function fitToExam(a: Attempt, exam: Exam): Attempt {
+  const have = new Set(exam.questions.map((q) => q.n));
+  if (a.order.every((n) => have.has(n))) return a;
+  const order = a.order.filter((n) => have.has(n));
+  return { ...a, order, current: Math.min(a.current, Math.max(0, order.length - 1)) };
+}
 
 export default function ExamRunner() {
   const { id = "" } = useParams();
   const [params] = useSearchParams();
+  const location = useLocation();
+  useAuth(); // re-render after a sync, which can bring in a bank quiz started on another device
   const [exam, setExam] = useState<Exam | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [attempt, setAttempt] = useState<Attempt | null>(null);
+  const retakeId = params.get("retake");
+  const isBank = id === BANK_ID;
+  // a bank quiz has no stored test: rebuild it from the attempt that holds its questions
+  const bankSource = isBank ? (retakeId ? getAttempt(retakeId) : getInProgress(BANK_ID)) ?? null : null;
+  const bankKey = bankSource?.id ?? "";
 
   useEffect(() => {
     setExam(null);
     setAttempt(null);
-    loadExam(id).then(setExam, (e) => setError(String(e)));
-  }, [id]);
+    setError(null);
+    if (!isBank) {
+      loadExam(id).then(setExam, (e) => setError(String(e)));
+      return;
+    }
+    if (!bankSource?.refs) {
+      setError("There's no Missed & Flagged quiz in progress. Start one from the Missed & Flagged page.");
+      return;
+    }
+    loadAttemptExam(bankSource).then((ex) => {
+      setExam(ex);
+      // coming straight from "Start quiz" on the bank page: skip the resume screen
+      if (!retakeId && (location.state as { start?: boolean } | null)?.start) setAttempt(fitToExam(bankSource, ex));
+    }, (e) => setError(String(e)));
+    // bankKey stands in for bankSource, which is re-read from storage on every render (and after a sync)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id, bankKey, retakeId]);
 
   if (error)
     return (
@@ -39,7 +70,7 @@ export default function ExamRunner() {
         <AwHeader pageName="Test Not Found" />
         <div className="container-fluid pt-3">
           <div className="alert alert-danger">{error}</div>
-          <Link to="/">← Back to Test List</Link>
+          <Link to={isBank ? "/bank" : "/"}>← Back to {isBank ? "Missed & Flagged" : "Test List"}</Link>
         </div>
       </>
     );
@@ -83,6 +114,8 @@ function Instructions({
     ? retake.order.filter((n) => retake.answers[n] !== exam.questions.find((q) => q.n === n)?.answer)
     : null;
   const count = retakeOrder?.length ?? exam.questions.length;
+  const bank = !!exam.refs;
+  const timeLimitSec = bank ? null : TIME_LIMIT_MIN * 60;
 
   const [mode, setMode] = useState<Mode>(retake ? "practice" : "test");
   const [shuffled, setShuffled] = useState(false);
@@ -97,12 +130,14 @@ function Instructions({
       mode,
       order,
       answers: {},
+      trail: {},
       flags: [],
       current: 0,
       startedAt: Date.now(),
-      timeLimitSec: TIME_LIMIT_MIN * 60,
+      timeLimitSec,
       elapsedSec: 0,
       subset: !!retakeOrder,
+      ...(exam.refs && { refs: exam.refs }),
       ...(retake && { retakeOf: retake.id, rootId: (retake.subset && retake.rootId) || retake.id }),
     });
   };
@@ -122,7 +157,7 @@ function Instructions({
                 <div className="text-center">
                   <button
                     className="btn btn-dark font-weight-bold"
-                    onClick={() => onStart({ ...existing, timeLimitSec: TIME_LIMIT_MIN * 60 })}
+                    onClick={() => onStart(fitToExam(bank ? existing : { ...existing, timeLimitSec }, exam))}
                   >
                     RESUME TEST
                   </button>
@@ -138,7 +173,7 @@ function Instructions({
             ) : (
               <>
                 <p>
-                  You will have <b>{TIME_LIMIT_MIN} minutes</b> to complete the test.{" "}
+                  {bank ? "This quiz is untimed." : <>You will have <b>{TIME_LIMIT_MIN} minutes</b> to complete the test.</>}{" "}
                   There are <b>{count} questions</b>
                   {retakeOrder ? " (the questions you missed on your last attempt)" : ""}.
                 </p>
@@ -184,7 +219,9 @@ function Instructions({
         )}
 
         <p className="mt-4">
-          <Link to="/" className="font-weight-bold">← Back to Test List</Link>
+          <Link to={bank ? "/bank" : "/"} className="font-weight-bold">
+            ← Back to {bank ? "Missed & Flagged" : "Test List"}
+          </Link>
         </p>
       </div>
     </>
@@ -192,29 +229,6 @@ function Instructions({
 }
 
 /* ------------------------------------------------------------------ test-taking page */
-
-type Action =
-  | { type: "answer"; n: number; letter: Letter }
-  | { type: "flag"; n: number }
-  | { type: "go"; index: number }
-  | { type: "tick" };
-
-function reducer(a: Attempt, action: Action): Attempt {
-  switch (action.type) {
-    case "answer":
-      if (a.mode === "practice" && a.answers[action.n]) return a; // locked once revealed
-      return { ...a, answers: { ...a.answers, [action.n]: action.letter } };
-    case "flag":
-      return {
-        ...a,
-        flags: a.flags.includes(action.n) ? a.flags.filter((f) => f !== action.n) : [...a.flags, action.n],
-      };
-    case "go":
-      return { ...a, current: Math.min(a.order.length - 1, Math.max(0, action.index)) };
-    case "tick":
-      return { ...a, elapsedSec: a.elapsedSec + 1 };
-  }
-}
 
 function Runner({ exam, initial }: { exam: Exam; initial: Attempt }) {
   const navigate = useNavigate();
@@ -249,6 +263,11 @@ function Runner({ exam, initial }: { exam: Exam; initial: Attempt }) {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [a.current, reviewing]);
+
+  // answer changes are counted from the first time the review screen is reached
+  useEffect(() => {
+    if (reviewing) dispatch({ type: "reviewed" });
+  }, [reviewing]);
 
   const finish = useCallback(() => {
     if (finished.current) return;

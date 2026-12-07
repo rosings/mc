@@ -16,7 +16,18 @@ export interface Question {
   pi: PI | null;
   sources: string[];
   images?: string[];
+  /** for a question-bank quiz: the name of the test the question came from */
+  from?: string;
 }
+
+/** Points at one question of one test. */
+export interface QuestionRef {
+  examId: string;
+  n: number;
+}
+
+/** Exam id used for question-bank quizzes, which mix questions from several tests. */
+export const BANK_ID = "bank";
 
 export interface ExamMeta {
   id: string;
@@ -37,6 +48,8 @@ export interface ExamMeta {
 export interface Exam extends Omit<ExamMeta, "questionCount"> {
   testNumber?: string | null;
   questions: Question[];
+  /** for a question-bank quiz: where each question (by its n) came from */
+  refs?: Record<number, QuestionRef>;
 }
 
 export type Mode = "test" | "practice";
@@ -48,6 +61,14 @@ export interface Attempt {
   /** question numbers (Question.n) in the order presented */
   order: number[];
   answers: Record<number, Letter>;
+  /**
+   * Answer changes made after first reaching the review screen: for each changed question, its answer when
+   * review was reached followed by every answer picked since (the last one is the current answer).
+   * Missing on older attempts.
+   */
+  trail?: Record<number, Letter[]>;
+  /** true once the review screen has been reached; only changes after that are recorded in `trail` */
+  reviewed?: boolean;
   flags: number[];
   /** index into order */
   current: number;
@@ -62,4 +83,6 @@ export interface Attempt {
   retakeOf?: string;
   /** for a sub-quiz: the full-test attempt the chain of missed-question retakes started from */
   rootId?: string;
+  /** for a question-bank quiz: where each question (by its n) came from */
+  refs?: Record<number, QuestionRef>;
 }

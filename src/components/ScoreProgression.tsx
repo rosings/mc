@@ -29,7 +29,8 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
 
   return (
     <>
-      {tests.length > 1 && (
+      {/* bank quizzes each draw different questions, so their scores aren't comparable */}
+      {!attempt.refs && tests.length > 1 && (
         <DarkCard title="Test Score Progression">
           <table className="tablePT w-100">
             <thead>

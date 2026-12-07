@@ -6,7 +6,7 @@ import { deleteUpload, loadCatalog, redeemLibraryCode, saveUpload } from "../lib
 import type { Converted } from "../lib/import/browser";
 import { CLUSTERS, LEVELS, STAGES, examTitle } from "../lib/import/meta";
 import { LETTERS, type ExamMeta } from "../lib/types";
-import { examName } from "./Library";
+import { examName } from "../lib/bank";
 
 interface Item {
   key: string;
