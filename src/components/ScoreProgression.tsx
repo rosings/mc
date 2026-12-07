@@ -94,7 +94,7 @@ export default function ScoreProgression({ attempt }: { attempt: Attempt }) {
                     <td className={`text-center font-weight-bold ${s.total - s.correct ? "text-danger" : "text-success"}`}>
                       {s.total - s.correct}
                     </td>
-                    <td className={`text-center font-weight-bold text-${scoreTier(s.correct, s.total)}`}>{frac(s)}</td>
+                    <td className="text-center font-weight-bold" style={{ color: "#000" }}>{frac(s)}</td>
                     <td className="tablePT-actions">
                       {s.attemptId === attempt.id ? (
                         <b>This attempt</b>
