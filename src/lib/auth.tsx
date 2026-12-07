@@ -12,6 +12,8 @@ interface AuthValue {
   loading: boolean;
   /** whether the signed-in user has entered a valid access code */
   approved: boolean;
+  /** whether the signed-in user still has to agree to the current Terms of Use */
+  needsTerms: boolean;
   sync: SyncState;
   syncError: string | null;
   /** bumps whenever the local data was replaced by a sync, so pages re-read storage */
@@ -20,6 +22,8 @@ interface AuthValue {
   signIn: () => Promise<void>;
   /** For a signed-in user who hasn't entered a valid code yet. Returns an error message if the code is rejected. */
   submitCode: (code: string) => Promise<string | null>;
+  /** Records the signed-in user's agreement to the current terms. Returns an error message on failure. */
+  acceptTerms: () => Promise<string | null>;
   signOut: () => Promise<void>;
   resync: () => void;
 }
@@ -32,6 +36,15 @@ const FULL_CODE = "That access code has reached its limit of uses.";
 /** Maps a redeem_access_code result to an error message (null = approved). */
 function redeemError(result: unknown): string | null {
   return result === "ok" ? null : result === "full" ? FULL_CODE : BAD_CODE;
+}
+
+/** Version of the terms users agree to: the "Last updated" date in DISCLAIMER.md. Change it to ask everyone again. */
+export const TERMS_VERSION = "2026-12-06";
+
+/** Whether the signed-in user still has to agree to the terms. Errs on the side of asking. */
+async function checkNeedsTerms(): Promise<boolean> {
+  const { data, error } = await supabase.rpc("needs_terms", { p_version: TERMS_VERSION });
+  return error ? true : data === true;
 }
 
 /** Whether the signed-in user has redeemed a currently active access code. */
@@ -62,11 +75,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
   const [approved, setApproved] = useState(false);
+  const [needsTerms, setNeedsTerms] = useState(false);
   const [sync, setSync] = useState<SyncState>("idle");
   const [syncError, setSyncError] = useState<string | null>(null);
   const [dataVersion, setDataVersion] = useState(0);
   const syncedFor = useRef<string | null>(null);
-  const approvalCheck = useRef<{ id: string; result: Promise<boolean> } | null>(null);
+  const approvalCheck = useRef<{ id: string; result: Promise<[boolean, boolean]> } | null>(null);
   const examsFor = useRef<string | null>(null);
 
   const runSync = useCallback(async (u: User) => {
@@ -98,11 +112,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const apply = async (u: User | null) => {
       if (u) {
         // one approval check per user, shared by concurrent session events
-        if (approvalCheck.current?.id !== u.id) approvalCheck.current = { id: u.id, result: checkApproval() };
-        setApproved(await approvalCheck.current.result);
+        // one approval/terms check per user, shared by concurrent session events
+        if (approvalCheck.current?.id !== u.id)
+          approvalCheck.current = { id: u.id, result: Promise.all([checkApproval(), checkNeedsTerms()]) };
+        const [ok, terms] = await approvalCheck.current.result;
+        setApproved(ok);
+        setNeedsTerms(terms);
       } else {
         approvalCheck.current = null;
         setApproved(false);
+        setNeedsTerms(false);
       }
       setStorageUser(u?.id ?? null);
       if ((u?.id ?? null) !== examsFor.current) {
@@ -134,13 +153,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     };
   }, [runSync]);
 
-  // sync only once the user is approved (row-level security rejects unapproved users)
+  // sync only once the user is approved (row-level security rejects unapproved users) and has agreed to the terms
   useEffect(() => {
-    if (user && approved && syncedFor.current !== user.id) {
+    if (user && approved && !needsTerms && syncedFor.current !== user.id) {
       syncedFor.current = user.id;
       void runSync(user);
     }
-  }, [user, approved, runSync]);
+  }, [user, approved, needsTerms, runSync]);
 
   const signIn = useCallback(async () => {
     const { error } = await supabase.auth.signInWithOAuth({
@@ -155,8 +174,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (error) return `Couldn't check the access code: ${error.message}`;
     const err = redeemError(data);
     if (err) return err;
-    if (approvalCheck.current) approvalCheck.current.result = Promise.resolve(true);
+    const check = approvalCheck.current;
+    if (check) check.result = check.result.then(([, t]): [boolean, boolean] => [true, t]);
     setApproved(true);
+    return null;
+  }, []);
+
+  const acceptTerms = useCallback(async () => {
+    const { error } = await supabase.rpc("accept_terms", {
+      p_version: TERMS_VERSION,
+      p_user_agent: navigator.userAgent,
+    });
+    if (error) return `Couldn't record your agreement: ${error.message}`;
+    const check = approvalCheck.current;
+    if (check) check.result = check.result.then(([a]): [boolean, boolean] => [a, false]);
+    setNeedsTerms(false);
     return null;
   }, []);
 
@@ -170,7 +202,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, [user, runSync]);
 
   return (
-    <AuthContext.Provider value={{ user, loading, approved, sync, syncError, dataVersion, signIn, submitCode, signOut, resync }}>
+    <AuthContext.Provider value={{
+        user,
+        loading,
+        approved,
+        needsTerms,
+        sync,
+        syncError,
+        dataVersion,
+        signIn,
+        submitCode,
+        acceptTerms,
+        signOut,
+        resync,
+      }}>
       {children}
     </AuthContext.Provider>
   );
