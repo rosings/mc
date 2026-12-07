@@ -551,22 +551,6 @@ a.queNav:hover {
 .aw-secret .form-control {
   width: 160px;
 }
-.aw-disclaimer {
-  margin-top: 24px;
-  padding: 14px 16px;
-  border-top: 1px solid #ddd;
-  color: #666;
-  font-size: 0.8rem;
-  line-height: 1.45;
-}
-.aw-disclaimer h2 {
-  font-size: 0.9rem;
-  font-weight: bold;
-  margin-bottom: 8px;
-}
-.aw-disclaimer p {
-  margin-bottom: 8px;
-}
 
 /* ---------- terms of use ---------- */
 .aw-legal {

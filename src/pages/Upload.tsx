@@ -184,39 +184,6 @@ export default function Upload() {
           )}
         </DarkCard>
 
-        <section className="aw-disclaimer" aria-label="Terms and disclaimer">
-          <h2>Terms &amp; Disclaimer</h2>
-          <p>
-            <strong>Not affiliated.</strong> This is an independent, non-commercial study tool made by students. It is
-            not affiliated with, endorsed by, or sponsored by DECA Inc., MBA Research and Curriculum Center, or any
-            chartered association. DECA and related names and marks belong to their respective owners and are used
-            here only to describe the material.
-          </p>
-          <p>
-            <strong>Your uploads.</strong> You may upload only material you own or are otherwise permitted to use, such
-            as tests you legitimately received through your chapter, school, or competition. You are solely responsible
-            for the files you upload and for complying with copyright law and any terms under which you obtained them.
-            Uploaded tests are stored privately in your account for your personal, non-commercial study and are not
-            shared with other users. Do not use this site to copy, sell, publish, or redistribute test materials.
-          </p>
-          <p>
-            <strong>Copyright.</strong> All test questions, answer keys, and rationales remain the property of their
-            copyright holders. No ownership is claimed over any third-party content. If you are a rights holder and
-            believe material on this site infringes your rights, please contact the site administrators through the
-            project's GitHub repository, and the material will be reviewed and removed promptly where appropriate.
-          </p>
-          <p>
-            <strong>No warranty.</strong> Questions are converted automatically and may contain errors, missing items,
-            or incorrect answers. The site is provided “as is” without warranties of any kind, and its makers are not
-            liable for any loss or damage arising from its use. Practice results do not predict competition
-            performance. Access may be changed, limited, or removed at any time.
-          </p>
-          <p className="mb-0">
-            <strong>Privacy.</strong> Your PDFs are converted in your browser; only the extracted questions and your
-            practice results are saved to your account. You can delete your uploaded tests at any time above.
-          </p>
-        </section>
-
         <SecretCode onUnlocked={() => void refresh()} />
       </div>
     </>
