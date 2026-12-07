@@ -141,7 +141,7 @@ export default function Upload() {
           />
           <small className="form-text text-muted">
             Scanned (image-only) PDFs can't be read. By uploading, you confirm you have the right to use the file
-            and agree to the terms below.
+            and agree to the <Link to="/legal">Terms of Use</Link>.
           </small>
         </DarkCard>
 
@@ -149,7 +149,6 @@ export default function Upload() {
           <UploadItem
             key={item.key}
             item={item}
-            clusters={[...new Set([...CLUSTERS, ...(catalog ?? []).map((e) => e.cluster)])].sort()}
             onChange={(form) => update(item.key, { form })}
             onSave={() => void save(item)}
             onDiscard={() => setItems((xs) => xs.filter((x) => x.key !== item.key))}
@@ -192,13 +191,11 @@ export default function Upload() {
 
 function UploadItem({
   item,
-  clusters,
   onChange,
   onSave,
   onDiscard,
 }: {
   item: Item;
-  clusters: string[];
   onChange: (f: Item["form"]) => void;
   onSave: () => void;
   onDiscard: () => void;
@@ -209,7 +206,7 @@ function UploadItem({
   const set = (k: keyof Item["form"]) => (e: { target: { value: string } }) => onChange({ ...f, [k]: e.target.value });
   const year = Number(f.year);
   const valid =
-    f.cluster.trim() !== "" &&
+    (CLUSTERS as readonly string[]).includes(f.cluster) &&
     (LEVELS as readonly string[]).includes(f.level) &&
     (f.level !== "Collegiate" || f.stage !== "") &&
     Number.isInteger(year) &&
@@ -283,18 +280,17 @@ function UploadItem({
         <div className="form-row">
           <div className="form-group col-md-5">
             <label htmlFor={`${item.key}-cluster`}>Cluster</label>
-            <input
+            <select
               id={`${item.key}-cluster`}
-              className={`form-control${missing(f.cluster.trim())}`}
-              list={`${item.key}-clusters`}
+              className={`form-control${missing((CLUSTERS as readonly string[]).includes(f.cluster) ? f.cluster : "")}`}
               value={f.cluster}
               onChange={set("cluster")}
-            />
-            <datalist id={`${item.key}-clusters`}>
-              {clusters.map((c) => (
-                <option key={c} value={c} />
+            >
+              <option value="">Choose…</option>
+              {CLUSTERS.map((c) => (
+                <option key={c}>{c}</option>
               ))}
-            </datalist>
+            </select>
           </div>
           <div className="form-group col-md-3">
             <label htmlFor={`${item.key}-level`}>Level</label>
