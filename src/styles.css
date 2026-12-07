@@ -567,3 +567,20 @@ a.queNav:hover {
 .aw-disclaimer p {
   margin-bottom: 8px;
 }
+
+/* ---------- terms of use ---------- */
+.aw-legal {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.aw-legal p {
+  text-align: justify;
+}
+.aw-footer {
+  padding: 16px 12px 24px;
+  color: #888;
+}
+.aw-footer a {
+  color: #666;
+  text-decoration: underline;
+}

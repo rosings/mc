@@ -75,4 +75,6 @@ One-time Google setup:
 
 Netlify, Cloudflare Pages, and Vercel also work with build command `npm run build` and output directory `dist`.
 
+Use of the site is governed by the [Terms of Use and Legal Disclaimer](DISCLAIMER.md), shown in the app at `#/legal` and linked from every page.
+
 Exam content is © MBA Research and Curriculum Center. Keep it out of this repository: it belongs in Supabase, behind each user's account.

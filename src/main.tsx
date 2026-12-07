@@ -11,20 +11,31 @@ import Library from "./pages/Library";
 import ExamRunner from "./pages/ExamRunner";
 import Results from "./pages/Results";
 import Upload from "./pages/Upload";
+import Legal, { LegalFooter } from "./pages/Legal";
 import "./styles.css";
 
 function App() {
   return (
     <HashRouter>
       <div className="wrapper container-fluid p-0">
-        <SignInGate>
-          <Routes>
-            <Route path="/" element={<Library />} />
-            <Route path="/exam/:id" element={<ExamRunner />} />
-            <Route path="/results/:attemptId" element={<Results />} />
-            <Route path="/upload" element={<Upload />} />
-          </Routes>
-        </SignInGate>
+        <Routes>
+          {/* the terms are readable without signing in */}
+          <Route path="/legal" element={<Legal />} />
+          <Route
+            path="*"
+            element={
+              <SignInGate>
+                <Routes>
+                  <Route path="/" element={<Library />} />
+                  <Route path="/exam/:id" element={<ExamRunner />} />
+                  <Route path="/results/:attemptId" element={<Results />} />
+                  <Route path="/upload" element={<Upload />} />
+                </Routes>
+              </SignInGate>
+            }
+          />
+        </Routes>
+        <LegalFooter />
       </div>
     </HashRouter>
   );

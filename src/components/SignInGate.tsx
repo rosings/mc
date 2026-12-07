@@ -1,4 +1,5 @@
 import { useState, type FormEvent, type ReactNode } from "react";
+import { Link } from "react-router-dom";
 import { useAuth } from "../lib/auth";
 import { GoogleG } from "./AccountBox";
 import AwHeader, { DarkCard } from "./AwHeader";
@@ -26,6 +27,10 @@ export default function SignInGate({ children }: { children: ReactNode }) {
             <button className="btn btn-light border aw-google-btn" onClick={() => void signIn()}>
               <GoogleG /> Sign in with Google
             </button>
+            <p className="small text-muted mt-3 mb-0">
+              By signing in, you agree to the <Link to="/legal">Terms of Use and Legal Disclaimer</Link>, including its
+              limitation of liability and arbitration terms. If you are a minor, a parent or guardian must agree on your behalf.
+            </p>
           </DarkCard>
         </div>
       </div>
