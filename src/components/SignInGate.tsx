@@ -62,8 +62,7 @@ export default function SignInGate({ children }: { children: ReactNode }) {
               <Link to="/legal" target="_blank" rel="noreferrer">
                 Terms of Use and Legal Disclaimer
               </Link>
-              . They limit the maintainers' liability, require individual arbitration of most disputes, and waive
-              jury trials and class actions.
+              .
             </p>
             <form onSubmit={(e) => void onAgree(e)}>
               <div className="form-group form-check">
