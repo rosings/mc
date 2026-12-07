@@ -409,9 +409,11 @@ function SecretCode({ onUnlocked }: { onUnlocked: () => void }) {
     setBusy(true);
     setMsg(null);
     try {
-      const added = await redeemLibraryCode(code);
-      if (added === null) setMsg({ ok: false, text: "Nothing happened." });
+      const r = await redeemLibraryCode(code);
+      if (r.status === "invalid") setMsg({ ok: false, text: "Nothing happened." });
+      else if (r.status === "full") setMsg({ ok: false, text: "That code has already been used up." });
       else {
+        const { added } = r;
         setMsg({
           ok: true,
           text: added > 0 ? `Unlocked! ${added} test${added === 1 ? " was" : "s were"} added to your portal.` : "You already have everything this code unlocks.",

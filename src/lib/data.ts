@@ -118,14 +118,17 @@ export async function deleteUpload(id: string): Promise<void> {
   resetExamCache();
 }
 
-/** Returns how many tests were added, or null if the code was wrong. */
-export async function redeemLibraryCode(code: string): Promise<number | null> {
+export type RedeemResult = { status: "ok"; added: number } | { status: "full" } | { status: "invalid" };
+
+/** "ok" with how many tests were added, "full" if the code has hit its use limit, or "invalid". */
+export async function redeemLibraryCode(code: string): Promise<RedeemResult> {
   const { data, error } = await supabase.rpc("redeem_library_code", { p_code: code });
   if (error) throw new Error(error.message);
   const r = data as { status: string; added?: number };
-  if (r.status !== "ok") return null;
+  if (r.status === "full") return { status: "full" };
+  if (r.status !== "ok") return { status: "invalid" };
   resetExamCache();
-  return r.added ?? 0;
+  return { status: "ok", added: r.added ?? 0 };
 }
 
 /** Images are stored inline as data URLs; app assets are relative to the site base. */
