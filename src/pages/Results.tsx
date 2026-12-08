@@ -41,18 +41,8 @@ function AnswerChanges({ c, onShow }: { c: ChangeSummary; onShow: () => void }) 
         <p className="mb-0">You didn't change any answers after reaching the review screen.</p>
       </DarkCard>
     );
-  const verdict =
-    c.net > 0
-      ? <span className="text-success font-weight-bold">gained you {c.net} point{c.net === 1 ? "" : "s"}</span>
-      : c.net < 0
-        ? <span className="text-danger font-weight-bold">cost you {-c.net} point{c.net === -1 ? "" : "s"}</span>
-        : <b>made no difference to your score</b>;
   return (
     <DarkCard title="Answer Changes">
-      <p>
-        After reaching the review screen, you changed answers {c.switches} time{c.switches === 1 ? "" : "s"} on{" "}
-        {c.questions} question{c.questions === 1 ? "" : "s"}. Changing answers {verdict}.
-      </p>
       <table className="table table-sm table-bordered aw-stats mb-2">
         <tbody>
           {(Object.keys(CHANGE_LABEL) as ChangeKind[]).map((k) => (
