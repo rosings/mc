@@ -14,10 +14,10 @@ import { examName, loadAttemptExam } from "../lib/bank";
 type Filter = "all" | "incorrect" | "correct" | "flagged" | "unanswered" | "changed";
 
 const CHANGE_LABEL: Record<ChangeKind, string> = {
-  wrongToRight: "Wrong → right",
-  rightToWrong: "Right → wrong",
-  wrongToWrong: "Wrong → another wrong answer",
-  changedBack: "Changed back to the answer you had at review",
+  wrongToRight: "Wrong → Right",
+  rightToWrong: "Right → Wrong",
+  wrongToWrong: "Wrong → Wrong",
+  changedBack: "Changed back",
 };
 const CHANGE_BADGE: Record<ChangeKind, string> = {
   wrongToRight: "badge-success",
