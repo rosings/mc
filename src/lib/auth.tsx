@@ -1,5 +1,6 @@
 import type { User } from "@supabase/supabase-js";
 import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import { recordAccess } from "./access";
 import { resetExamCache } from "./data";
 import { flushPending, guestDataCount, setStorageUser, setSyncErrorHandler, syncFromServer } from "./storage";
 import { supabase } from "./supabase";
@@ -80,6 +81,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [syncError, setSyncError] = useState<string | null>(null);
   const [dataVersion, setDataVersion] = useState(0);
   const syncedFor = useRef<string | null>(null);
+  const accessFor = useRef<string | null>(null);
   const approvalCheck = useRef<{ id: string; result: Promise<[boolean, boolean]> } | null>(null);
   const examsFor = useRef<string | null>(null);
 
@@ -160,6 +162,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       void runSync(user);
     }
   }, [user, approved, needsTerms, runSync]);
+
+  // record the visit once the user has agreed to the terms
+  useEffect(() => {
+    if (!user) accessFor.current = null;
+    else if (!needsTerms && accessFor.current !== user.id) {
+      accessFor.current = user.id;
+      void recordAccess(user.id);
+    }
+  }, [user, needsTerms]);
 
   const signIn = useCallback(async () => {
     const { error } = await supabase.auth.signInWithOAuth({
