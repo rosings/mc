@@ -9,8 +9,10 @@ import { supabase } from "./supabase";
 
 const DEVICE_KEY = "deca-mc:device";
 const LAST_KEY = (uid: string) => `deca-mc:access:${uid}`;
-/** Page loads closer together than this count as one visit. */
+/** Activity closer together than this counts as one visit. */
 const VISIT_GAP_MS = 30 * 60_000;
+/** How often an open, visible tab checks whether a new visit is due. */
+const CHECK_MS = 5 * 60_000;
 
 /** Not in TypeScript's DOM types: Chromium-only. */
 interface ExtraNavigator {
@@ -58,8 +60,12 @@ async function deviceDetails(): Promise<Record<string, unknown>> {
   };
 }
 
-/** Records this visit for the signed-in user. Never throws: a failure must not affect the site. */
-export async function recordAccess(uid: string): Promise<void> {
+let recording = false;
+
+/** Records a visit if one is due. Never throws: a failure must not affect the site. */
+async function recordAccess(uid: string): Promise<void> {
+  if (recording) return;
+  recording = true;
   try {
     const since = Date.now() - Number(localStorage.getItem(LAST_KEY(uid)));
     if (since >= 0 && since < VISIT_GAP_MS) return;
@@ -68,5 +74,24 @@ export async function recordAccess(uid: string): Promise<void> {
     localStorage.setItem(LAST_KEY(uid), String(Date.now()));
   } catch (e) {
     console.warn("[access]", e);
+  } finally {
+    recording = false;
   }
+}
+
+/**
+ * Records the user's visits until the returned function is called. Tabs can stay open for days,
+ * so this also checks when the tab is shown again and regularly while it is visible.
+ */
+export function trackAccess(uid: string): () => void {
+  const check = () => {
+    if (document.visibilityState === "visible") void recordAccess(uid);
+  };
+  void recordAccess(uid);
+  document.addEventListener("visibilitychange", check);
+  const timer = setInterval(check, CHECK_MS);
+  return () => {
+    document.removeEventListener("visibilitychange", check);
+    clearInterval(timer);
+  };
 }
